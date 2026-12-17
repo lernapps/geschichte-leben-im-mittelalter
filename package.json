@@ -1,0 +1,11 @@
+{
+  "name": "geschichte-leben-im-mittelalter",
+  "version": "0.0.0",
+  "private": true,
+  "lernapps": {
+    "init": true
+  },
+  "devDependencies": {
+    "@lernapps/tooling": "^0.26.4"
+  }
+}
