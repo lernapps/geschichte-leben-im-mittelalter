@@ -230,7 +230,7 @@ Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintrage
 - [x] Kapitel 3 (stadt): stadtgruendung, stadtluft-macht-frei, stadtgesellschaft mit Stadtpyramide, selbstverwaltung-der-stadt mit Wimmelbild 3 und Urteil
 - [x] Kapitel 4 (handel): hanse-und-fernhandel, handel-mit-asien-und-afrika mit Handelskarte und Urteil
 - [x] Kapitel 5 (juden-pest): Wiederholung, juden-im-mittelalter, pest mit Wimmelbild 5, Urteil und Gegenwartsbezug
-- [ ] Glossar, Einschätzung, Content guide, Zugänglichkeit und lernapps check ohne Fehler
+- [x] Glossar, Einschätzung, Content guide, Zugänglichkeit und lernapps check ohne Fehler
 - [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten, dann Vorschau-PR work nach main
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

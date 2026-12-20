@@ -71,18 +71,21 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 
 ## Figures
 
-- All pictures are own drawings (SVG) in `src/images/`, no text inside. Names appear as `labels` (`{ de, en }`) of a `labelled-figure`; `source: eigene Zeichnung`, `author: Oliver Jägle`, `licence: CC-BY-4.0`.
-- `wimmelbild-1..5.svg`: the same landscape grows: 1 village, 2 + castle, farmstead and monastery, 3 + town with market, town hall, 4 + harbour, 5 + Judengasse. Same places in every version.
-- `lehnspyramide.svg` (4 steps, template of lernapps/geschichte-aegypten #501, branch `vorgaben` `konzepte/komponenten/pyramide/`): top step first, markers 1-4 from the top, margin marks "wenige Menschen" and "die meisten Menschen". In an exercise: `legend: false`, no margin marks. `stadtpyramide.svg` follows the same pattern. `handelskarte.svg` is a schematic map and says so in its caption (Darstellung).
-- Component: only `ZeitstrahlAnzeige` (G-01, copy of lernapps/app-templates `konzepte/geschichte`, `docs/konzepte/komponenten/G-01/`, origin in the file header); props `texte` as `{ de, en }`, `nojs` in both languages.
-- Every figure has an `alt` that names every marker; a figure in an exercise shows what is given, never the answer.
+- Eigene Zeichnungen (SVG, ohne Text im Bild) liegen in `src/images/` und stehen in einem `labelled-figure` mit `labels` (`{ de, en }`); `source: eigene Zeichnung`, `author: Oliver Jägle`, `licence: CC-BY-4.0`. Erzeugt von Skripten in `.vibe/sketches/`: `wimmelbild.py`, `figuren-kapitel2.py`, `handelskarte.py`.
+- Wimmelbild (gleiche Standorte in allen Fassungen): `wimmelbild-1.svg` Dorf mit Kirche, Felder, Fluss, Burg auf dem Hügel; `wimmelbild-2.svg` + Fronhof und Kloster; `wimmelbild-3.svg` + Stadt mit Mauer, Rathaus, Markt; `wimmelbild-5.svg` + Hafen und Judengasse. Beschriftungsstandorte stehen im Skript (`LABELS`) und in den Seiten.
+- Pyramiden: `lehnspyramide.svg` (4 Stufen) und `stadtpyramide.svg` (3 Stufen) nach der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/pyramide/`). Marker zählen von oben nach unten; Randmarken ▲ (y 4) und ▼ (y 97) nur in der Erklärung. In einer Übung: `legend: false`, ohne Randmarken, und der `alt` nennt jeden Marker mit seinem Teil.
+- Weitere eigene Schaubilder: `dreifelder.svg` (drei Felder), `klosteranlage.svg` (Schema eines Klosters, ausdrücklich nicht der echte Klosterplan), `handelskarte.svg` (schematisch, nicht maßstabsgetreu; durchgezogen Hanse, gestrichelt Seidenstraße, gepunktet Sahara).
+- Originalbilder (Nachtrag 4): als `figure` mit Nachweis (`source` URL, `author`, `licence`). Sie kommen von der Bilder-Session, Quelle `bilder/geschichte-leben-im-mittelalter/nachweis.yaml` im Branch `vorgaben`: `drei-staende.jpg`, `burg-eltz-postkarte-um-1900.jpg`, `moenche-choralbuch-initiale-1476.jpg`, `schedel-augsburg-1493.jpg`, `rathaus-bremen-obere-halle-ratsgestuehl.jpg`, `hansekaufmann-derick-berck-holbein-1536.jpg`, `katalanischer-atlas-mansa-musa.jpg`, `pest-tournai-1353.jpg`. Jüngere Bilder (Postkarte, Foto) sagen im Bildtext, dass sie keine Quelle aus dem Mittelalter sind.
+- Nicht eingebaut: `monatsbild-juni-psalter-13jh.jpg` (Szenen kaum erkennbar), `hansestadt-danzig-langer-markt-um-1895.jpg`. Für Lehnswesen, Juden im Mittelalter und Handwerker fehlt ein freies Original: dort steht kein Bild.
+- Erfundene Figuren: Jost (Bauernsohn, 13), Gerhard von Eschenbach (Ritter), Schwester Adelheid (Nonne), Berthold (Kaufmann), Rachel (jüdisch, 12, Familie Meir, handelt mit Stoffen). Nie Stereotype, nie Bilder historischer Personen als Zeichnung.
+- Komponente: nur `ZeitstrahlAnzeige` auf der ersten Lernseite jedes Kapitels (`massstab: gross`, `abschnitt` 800 bis 1500, `frueher` Rom und Karl der Große).
 
 ## Sources
 
-- Learning map `geschichte`; `.vibe/research-geschichte.md` of lernapps/apps.
-- Opened and used for facts: German Wikipedia articles Lehnswesen, Grundherrschaft, Dreifelderwirtschaft, Frondienst, Kloster, St. Galler Klosterplan, Stadtluft macht frei, Zunft, Hanse, Ritter, Burg, Schwarzer Tod (2026-12). Facts only, no sentences copied.
-- Old source texts (public domain originals) appear only as own translation or retelling, labelled as such. A quote is written only after its original was opened; otherwise it is retold and marked.
-- Not available: images from Wikimedia Commons (HTTP 429 from this environment). The creator's material: none.
+- Lernlandkarte `geschichte`; `.vibe/research-geschichte.md` von lernapps/apps; Regeln des Epics (`regeln.md`, Nachträge 1 bis 4).
+- Geöffnet und für Fakten genutzt (deutsche Wikipedia, 2026-12): Lehnswesen, Grundherrschaft, Dreifelderwirtschaft, Frondienst, Kloster, Regula Benedicti, Benediktiner, St. Galler Klosterplan, Stadtluft macht frei, Stadtrecht, Zunft, Patrizier, Freie und Reichsstädte, Hanse, Ritter, Burg, Transsaharahandel, Mansa Musa, Seidenstraße, Judenregal, Geschichte der Juden in Deutschland (Abschnitt Mittelalter), Judenverfolgungen zur Zeit des Schwarzen Todes, Schwarzer Tod, Adalbero von Laon. Nur Fakten, keine Sätze.
+- Alte Quellentexte stehen als Nacherzählung (eigener Text, nicht der Wortlaut), nie als Zitat: Adalbero von Laon (um 1025), Urkunde Kaiser Arnulfs (893), Wormser Privileg (1090), Papst Clemens VI. zur Pest. Ein Zitat erst, wenn das Original geöffnet wurde.
+- Ungeprüft: die Wiederholung zu Judentum, Christentum und Islam (Allgemeinwissen, kurz gehalten); Lizenzfelder der Originalbilder (laut Nachweis nicht einzeln geprüft). Wikimedia Commons ist von der Bauumgebung aus nicht erreichbar.
 
 ## Adding a chapter or round
 
@@ -95,4 +98,9 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 
 ## Rules learned from mistakes
 
-- None yet.
+- Flow-Map `{ de: ..., en: ... }` mit Komma oder Doppelpunkt im Text: in Anführungszeichen setzen, sonst bricht der Build (Fall `Er lebt unerkannt in der Stadt, bis ...`).
+- Ids nur mit Kleinbuchstaben a bis z, Ziffern und Bindestrich, keine Umlaute (`kloster-versprechen`, nicht `kloster-gelübde`).
+- `labelled-figure` im Material einer Übung: der `alt` muss jeden Marker mit seinem Teil nennen, auch bei `legend: false`.
+- Eine leere Kopfzelle in `table` bricht den Build: jede Kopfzelle hat Text.
+- Höchstens 350 Wörter in Aufgaben, Erklärungen und Rückmeldungen je Seite; mehr als 3/4 ratbare Auswahlfragen oder gleiche Übungsarten auf der Hälfte der Seiten lösen Funde aus: `number`, `ordering` und `matching` mischen.
+- Jede Übung muss das Thema der Seite brauchen (Nachtrag 3): falsche Optionen sind typische Fehlvorstellungen, gleich lang, glaubhaft.

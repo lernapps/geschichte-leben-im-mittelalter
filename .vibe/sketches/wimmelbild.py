@@ -2,10 +2,10 @@
 """Erzeugt src/images/wimmelbild-1..5.svg (eigene Zeichnung, kein Text im Bild).
 
 Jede Fassung enthält die vorige und fügt hinzu:
-1 Dorf, Felder, Fluss, Burg auf dem Hügel
+1 Dorf mit Kirche, Felder, Fluss, Burg auf dem Hügel
 2 + Fronhof (Gutshof) und Kloster
 3 + Stadt mit Mauer, Markt und Rathaus
-4 + Hafen mit Schiff am Fluss
+(4 + Hafen mit Schiff am Fluss: Teil von 5, keine eigene Datei)
 5 + Judengasse in der Stadt
 Standorte (x, y in Prozent des Bildes) für die Beschriftungen stehen in LABELS.
 Aufruf: python3 .vibe/sketches/wimmelbild.py
@@ -119,6 +119,6 @@ def build(n):
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    for n in range(1, 6):
+    for n in (1, 2, 3, 5):
         (OUT / f"wimmelbild-{n}.svg").write_text(build(n), encoding="utf-8")
     print("ok")
