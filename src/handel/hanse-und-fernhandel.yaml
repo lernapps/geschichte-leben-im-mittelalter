@@ -20,13 +20,13 @@ blocks:
           abschnitt: { von: 800, bis: 1500, name: { de: "Leben im Mittelalter", en: "Life in the Middle Ages" } }
           frueher:
             - { name: { de: "Rom", en: "Rome" }, jahr: -753 }
-            - { name: { de: "Karl der Große", en: "Charlemagne" }, jahr: 768 }
+            - { name: { de: "Frankenreich", en: "Frankish Empire" }, jahr: 500 }
           texte:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
-              de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und der Zeit Karls des Großen."
-              en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the time of Charlemagne."
+              de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und dem Beginn des Frankenreichs."
+              en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the beginning of the Frankish Empire."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -38,8 +38,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und die Zeit Karls des Großen (ab 768)."
-          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the time of Charlemagne (from 768)."
+          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
+          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
       - type: text
         text:
           de: |
@@ -96,11 +96,11 @@ blocks:
           de: |
             Die **Hanse** entstand im 12. Jahrhundert aus Gemeinschaften von Kaufleuten an Nord- und Ostsee. Sie wollten sicher über das Meer kommen und ihre Interessen im Ausland vertreten. Lübeck, die erste deutsche Ostseestadt, war wichtig. Man handelte so: Aus Nordrussland kamen Getreide, Holz, Wachs, Felle und Pelze. Aus Westeuropa kamen fertige Waren wie Tuche und Wein. Die **Kogge**, ein Handelsschiff, wurde zum Symbol der Hanse.
 
-            Später, spätestens Mitte des 14. Jahrhunderts, schlossen sich auch die **Städte** zusammen und trafen sich zu Hansetagen. Zeitweise gehörten fast 300 Städte dazu. Die Hanse war aber kein Staat. Ihre Städte standen weiter unter ihren eigenen Herren.
+            Später, spätestens Mitte des 14. Jahrhunderts, schlossen sich auch die **Städte** zusammen und trafen sich zu Hansetagen. Zeitweise gehörten bis zu fast 300 Städte dazu, je nach Zählung. Die Hanse war aber kein Staat. Ihre Städte standen weiter unter ihren eigenen Herren.
           en: |
             The **Hanseatic League** arose in the 12th century from communities of merchants on the North and Baltic Seas. They wanted to cross the sea safely and to represent their interests abroad. Lübeck, the first German Baltic town, was important. Trade worked like this: from northern Russia came grain, timber, wax, hides and furs. From western Europe came finished goods such as cloth and wine. The **cog**, a trading ship, became the symbol of the Hanse.
 
-            Later, at the latest in the middle of the 14th century, the **towns** also joined together and met at Hanseatic diets. At times nearly 300 towns belonged to it. But the Hanse was not a state. Its towns stayed under their own lords.
+            Later, at the latest in the middle of the 14th century, the **towns** also joined together and met at Hanseatic diets. At times up to nearly 300 towns belonged to it, depending on the count. But the Hanse was not a state. Its towns stayed under their own lords.
       - type: definition
         term: { de: Hanse, en: Hanseatic League }
         explanation:

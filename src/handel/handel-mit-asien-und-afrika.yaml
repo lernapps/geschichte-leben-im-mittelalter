@@ -73,11 +73,11 @@ blocks:
           de: |
             Die **Seidenstraße** war ein Netz von Karawanenstraßen. Sie verband das Mittelmeer über Zentralasien mit Ostasien. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber. Kaum ein Kaufmann reiste die ganze Strecke. Die Waren gingen von Zwischenhändler zu Zwischenhändler. Am Mittelmeer wurden sie verschifft. Mit den Waren wanderten auch Ideen, zum Beispiel Papier.
 
-            Durch die Sahara führte ein zweiter Weg. **Kamele** trugen Salz aus dem Norden nach Westafrika. Dort wurde es gegen Gold getauscht. Mali, ein reiches Reich in Westafrika, handelte so. Timbuktu wurde ein wichtiges Handelszentrum.
+            Durch die Sahara führte ein zweiter Weg. **Kamele** trugen Salz, zum Beispiel aus Taghaza mitten in der Sahara, nach Westafrika. Dort wurde es gegen Gold getauscht. Auch Menschen wurden als Sklaven verkauft. Mali, ein reiches Reich in Westafrika, handelte so. Timbuktu wurde ein wichtiges Handelszentrum.
           en: |
             The **Silk Road** was a network of caravan routes. It joined the Mediterranean with East Asia across Central Asia. Silk, porcelain and spices went west, wool, gold and silver went east. Hardly a merchant travelled the whole way. The goods went from middleman to middleman. At the Mediterranean they were shipped. With the goods ideas travelled too, for example paper.
 
-            A second route led through the Sahara. **Camels** carried salt from the north to West Africa. There it was traded for gold. Mali, a rich empire in West Africa, traded this way. Timbuktu became an important trading centre.
+            A second route led through the Sahara. **Camels** carried salt, for example from Taghaza in the middle of the Sahara, to West Africa. There it was traded for gold. People were also sold as slaves. Mali, a rich empire in West Africa, traded this way. Timbuktu became an important trading centre.
       - type: definition
         term: { de: Seidenstraße, en: Silk Road }
         explanation:
@@ -89,8 +89,8 @@ blocks:
           de: "Ausschnitt aus einer alten Karte. Ein Herrscher mit goldener Krone sitzt auf einem Thron und hält in der einen Hand einen goldenen Klumpen, in der anderen ein Zepter. Um ihn stehen kleine Städte und Texte in alter Schrift."
           en: "Detail from an old map. A ruler with a golden crown sits on a throne and holds a golden nugget in one hand and a sceptre in the other. Around him stand small towns and texts in old script."
         caption:
-          de: "Bildquelle: Mansa Musa, König von Mali, mit einem Goldklumpen. Ausschnitt aus dem Katalanischen Atlas, 1375. Der Atlas ist verkleinert abgebildet."
-          en: "Picture source: Mansa Musa, king of Mali, with a gold nugget. Detail from the Catalan Atlas, 1375. The atlas is shown reduced in size."
+          de: "Bildquelle: Mansa Musa, König von Mali, mit einem Goldklumpen. Ausschnitt aus dem Katalanischen Atlas, 1375. Mansa Musa herrschte im 14. Jahrhundert, bis 1332 oder 1337. Die Karte entstand später."
+          en: "Picture source: Mansa Musa, king of Mali, with a gold nugget. Detail from the Catalan Atlas, 1375. Mansa Musa ruled in the 14th century, until 1332 or 1337. The map was made later."
         source: "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg"
         author: Abraham Cresques (Werkstatt)
         licence: gemeinfrei

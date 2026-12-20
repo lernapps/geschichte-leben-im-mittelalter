@@ -72,13 +72,13 @@ blocks:
       - type: text
         text:
           de: |
-            Die Pest, auch **Schwarzer Tod** genannt, kam von 1346 bis 1353 nach Europa. Sie trat zuerst in Zentralasien auf und gelangte über die Handelswege nach Europa. 1347 erreichte ein Schiff mit Pesttoten Messina. Von dort breitete sich die Seuche über See- und Landwege aus. Schätzungen sagen, dass ein Drittel und mehr der Menschen in Europa starb. Im heutigen Deutschland starb nach Schätzungen etwa jeder Zehnte.
+            Die Pest, auch **Schwarzer Tod** genannt, kam von 1346 bis 1353 nach Europa. Sie trat zuerst in Zentralasien auf und gelangte über die Handelswege nach Europa. 1347 erreichte ein Schiff mit Pesttoten Messina. Von dort breitete sich die Seuche über See- und Landwege aus. Schätzungen sagen, dass ein Drittel und mehr der Menschen in Europa starb. Für das heutige Deutschland nennt eine Schätzung etwa jeden Zehnten, andere Schätzungen sind höher.
 
-            Die Menschen kannten den Erreger nicht. Viele sahen in der Pest eine Strafe Gottes. Andere suchten Schuldige und beschuldigten die **Juden**, Brunnen vergiftet zu haben. Zwischen 1348 und 1351 kam es in vielen Städten zu Pogromen. Manche geschahen, bevor die Pest den Ort erreicht hatte. Ein **Sündenbock** ist jemand, dem man die Schuld gibt, obwohl er sie nicht trägt.
+            Die Menschen kannten den Erreger nicht. Viele sahen in der Pest eine Strafe Gottes. Andere suchten Schuldige und beschuldigten die **Juden**, Brunnen vergiftet zu haben. Zwischen 1348 und 1351 kam es in vielen Städten zu Pogromen. Manche geschahen, bevor die Pest den Ort erreicht hatte. In vielen Städten waren Bürger und Zünfte die Täter. König Karl IV. sicherte Straffreiheit zu, Herzog Albrecht II. von Österreich schützte Juden in seinem Gebiet. Ein **Sündenbock** ist jemand, dem man die Schuld gibt, obwohl er sie nicht trägt.
           en: |
-            The plague, also called the **Black Death**, came to Europe from 1346 to 1353. It first appeared in Central Asia and reached Europe along the trade routes. In 1347 a ship with plague dead reached Messina. From there the disease spread by sea and land routes. Estimates say that a third and more of the people in Europe died. In today's Germany roughly one in ten died, by estimates.
+            The plague, also called the **Black Death**, came to Europe from 1346 to 1353. It first appeared in Central Asia and reached Europe along the trade routes. In 1347 a ship with plague dead reached Messina. From there the disease spread by sea and land routes. Estimates say that a third and more of the people in Europe died. For today's Germany one estimate gives about one in ten, other estimates are higher.
 
-            People did not know the cause. Many saw the plague as a punishment from God. Others looked for someone to blame and accused the **Jews** of poisoning wells. Between 1348 and 1351 there were pogroms in many towns. Some happened before the plague reached the place. A **scapegoat** is someone who is blamed although he is not guilty.
+            People did not know the cause. Many saw the plague as a punishment from God. Others looked for someone to blame and accused the **Jews** of poisoning wells. Between 1348 and 1351 there were pogroms in many towns. Some happened before the plague reached the place. In many towns burghers and guilds were the perpetrators. King Charles IV promised impunity, Duke Albert II of Austria protected Jews in his area. A **scapegoat** is someone who is blamed although he is not guilty.
       - type: definition
         term: { de: Sündenbock, en: Scapegoat }
         explanation:
@@ -87,9 +87,39 @@ blocks:
       - type: text
         text:
           de: |
-            **Quelle: Der Papst warnt.** Papst Clemens VI. verbot, Juden ohne Gerichtsverfahren hinzurichten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Er sagte, auch Juden stürben an der Pest, und auch Orte ohne Juden seien betroffen. Seine Warnung half nur in Avignon.
+            **Quelle: Der Papst warnt.** Papst Clemens VI. verbot, Juden ohne Gerichtsverfahren hinzurichten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Er sagte, auch Juden stürben an der Pest, und auch Orte ohne Juden seien betroffen. **Darstellung:** Seine Warnung half nur in Avignon.
           en: |
-            **Source: the pope warns.** Pope Clement VI forbade executing Jews without a trial. **Retelling** (own text, not the original wording): he said that Jews also died of the plague, and that places without Jews were also hit. His warning helped only in Avignon.
+            **Source: the pope warns.** Pope Clement VI forbade executing Jews without a trial. **Retelling** (own text, not the original wording): he said that Jews also died of the plague, and that places without Jews were also hit. **Account:** his warning helped only in Avignon.
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Warnung des Papstes
+          en: Source card for the pope's warning
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Warnung gegen Gewalt an Juden", en: "A warning against violence against Jews" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Papst Clemens VI.", en: "Pope Clement VI" }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "in den Jahren der Pestpogrome, 1348 bis 1351",
+                en: "in the years of the plague pogroms, 1348 to 1351",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Christen in den Städten", en: "For the Christians in the towns" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Der Papst wollte spontane Gewalt verhindern.",
+                en: "The pope wanted to prevent spontaneous violence.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich geschrieben, um zu überzeugen",
+                en: "Intentional: written on purpose, to convince",
+              }
   - type: section
     id: uebung
     title:
@@ -118,8 +148,8 @@ blocks:
       - type: number
         id: pest-zehntel
         text:
-          de: "Im Gebiet des heutigen Deutschland starb nach Schätzungen jeder zehnte Einwohner an der Pest. Wie viele Menschen wären das in einer Stadt mit 8000 Einwohnern?"
-          en: "In the area of today's Germany roughly one in ten of the inhabitants died of the plague, by estimates. How many people would that be in a town with 8000 inhabitants?"
+          de: "Eine Schätzung sagt: Im Gebiet des heutigen Deutschland starb jeder zehnte Einwohner an der Pest. Rechne mit dieser Schätzung. Wie viele wären das bei 8000 Einwohnern? Die Städte waren sehr verschieden betroffen."
+          en: "One estimate says: in the area of today's Germany one in ten of the inhabitants died of the plague. Calculate with this estimate. How many would that be for 8000 inhabitants? Towns were hit very differently."
         answer: 800
         tolerance: 0
         unit: { de: Menschen, en: people }
@@ -184,14 +214,14 @@ blocks:
             }
           - {
               left: { de: "Herzog Albrecht II. von Österreich", en: "Duke Albert II of Austria" },
-              right: { de: "Er verhinderte Pogrome in seinem Gebiet", en: "He prevented pogroms in his area" },
+              right: { de: "Er schützte Juden in seinem Gebiet", en: "He protected Jews in his area" },
             }
           - {
-              left: { de: "Kaiser Karl IV.", en: "Emperor Charles IV" },
+              left: { de: "König Karl IV.", en: "King Charles IV" },
               right:
                 {
-                  de: "Er sicherte Straffreiheit für Morde zu und wurde so Mittäter",
-                  en: "He promised impunity for murders and so became an accomplice",
+                  de: "Er sicherte Straffreiheit zu und trug so Mitverantwortung",
+                  en: "He promised impunity and so bore part of the responsibility",
                 },
             }
         explanation:
@@ -228,8 +258,8 @@ blocks:
               }
           - text:
               {
-                de: "Die Täter waren vor allem Bürger und Zünfte.",
-                en: "The perpetrators were mainly burghers and guilds.",
+                de: "In vielen Städten waren die Täter Bürger und Zünfte.",
+                en: "In many towns the perpetrators were burghers and guilds.",
               }
             correct: true
             info:
@@ -265,8 +295,8 @@ blocks:
       - type: single-choice
         id: urteil-pest-art
         text:
-          de: "Jost sagt: Rachels Familie hatte sich abgesondert, darum traf es sie. Wie beurteilst du das?"
-          en: "Jost says: Rachel's family had kept apart, that is why it hit them. How do you judge that?"
+          de: "Ein Mann in der Stadt sagt: Die Juden hatten sich abgesondert, darum traf es sie. Wie beurteilst du das?"
+          en: "A man in the town says: The Jews had kept apart, that is why it hit them. How do you judge that?"
         options:
           - text:
               de: "Das ist falsch. Die Beschuldigung war erfunden, und Menschen aus der Stadt griffen an."

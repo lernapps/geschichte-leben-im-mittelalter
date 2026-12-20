@@ -41,8 +41,8 @@ blocks:
           de: "Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen."
           en: "A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people."
         caption:
-          de: "Die Lehnspyramide. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Darstellung (eigene Zeichnung). Sie vereinfacht: In Wirklichkeit war die Ordnung nicht so ordentlich."
-          en: "The feudal pyramid. Land moves from top to bottom, loyalty and services from bottom to top. Representation (own drawing). It simplifies: in reality the order was not so tidy."
+          de: "Die Lehnspyramide. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Darstellung (eigene Zeichnung). Sie vereinfacht: In Wirklichkeit war die Ordnung nicht so ordentlich. Die Bauern gehörten zur Grundherrschaft, nicht zum Lehnswesen. Sie stehen unten, weil sie das Land bearbeiteten."
+          en: "The feudal pyramid. Land moves from top to bottom, loyalty and services from bottom to top. Representation (own drawing). It simplifies: in reality the order was not so tidy. The peasants belonged to manorialism, not to feudalism. They stand at the bottom because they worked the land."
         legend: true
         labels:
           - { marker: "▲", x: 50, y: 4, text: { de: "Wenige Menschen", en: "A few people" } }

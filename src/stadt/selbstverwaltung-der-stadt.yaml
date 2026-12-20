@@ -16,20 +16,20 @@ blocks:
       - type: text
         text:
           de: |
-            Jost steht vor dem Rathaus. Drinnen beraten Männer, wo ein neuer Brunnen gebaut wird und wer die Straße pflastert. Niemand hat sie dazu eingesetzt, kein Graf und kein Bischof. Nach dieser Seite kannst du erklären, wie sich die Bürger einer Stadt mit einem **Rat** selbst verwalteten und was eine **Reichsstadt** war. Du kennst schon die Gruppen der Stadt: Patrizier, Zünfte und Unterschichten.
+            Jost steht vor dem Rathaus. Drinnen beraten Männer, wo ein neuer Brunnen gebaut wird und wer die Straße pflastert. Niemand von außen hat sie dazu bestimmt. Nach dieser Seite kannst du erklären, wie sich die Bürger einer Stadt mit einem **Rat** selbst verwalteten und was eine **Reichsstadt** war. Du kennst schon die Gruppen der Stadt: Patrizier, Zünfte und Unterschichten.
           en: |
-            Jost stands in front of the town hall. Inside, men discuss where a new well should be built and who should pave the street. Nobody has appointed them, neither a count nor a bishop. After this page you can explain how the burghers of a town governed themselves with a **council** and what an **imperial city** was. You already know the groups of the town: patricians, guilds and lower classes.
+            Jost stands in front of the town hall. Inside, men discuss where a new well should be built and who should pave the street. Nobody from outside has appointed them. After this page you can explain how the burghers of a town governed themselves with a **council** and what an **imperial city** was. You already know the groups of the town: patricians, guilds and lower classes.
       - type: figure
         image: images/rathaus-bremen-obere-halle-ratsgestuehl.jpg
         alt:
           de: "Große Halle mit reich verzierter Holzdecke, Kronleuchtern, einem hängenden Segelschiffsmodell und Holzgestühl an der Wand."
           en: "Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall."
         caption:
-          de: "Das Ratsgestühl im Rathaus von Bremen, Foto-Postkarte aus der Zeit zwischen 1890 und 1940. Das Foto ist keine Quelle aus dem Mittelalter. Es zeigt die Halle, in der die Ratsherren einer Hansestadt saßen."
-          en: "The council stalls in the town hall of Bremen, photo postcard from between 1890 and 1940. The photo is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat."
+          de: "Das Ratsgestühl im Rathaus von Bremen, Foto-Postkarte aus der Zeit zwischen 1890 und 1940. Das Foto ist keine Quelle aus dem Mittelalter. Es zeigt die Halle, in der die Ratsherren einer Hansestadt saßen. Die heutige Ausstattung ist jünger als das Mittelalter."
+          en: "The council stalls in the town hall of Bremen, photo postcard from between 1890 and 1940. The photo is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat. Today's furnishing is younger than the Middle Ages."
         source: "https://www.loc.gov/pictures/item/2025709372/"
         author: { de: unbekannt, en: unknown }
-        licence: gemeinfrei
+        licence: "Public Domain (Library of Congress: keine bekannten Einschränkungen)"
   - type: section
     id: erklaerung
     title:
@@ -127,19 +127,18 @@ blocks:
           de: "Was galt für eine Reichsstadt? Wähle alle richtigen Aussagen."
           en: "What applied to an imperial city? Choose all the right statements."
         options:
-          - text: { de: "Sie unterstand direkt dem Kaiser.", en: "She was subject directly to the emperor." }
+          - text: { de: "Sie unterstand direkt dem Kaiser.", en: "It was subject directly to the emperor." }
             correct: true
             info: { de: "Das nennt man reichsunmittelbar.", en: "That is called imperial immediacy." }
-          - text:
-              { de: "Sie hatte eigene Gesetze und ein eigenes Gericht.", en: "She had laws and a court of her own." }
+          - text: { de: "Sie hatte eigene Gesetze und ein eigenes Gericht.", en: "It had laws and a court of its own." }
             correct: true
-            info: { de: "Darin war sie weitgehend selbstständig.", en: "In this she was largely independent." }
-          - text: { de: "Sie zahlte Steuern an den Kaiser.", en: "She paid taxes to the emperor." }
+            info: { de: "Darin war sie weitgehend selbstständig.", en: "In this it was largely independent." }
+          - text: { de: "Sie zahlte Steuern an den Kaiser.", en: "It paid taxes to the emperor." }
             correct: true
             info: { de: "Dafür bekam sie ihre Freiheiten.", en: "For this she got her freedoms." }
-          - text: { de: "Ein Fürst bestimmte ihren Rat.", en: "A prince decided her council." }
+          - text: { de: "Ein Fürst bestimmte ihren Rat.", en: "A prince decided its council." }
             correct: false
-            info: { de: "Sie unterstand keinem Fürsten.", en: "She was subject to no prince." }
+            info: { de: "Sie unterstand keinem Fürsten.", en: "It was subject to no prince." }
         explanation:
           de: "Eine Reichsstadt war nah beim Kaiser und weitgehend selbstständig."
           en: "An imperial city was close to the emperor and largely independent."
@@ -166,7 +165,7 @@ blocks:
         answer: false
         explanation:
           de: "Falsch. Sie unterstand direkt dem Kaiser, nicht einem Fürsten."
-          en: "False. She was subject directly to the emperor, not to a prince."
+          en: "False. It was subject directly to the emperor, not to a prince."
   - type: section
     id: urteil
     title:

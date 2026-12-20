@@ -28,7 +28,7 @@ blocks:
           de: "Mönche singen gemeinsam. Initiale aus einem Chorbuch, Buchmalerei aus Norditalien, 1476. Das Bild ist jünger als die frühen Klöster. Es zeigt das gemeinsame Gebet, das zum Klosterleben gehörte."
           en: "Monks sing together. Initial from a choir book, manuscript illumination from northern Italy, 1476. The picture is younger than the early monasteries. It shows the shared prayer that was part of monastic life."
         source: "https://www.metmuseum.org/art/collection/search/929276"
-        author: Bartolomeo Gossi da Gallarate
+        author: Bartolomeo Gossi da Gallarate (oder Kreis)
         licence: CC0-1.0
   - type: section
     id: erklaerung
@@ -74,7 +74,7 @@ blocks:
       - type: text
         text:
           de: |
-            Warum waren Klöster wichtig? Für den **Glauben**: Sie waren Orte des Gebets, und ihre Mönche brachten das Christentum zu vielen Menschen. Für die **Bildung**: Es gab Schreibstube und Bibliothek, in denen Bücher entstanden und aufbewahrt wurden. Für die **Wirtschaft**: Klöster bewirtschafteten Land. Die Dreifelderwirtschaft verbreitete sich von Klöstern der Karolingerzeit aus.
+            Warum waren Klöster wichtig? Für den **Glauben**: Sie waren Orte des Gebets, und ihre Mönche brachten das Christentum zu vielen Menschen. Für die **Bildung**: Es gab Schreibstube und Bibliothek, in denen Bücher entstanden und aufbewahrt wurden. Für die **Wirtschaft**: Klöster bewirtschafteten Land. Die Dreifelderwirtschaft ging vermutlich von Klöstern der Karolingerzeit aus.
           en: |
             Why were monasteries important? For **faith**: they were places of prayer, and their monks brought Christianity to many people. For **education**: there was a writing room and a library in which books were made and kept. For the **economy**: monasteries farmed land. The three-field system spread from monasteries of the Carolingian age.
       - type: definition
@@ -85,9 +85,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau ein Plan, der ein ideales Kloster zeigt. Er ist die früheste gezeichnete Darstellung eines Klosters aus dem Mittelalter. **Nacherzählung** (eigener Text): Auf Pergament sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
+            **Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau ein Plan eines Klosters. Er ist die früheste gezeichnete Darstellung eines Klosters aus dem Mittelalter. **Nacherzählung** (eigener Text): Auf Pergament sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
           en: |
-            **Source: the Plan of St Gall.** About 825/26 a plan was made in Reichenau monastery that shows an ideal monastery. It is the earliest drawn picture of a monastery from the Middle Ages. **Retelling** (own text): on parchment church, living and working rooms and gardens are drawn.
+            **Source: the Plan of St Gall.** About 825/26 a plan of a monastery was made in Reichenau monastery. It is the earliest drawn picture of a monastery from the Middle Ages. **Retelling** (own text): on parchment church, living and working rooms and gardens are drawn.
       - type: table
         caption:
           de: Quellenkärtchen zum St. Galler Klosterplan
@@ -99,8 +99,8 @@ blocks:
         rows:
           - - { de: "Was?", en: "What?" }
             - {
-                de: "Ein gezeichneter Plan eines idealen Klosters auf Pergament",
-                en: "A drawn plan of an ideal monastery on parchment",
+                de: "Ein gezeichneter Plan eines Klosters auf Pergament",
+                en: "A drawn plan of a monastery on parchment",
               }
           - - { de: "Wer?", en: "Who?" }
             - {
@@ -110,7 +110,10 @@ blocks:
           - - { de: "Wann?", en: "When?" }
             - { de: "um 825/26", en: "about 825/26" }
           - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für „Sohn Gozbert“, einen Mönch aus St. Gallen", en: "For “son Gozbert”, a monk from St Gall" }
+            - {
+                de: "Für „Sohn Gozbert“, wahrscheinlich ein Mönch aus St. Gallen (die Forschung ist sich nicht einig)",
+                en: "For “son Gozbert”, probably a monk from St Gall (scholars disagree)",
+              }
           - - { de: "Warum?", en: "Why?" }
             - {
                 de: "Das ist umstritten. Es kann ein Idealplan oder ein Plan zum Umbau eines Klosters sein.",
@@ -218,8 +221,8 @@ blocks:
             info: { de: "Das ist ihre Bedeutung für die Bildung.", en: "That is their importance for education." }
           - text:
               {
-                de: "Sie bewirtschafteten Land und verbreiteten die Dreifelderwirtschaft.",
-                en: "They farmed land and spread the three-field system.",
+                de: "Sie bewirtschafteten Land, auch mit der Dreifelderwirtschaft.",
+                en: "They farmed land, also with the three-field system.",
               }
             correct: true
             info: { de: "Das ist ihre Bedeutung für die Wirtschaft.", en: "That is their importance for the economy." }

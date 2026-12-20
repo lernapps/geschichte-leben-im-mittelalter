@@ -29,7 +29,7 @@ blocks:
           en: "Eltz Castle in the Moselle valley, postcard from about 1900. The castle still stands today. Its buildings come from the Middle Ages and were extended from the 12th century. The photo is no source from the Middle Ages but shows a castle that has survived."
         source: "https://www.loc.gov/pictures/item/2025709681/"
         author: { de: unbekannt, en: unknown }
-        licence: gemeinfrei
+        licence: "Public Domain (Library of Congress: keine bekannten Einschränkungen)"
   - type: section
     id: erklaerung
     title:
@@ -41,13 +41,13 @@ blocks:
           de: |
             Eine **Burg** war ein Wohnsitz und eine Festung in einem. Zu ihr gehörten oft eine Burgmauer, ein Graben mit Zugbrücke und ein hoher Turm, der **Bergfried**. Hier lebten Ritter mit ihrer Familie, ihren Knechten und Mägden.
 
-            Ein **Ritter** war ein schwer gerüsteter Krieger zu Pferd. Der Weg dorthin war lang: Mit etwa sieben Jahren kam ein Junge als Edelknabe an einen Hof und lernte Reiten und Kämpfen. Mit etwa vierzehn wurde er Knappe. Mit etwa einundzwanzig wurde er zum Ritter geschlagen.
+            Ein **Ritter** war ein schwer gerüsteter Krieger zu Pferd. Der Weg dorthin war lang: Mit etwa sieben Jahren kam ein Junge als Edelknabe an einen Hof und lernte Reiten, Kämpfen und feine Sitten. Mit etwa vierzehn wurde er Knappe. Mit etwa einundzwanzig wurde er zum Ritter geschlagen.
 
             Zur **höfischen Kultur** gehörten feine Sitten, Turniere und der Minnesang: Lieder, in denen Ritter eine verehrte Dame preisen. Dichter beschrieben, wie ein Ritter sein sollte.
           en: |
             A **castle** was a home and a fortress in one. It often had a castle wall, a ditch with a drawbridge and a tall tower, the **keep**. Knights lived here with their family, their servants and maids.
 
-            A **knight** was a heavily armed warrior on horseback. The way there was long: at about seven years old a boy came to a court as a page and learned riding and fighting. At about fourteen he became a squire. At about twenty-one he was dubbed a knight.
+            A **knight** was a heavily armed warrior on horseback. The way there was long: at about seven years old a boy came to a court as a page and learned riding, fighting and fine manners. At about fourteen he became a squire. At about twenty-one he was dubbed a knight.
 
             **Courtly culture** included fine manners, tournaments and minnesang: songs in which knights praise a lady they admire. Poets described how a knight should be.
       - type: definition
@@ -174,7 +174,11 @@ blocks:
             info: { de: "Er schützte den Eingang.", en: "It protected the entrance." }
           - text: { de: "Der Bergfried, ein hoher Turm", en: "The keep, a tall tower" }
             correct: true
-            info: { de: "Er war der letzte Zufluchtsort.", en: "It was the last place of refuge." }
+            info:
+              {
+                de: "Er diente der Verteidigung und zeigte die Macht des Herrn.",
+                en: "It served for defence and showed the power of the lord.",
+              }
           - text: { de: "Ein Marktplatz mit Rathaus", en: "A market square with a town hall" }
             correct: false
             info:

@@ -30,11 +30,11 @@ blocks:
           de: |
             In den Städten galt ein Rechtsgrundsatz: **„Stadtluft macht frei nach Jahr und Tag.“** Viele Menschen waren unfrei. Sie waren rechtlich an einen Herrn gebunden und durften nicht frei wegziehen. Wer vor seinem Herrn floh und **ein Jahr und einen Tag** in einer Stadt lebte, den konnte der Herr nicht mehr zurückfordern. Er wurde Stadtbewohner. Nur wenn der Herr mit sieben Zeugen bewies, dass der Mann zu ihm gehörte, musste dieser wieder dienen.
 
-            Darum war die Stadt anziehend: Man war dort frei von der Grundherrschaft, und es gab Arbeit im Handwerk und im Handel. Später gaben die Herrscher diese Regel zugunsten der Fürsten wieder auf, im Reich 1231/32.
+            Darum war die Stadt anziehend: Man war dort frei von der Grundherrschaft, und es gab Arbeit im Handwerk und im Handel. Später schränkten die Herrscher diese Regel zugunsten der Fürsten ein, im Reich 1231/32.
           en: |
             In the towns a legal principle applied: **“Town air makes you free after a year and a day.”** Many people were unfree. They were legally tied to a lord and were not allowed to move away freely. Whoever ran away from his lord and lived in a town for **a year and a day** could no longer be claimed back by his lord. He became a town resident. Only if the lord proved with seven witnesses that the man belonged to him did the man have to serve again.
 
-            That is why the town was attractive: there you were free from manorialism, and there was work in crafts and trade. Later the rulers gave up this rule in favour of the princes, in the Empire in 1231/32.
+            That is why the town was attractive: there you were free from manorialism, and there was work in crafts and trade. Later the rulers restricted this rule in favour of the princes, in the Empire in 1231/32.
       - type: table
         caption:
           de: Zwei Wege für Jost
@@ -188,8 +188,8 @@ blocks:
       - type: number
         id: stadtluft-zeugen
         text:
-          de: "Josts Herr will beweisen, dass Jost ihm gehört. Wie viele Zeugen brauchte er nach dem Rechtsgrundsatz?"
-          en: "Jost's lord wants to prove that Jost belongs to him. How many witnesses did he need under the legal principle?"
+          de: "Josts Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen brauchte er nach dem Rechtsgrundsatz?"
+          en: "Jost's lord wants to prove that Jost is bound to him. How many witnesses did he need under the legal principle?"
         answer: 7
         tolerance: 0
         unit: { de: Zeugen, en: witnesses }
@@ -208,5 +208,5 @@ blocks:
           en: "The principle town air makes you free stayed unchanged in the Empire for all time."
         answer: false
         explanation:
-          de: "Falsch. Im Reich gaben die Herrscher die Regel 1231/32 zugunsten der Fürsten wieder auf."
-          en: "False. In the Empire the rulers gave up the rule again in 1231/32 in favour of the princes."
+          de: "Falsch. Im Reich schränkten die Herrscher die Regel 1231/32 zugunsten der Fürsten ein."
+          en: "False. In the Empire the rulers restricted the rule again in 1231/32 in favour of the princes."
