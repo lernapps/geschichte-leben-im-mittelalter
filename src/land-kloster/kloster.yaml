@@ -204,8 +204,8 @@ blocks:
           en: What did a person promise who joined a monastery under the Rule of Benedict?
         options:
           - text:
-              de: Beständigkeit, ein klösterliches Leben und Gehorsam
-              en: Stability, a monastic way of life and obedience
+              de: Beständigkeit, Lebenswandel und Gehorsam
+              en: Stability, way of life and obedience
             correct: true
             info:
               de: So beschreibt es das Kapitel 58 der Regel.

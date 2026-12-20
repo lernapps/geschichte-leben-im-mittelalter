@@ -228,26 +228,26 @@ blocks:
           en: What was the Hanseatic League?
         options:
           - text:
-              de: Ein Bund der Fürsten gegen den Kaiser
-              en: A union of princes against the emperor
+              de: Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark
+              en: A union of knights and princes for war against Denmark
             correct: false
             info:
-              de: Die Hanse verband Kaufleute und Städte, nicht Fürsten.
-              en: The Hanse joined merchants and towns, not princes.
+              de: Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war kein Kriegsbund, sondern ein Handelsbund.
+              en: Knights and princes were not the members of the Hanse. It was not a war league but a trade league.
           - text:
-              de: Ein Staat mit einem König und festen Grenzen
-              en: A state with a king and fixed borders
-            correct: false
-            info:
-              de: Die Städte standen weiter unter ihren eigenen Herren.
-              en: The towns stayed under their own lords.
-          - text:
-              de: Ein Bund von Kaufleuten und später von Städten für Handel und sichere Überfahrt
-              en: A union of merchants and later of towns for trade and a safe crossing
+              de: Ein Bund von Kaufleuten und Städten für den Handel
+              en: A union of merchants and towns for trade
             correct: true
             info:
-              de: So fasst es die Erklärung zusammen.
-              en: That is how the explanation sums it up.
+              de: Die Hanse verband Kaufleute und Städte an Nord- und Ostsee. Sie wollten sicher über das Meer handeln.
+              en: The Hanse joined merchants and towns on the North and Baltic Seas. They wanted to trade safely across the sea.
+          - text:
+              de: Ein Bund von Bischöfen und Klöstern für die Mission im Norden
+              en: A union of bishops and monasteries for mission in the north
+            correct: false
+            info:
+              de: Die Hanse handelte mit Waren. Bischöfe und Klöster gehörten nicht zu ihren Gründern.
+              en: The Hanse traded in goods. Bishops and monasteries were not among its founders.
         explanation:
           de: Die Hanse verband Kaufleute und Städte, ohne ein Staat zu sein.
           en: The Hanse joined merchants and towns without being a state.

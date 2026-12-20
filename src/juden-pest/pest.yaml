@@ -182,22 +182,22 @@ blocks:
           en: How can you tell that the accusation of poisoning wells was invented?
         options:
           - text:
-              de: Die Juden selbst waren von der Pest nicht betroffen.
-              en: The Jews themselves were not affected by the plague.
+              de: Die Juden selbst blieben von der Pest verschont, ihre Nachbarn nicht.
+              en: The Jews themselves were spared by the plague, their neighbours were not.
             correct: false
             info:
               de: Auch Juden starben an der Pest.
               en: Jews also died of the plague.
           - text:
-              de: Manche Pogrome geschahen vor der Pest, und auch Orte ohne Juden erkrankten.
-              en: Some pogroms happened before the plague, and places without Jews also fell ill.
+              de: Manche Pogrome kamen vor der Pest, auch Orte ohne Juden erkrankten.
+              en: Some pogroms came before the plague, and places without Jews also fell ill.
             correct: true
             info:
               de: Das zeigt, dass die Pest nicht von den Juden kam.
               en: That shows that the plague did not come from the Jews.
           - text:
-              de: Gerichte fanden Beweise, die man später prüfte.
-              en: Courts found proofs that were checked later.
+              de: Gerichte fanden klare Beweise, die später geprüft wurden.
+              en: Courts found clear proofs that were checked later.
             correct: false
             info:
               de: Geständnisse wurden mit Folter erzwungen und beweisen nichts.

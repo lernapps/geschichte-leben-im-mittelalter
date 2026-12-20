@@ -330,8 +330,8 @@ blocks:
               de: Handel brachte auch Reichtum und neue Ideen.
               en: Trade also brought wealth and new ideas.
           - text:
-              de: Er machte reich, brachte aber auch Unrecht wie Sklavenhandel und Krankheiten mit.
-              en: It made people rich but also brought injustice such as the slave trade, and diseases.
+              de: Er machte reich, brachte aber auch Sklavenhandel und Krankheiten mit.
+              en: It made people rich but also brought the slave trade and diseases.
             correct: true
             info:
               de: Handel hatte Gewinner und Schattenseiten. Sklaven waren auf der Sahara-Route eine Ware.

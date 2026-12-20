@@ -97,8 +97,8 @@ blocks:
           en: Jost has lived undiscovered in the town for more than a year and a day. His lord finds him. May he bring Jost back?
         options:
           - text:
-              de: Nein, die Frist war abgelaufen, der Flüchtling war nun ein Stadtbewohner.
-              en: No, the time limit had passed and the runaway was now a town resident.
+              de: Nein, die Frist war abgelaufen, er war nun Stadtbewohner.
+              en: No, the time limit had passed, he was now a town resident.
             correct: true
             info:
               de: Das ist der Grundsatz Stadtluft macht frei.
