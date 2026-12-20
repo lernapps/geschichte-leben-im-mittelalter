@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -102,9 +102,10 @@ Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Du drafst (Nutzer, auf die Frage: Recherche bestätigen und work pushen)
 
 ### Answers
 
@@ -130,17 +131,17 @@ Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -152,6 +153,49 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+Ordner `src/<kapitel>/<seite>.yaml`, Kapitel staende, land-kloster, stadt, handel, juden-pest. Jede Seite hat die Abschnitte `einstieg`, `erklaerung`, `uebung`; die letzte Seite eines Kapitels dazu `urteil`, die letzte des Explainers `heute`.
+
+Figuren (alle eigene SVG ohne Text, `labelled-figure`, Beschriftung in `labels`, `images/`):
+- `wimmelbild-1..5.svg`: Dorf, dann Burg, Fronhof und Kloster, dann Stadt, dann Hafen und Handel, dann Judengasse. Gleiche Standorte in allen Fassungen.
+- `lehnspyramide.svg` (4 Stufen, Vorlage #501), `stadtpyramide.svg` (gleiches Muster), `handelskarte.svg` (schematisch, als Darstellung gekennzeichnet).
+- Figuren (alle erfunden): Bauernfamilie, Ritter, Nonne, Kaufmann, Bauernsohn, jüdische Familie ab Kapitel 5. Namen, Alter und Aussehen legt der Content guide einmal fest.
+
+Muster (Name, Art der Kompetenz, Form):
+- Quelle lesen (erklären, deuten): `quote` mit Herkunft, Kärtchen als `table` (Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?), dann `single-choice` zu dem, was die Quelle zeigen wollte.
+- Pyramide (zuordnen): `labelled-figure` im Material, `matching` mit `legend: false`, Stufe zu Gruppe.
+- Ordnen (ordnen): `ordering` ohne Zahl in den Optionen (Tagesablauf, Weg des Bauernsohns, Weg einer Ware).
+- Urteil (beurteilen): `multiple-choice` Belege und `single-choice` Urteilsart am Kapitelende.
+- Rechnen (nur Grundherrschaft): `number`, z. B. Anteil der Felder in Brache.
+- Fehlvorstellungen sind die falschen Optionen, gleich lang, glaubhaft; jede Übung braucht das Thema der Seite (Nachtrag 3).
+- Datendateien: keine, jede Tatsache steht einmal in einer Seite.
+
+Komponente: nur `ZeitstrahlAnzeige` (G-01, Kopie aus app-templates `konzepte/geschichte`); Texte als Props `{de,en}`, `nojs` in beiden Sprachen. Sie zeigt nur, prüft nichts. Keine weitere Komponente: das Wimmelbild, die Pyramiden und die Handelskarte sind Bilder mit Beschriftungen.
+
+Engagement je Seite: Eröffnung mit einer Frage an die Figur (Wem gehorchst du?), dann Bild oder Quelle und Text, dann Übung; Wechsel zwischen Ansehen, Lesen und Tun; Gewinn am Kapitelende als Urteil mit Rückblick auf die Leitfrage; Figuren tragen die Geschichte durch die Kapitel.
+
+Wiederholungen: Kapitel 1 braucht `karl-der-grosse`, Kapitel 5 `drei-religionen` (je eine Sammel-Wiederholung am Kapitelanfang, ohne Setting). Sonst nichts außerhalb der App.
+
+Figuren (erfunden, Namen (guess)): Bauernfamilie Reinhold mit Sohn Jost (13), Ritter Gerhard von Eschenbach, Schwester Adelheid (Nonne), Kaufmann Berthold, Familie Meir und Rachel (jüdisch, ab Kapitel 5).
+
+Engagement je Seite (Eröffnung · Wechsel · Gewinn · Geschichte):
+- staende/wiederholung (recap karl-der-grosse): Selbsttest als Text, kein Setting.
+- staende/staendegesellschaft: Jost fragt jede Figur "Wem gehorchst du?" · Wimmelbild, Quelle mit Kärtchen, Zuordnen · Stände in eigenen Worten · Jost lernt seinen Platz kennen.
+- staende/lehnswesen: Wer gab wem Land? Pyramide füllen · Text, Pyramide, Zuordnen · eigene Lehnspyramide · Ritter Gerhard bekommt ein Lehen.
+- staende/ritter-und-burg: Ein Tag auf der Burg ordnen · Bild, Text, Ordnen · Urteil zur Leitfrage des Kapitels · Gerhard erzählt, Jost schaut zu.
+- land-kloster/grundherrschaft: Was gibt Familie Reinhold ab? · Hofbild, Rechnen mit Brache, Zuordnen Abgabe/Frondienst · Urteil · Jost auf dem Fronhof.
+- land-kloster/kloster: Schwester Adelheid und die Tagesordnung · Ordnen, Zuordnen, Urteil · Kapitelurteil · Jost besucht das Kloster.
+- stadt/stadtgruendung: Warum entstand hier ein Markt? · Wimmelbild wächst, Text, Zuordnen Gründungsgrund · Begriff Stadtrecht · Jost sieht die Stadt.
+- stadt/stadtluft-macht-frei: Darf der Herr Jost zurückholen? · Fall ordnen und beurteilen · "Jahr und Tag" erklären · Jost flieht in die Stadt.
+- stadt/stadtgesellschaft: Wer wohnt in der Stadt? Stadtpyramide · Pyramide, Quelle, Vergleich mit Lehnspyramide · Vergleich in eigenen Worten · Jost wird Lehrling.
+- stadt/selbstverwaltung-der-stadt: Wer entscheidet über den Brunnen? · Text, Zuordnen Rat/Bürgermeister/Gilde · Urteil zum Kapitel, Gegenwartsbezug (Spuren in meiner Region) · Jost sieht eine Ratssitzung.
+- handel/hanse-und-fernhandel: Was liegt auf Bertholds Schiff? · Handelskarte, Zuordnen Ware zu Ort · Hanse erklären · Berthold bricht auf.
+- handel/handel-mit-asien-und-afrika: Woher kommt der Pfeffer? · Karte, Weg einer Ware ordnen · Urteil zum Kapitel · Berthold hört von weiten Wegen.
+- juden-pest/wiederholung (recap drei-religionen): Selbsttest als Text.
+- juden-pest/juden-im-mittelalter: Familie Meir in der Judengasse · Quelle mit Kärtchen, Zuordnen · Rechte und Verfolgung unterscheiden · Rachel und Jost kennen sich vom Markt.
+- juden-pest/pest: Warum sterben so viele? Ablauf ordnen · Bild, Quelle, Sündenbock-Muster · Urteil zur Leitfrage des Kapitels und Gegenwartsbezug am Ende des Explainers · Josts Stadt ändert sich.
+
+Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintragen; ein Glossarbegriff nur einmal je App; Texte mit `: ` oder `, ` in Anführungszeichen.
 
 ## Code
 
@@ -171,12 +215,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite staende/staendegesellschaft: Kopie ZeitstrahlAnzeige (G-01) mit Test, Wimmelbild 1, Quelle mit Kärtchen, Leitfrage, Übungen in Deutsch und Englisch
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 (staende): Wiederholung, lehnswesen mit Lehnspyramide, ritter-und-burg mit Urteil
+- [ ] Kapitel 2 (land-kloster): grundherrschaft und kloster mit Wimmelbild 2 und Urteil
+- [ ] Kapitel 3 (stadt): stadtgruendung, stadtluft-macht-frei, stadtgesellschaft mit Stadtpyramide, selbstverwaltung-der-stadt mit Wimmelbild 3 und Urteil
+- [ ] Kapitel 4 (handel): hanse-und-fernhandel, handel-mit-asien-und-afrika mit Handelskarte und Urteil
+- [ ] Kapitel 5 (juden-pest): Wiederholung, juden-im-mittelalter, pest mit Wimmelbild 5, Urteil und Gegenwartsbezug
+- [ ] Glossar, Einschätzung, Content guide, Zugänglichkeit und lernapps check ohne Fehler
+- [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten, dann Vorschau-PR work nach main
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
