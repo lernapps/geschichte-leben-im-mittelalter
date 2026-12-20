@@ -6,3 +6,11 @@ summary:
   de: "Leitfrage: Wie sucht Angst nach Schuldigen, und was geschah mit den Juden in der Pest?"
   en: "Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?"
 pages: [wiederholung, juden-im-mittelalter, pest]
+selfAssessment:
+  pages:
+    - exercises:
+        - /juden-pest/juden-im-mittelalter/#juden-begriffe
+        - /juden-pest/juden-im-mittelalter/#juden-schutz
+    - exercises:
+        - /juden-pest/pest/#pest-weg
+        - /juden-pest/pest/#pest-akteure

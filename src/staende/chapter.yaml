@@ -6,3 +6,14 @@ summary:
   de: "Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?"
   en: "Key question: Who did people obey in the Middle Ages, and what did they work for?"
 pages: [wiederholung, staendegesellschaft, lehnswesen, ritter-und-burg]
+selfAssessment:
+  pages:
+    - exercises:
+        - /staende/staendegesellschaft/#staendegesellschaft-zuordnen
+        - /staende/staendegesellschaft/#staendegesellschaft-anwenden
+    - exercises:
+        - /staende/lehnswesen/#lehnswesen-pyramide
+        - /staende/lehnswesen/#lehnswesen-gegenleistung
+    - exercises:
+        - /staende/ritter-und-burg/#ritter-ausbildung
+        - /staende/ritter-und-burg/#ritter-dauer

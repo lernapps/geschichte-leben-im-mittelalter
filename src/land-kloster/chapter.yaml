@@ -6,3 +6,11 @@ summary:
   de: "Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?"
   en: "Key question: How did manorialism shape the lives of peasants, and how did monks and nuns live?"
 pages: [grundherrschaft, kloster]
+selfAssessment:
+  pages:
+    - exercises:
+        - /land-kloster/grundherrschaft/#grundherrschaft-brache
+        - /land-kloster/grundherrschaft/#grundherrschaft-pflichten
+    - exercises:
+        - /land-kloster/kloster/#kloster-raeume
+        - /land-kloster/kloster/#kloster-versprechen

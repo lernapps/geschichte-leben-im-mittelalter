@@ -6,3 +6,17 @@ summary:
   de: "Leitfrage: Warum zogen Menschen in die Stadt, und wer bestimmte dort?"
   en: "Key question: Why did people move to the town, and who decided there?"
 pages: [stadtgruendung, stadtluft-macht-frei, stadtgesellschaft, selbstverwaltung-der-stadt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stadt/stadtgruendung/#stadtgruendung-merkmale
+        - /stadt/stadtgruendung/#stadtgruendung-weg
+    - exercises:
+        - /stadt/stadtluft-macht-frei/#stadtluft-weg
+        - /stadt/stadtluft-macht-frei/#stadtluft-zeugen
+    - exercises:
+        - /stadt/stadtgesellschaft/#stadtgesellschaft-pyramide
+        - /stadt/stadtgesellschaft/#stadtgesellschaft-zunft
+    - exercises:
+        - /stadt/selbstverwaltung-der-stadt/#selbstverwaltung-begriffe
+        - /stadt/selbstverwaltung-der-stadt/#selbstverwaltung-reichsstadt

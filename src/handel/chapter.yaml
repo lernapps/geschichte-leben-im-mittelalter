@@ -6,3 +6,11 @@ summary:
   de: "Leitfrage: Wie kamen Waren aus der Ferne in die Stadt, und was brachte der Handel den Menschen?"
   en: "Key question: How did goods from far away reach the town, and what did trade bring to people?"
 pages: [hanse-und-fernhandel, handel-mit-asien-und-afrika]
+selfAssessment:
+  pages:
+    - exercises:
+        - /handel/hanse-und-fernhandel/#hanse-waren
+        - /handel/hanse-und-fernhandel/#hanse-entwicklung
+    - exercises:
+        - /handel/handel-mit-asien-und-afrika/#handel-wege
+        - /handel/handel-mit-asien-und-afrika/#handel-sahara

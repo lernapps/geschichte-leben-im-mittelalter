@@ -94,7 +94,8 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 3. Write German and English together; every learner text is a map `{ de, en }`; quote texts that contain `: ` or `, `.
 4. Add a figure in `src/images/` (no text inside) and its `labels`.
 5. One definition per term, once in the app.
-6. Run `npx vp check --fix`, `npx vp build`, then `npx --no -- lernapps check`; commit on `work`.
+6. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Übungen, die ohne die Seite verständlich sind, möglichst keine ratbaren).
+7. Run `npx vp check --fix`, `npx vp build`, then `npx --no -- lernapps check`; commit on `work`.
 
 ## Rules learned from mistakes
 
