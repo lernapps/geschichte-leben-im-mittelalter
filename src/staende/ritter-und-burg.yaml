@@ -5,7 +5,8 @@ title:
 description:
   de: Das Leben von Rittern auf der Burg beschreiben und erklären, was höfische Kultur war.
   en: Describe the life of knights in a castle and explain what courtly culture was.
-competencies: [ritter-und-burg]
+competencies:
+  - ritter-und-burg
 blocks:
   - type: section
     id: einstieg
@@ -22,14 +23,16 @@ blocks:
       - type: figure
         image: images/burg-eltz-postkarte-um-1900.jpg
         alt:
-          de: "Braune Fotografie einer Burg mit vielen Türmen und Spitzdächern auf einem bewaldeten Hang."
-          en: "Brown photograph of a castle with many towers and pointed roofs on a wooded slope."
+          de: Braune Fotografie einer Burg mit vielen Türmen und Spitzdächern auf einem bewaldeten Hang.
+          en: Brown photograph of a castle with many towers and pointed roofs on a wooded slope.
         caption:
-          de: "Burg Eltz im Moseltal, Postkarte aus der Zeit um 1900. Die Burg steht noch heute. Ihre Bauten stammen aus dem Mittelalter und wurden ab dem 12. Jahrhundert ausgebaut. Das Foto ist keine Quelle aus dem Mittelalter, sondern zeigt eine erhaltene Burg."
-          en: "Eltz Castle in the Moselle valley, postcard from about 1900. The castle still stands today. Its buildings come from the Middle Ages and were extended from the 12th century. The photo is no source from the Middle Ages but shows a castle that has survived."
-        source: "https://www.loc.gov/pictures/item/2025709681/"
-        author: { de: unbekannt, en: unknown }
-        licence: "Public Domain (Library of Congress: keine bekannten Einschränkungen)"
+          de: Burg Eltz im Moseltal, Postkarte aus der Zeit um 1900. Die Burg steht noch heute. Ihre Bauten stammen aus dem Mittelalter und wurden ab dem 12. Jahrhundert ausgebaut. Das Foto ist keine Quelle aus dem Mittelalter, sondern zeigt eine erhaltene Burg.
+          en: Eltz Castle in the Moselle valley, postcard from about 1900. The castle still stands today. Its buildings come from the Middle Ages and were extended from the 12th century. The photo is no source from the Middle Ages but shows a castle that has survived.
+        source: https://www.loc.gov/pictures/item/2025709681/
+        author:
+          de: unbekannt
+          en: unknown
+        licence: Public Domain (Library of Congress)
   - type: section
     id: erklaerung
     title:
@@ -41,22 +44,26 @@ blocks:
           de: |
             Eine **Burg** war ein Wohnsitz und eine Festung in einem. Zu ihr gehörten oft eine Burgmauer, ein Graben mit Zugbrücke und ein hoher Turm, der **Bergfried**. Hier lebten Ritter mit ihrer Familie, ihren Knechten und Mägden.
 
-            Ein **Ritter** war ein schwer gerüsteter Krieger zu Pferd. Der Weg dorthin war lang: Mit etwa sieben Jahren kam ein Junge als Edelknabe an einen Hof und lernte Reiten, Kämpfen und feine Sitten. Mit etwa vierzehn wurde er Knappe. Mit etwa einundzwanzig wurde er zum Ritter geschlagen.
+            Ein **Ritter** war ein schwer gerüsteter Krieger zu Pferd. Der Weg dorthin war lang: Bis etwa sieben Jahre blieb ein Junge bei seiner Mutter, die ihn im Glauben erzog. Dann kam er als Edelknabe an einen Hof und lernte Reiten, Kämpfen und feine Sitten. Mit etwa vierzehn wurde er Knappe. Mit etwa einundzwanzig wurde er zum Ritter geschlagen.
 
             Zur **höfischen Kultur** gehörten feine Sitten, Turniere und der Minnesang: Lieder, in denen Ritter eine verehrte Dame preisen. Dichter beschrieben, wie ein Ritter sein sollte.
           en: |
             A **castle** was a home and a fortress in one. It often had a castle wall, a ditch with a drawbridge and a tall tower, the **keep**. Knights lived here with their family, their servants and maids.
 
-            A **knight** was a heavily armed warrior on horseback. The way there was long: at about seven years old a boy came to a court as a page and learned riding, fighting and fine manners. At about fourteen he became a squire. At about twenty-one he was dubbed a knight.
+            A **knight** was a heavily armed warrior on horseback. The way there was long: until about seven years old a boy stayed with his mother, who brought him up in the faith. Then he came to a court as a page and learned riding, fighting and fine manners. At about fourteen he became a squire. At about twenty-one he was dubbed a knight.
 
             **Courtly culture** included fine manners, tournaments and minnesang: songs in which knights praise a lady they admire. Poets described how a knight should be.
       - type: definition
-        term: { de: Burg, en: Castle }
+        term:
+          de: Burg
+          en: Castle
         explanation:
           de: Ein befestigtes Haus, in dem Menschen wohnten und sich schützen konnten.
           en: A fortified house in which people lived and could protect themselves.
       - type: definition
-        term: { de: Höfische Kultur, en: Courtly culture }
+        term:
+          de: Höfische Kultur
+          en: Courtly culture
         explanation:
           de: Die feinen Sitten, Feste und Lieder am Hof von Adligen, zum Beispiel Turniere und Minnesang.
           en: The fine manners, feasts and songs at the court of nobles, for example tournaments and minnesang.
@@ -69,80 +76,83 @@ blocks:
       - type: ordering
         id: ritter-ausbildung
         text:
-          de: "Wie wurde ein Adelssohn Ritter? Bringe die Stufen in die richtige Reihenfolge."
-          en: "How did a nobleman's son become a knight? Put the stages in the right order."
+          de: Wie wurde ein Adelssohn Ritter? Bringe die Stufen in die richtige Reihenfolge.
+          en: How did a nobleman's son become a knight? Put the stages in the right order.
         items:
-          - {
-              de: Er wächst bei seiner Mutter auf und lernt den Glauben,
-              en: He grows up with his mother and learns the faith,
-            }
-          - { de: Er dient als Edelknabe an einem Hof, en: He serves as a page at a court }
-          - { de: Er begleitet einen Ritter als Knappe, en: He accompanies a knight as a squire }
-          - { de: Er wird zum Ritter geschlagen, en: He is dubbed a knight }
+          - de: Er wächst bei seiner Mutter auf und lernt den Glauben
+            en: He grows up with his mother and learns the faith
+          - de: Er dient als Edelknabe an einem Hof
+            en: He serves as a page at a court
+          - de: Er begleitet einen Ritter als Knappe
+            en: He accompanies a knight as a squire
+          - de: Er wird zum Ritter geschlagen
+            en: He is dubbed a knight
         explanation:
-          de: "Erst die Mutter, dann Edelknabe, mit etwa vierzehn Knappe, mit etwa einundzwanzig Ritter."
-          en: "First the mother, then page, at about fourteen squire, at about twenty-one knight."
+          de: Erst die Mutter, dann Edelknabe, mit etwa vierzehn Knappe, mit etwa einundzwanzig Ritter.
+          en: First the mother, then page, at about fourteen squire, at about twenty-one knight.
       - type: single-choice
         id: ritter-hoefisch
         text:
-          de: "Gerhard erzählt von der höfischen Kultur. Was gehörte dazu?"
-          en: "Gerhard tells about courtly culture. What was part of it?"
+          de: Gerhard erzählt von der höfischen Kultur. Was gehörte dazu?
+          en: Gerhard tells about courtly culture. What was part of it?
         options:
-          - text: { de: "Feine Sitten, Turniere und Minnesang", en: "Fine manners, tournaments and minnesang" }
+          - text:
+              de: Streng nach der Kirche leben und nie kämpfen
+              en: Living strictly by the Church and never fighting
+            correct: false
+            info:
+              de: Das beschreibt eher das Leben im Kloster. Ritter kämpften.
+              en: That describes life in a monastery more. Knights fought.
+          - text:
+              de: Feine Sitten, Turniere und Minnesang
+              en: Fine manners, tournaments and minnesang
             correct: true
             info:
-              { de: "Das sind die Kennzeichen der höfischen Kultur.", en: "These are the marks of courtly culture." }
+              de: Das sind die Kennzeichen der höfischen Kultur.
+              en: These are the marks of courtly culture.
           - text:
-              {
-                de: "Nur Kampf und Jagd, feine Sitten galten als unritterlich",
-                en: "Only fighting and hunting, fine manners were seen as unknightly",
-              }
+              de: Nur Kampf und Jagd, feine Sitten galten als unritterlich
+              en: Only fighting and hunting, fine manners were seen as unknightly
             correct: false
             info:
-              {
-                de: "Gerade die Sitten und der Dienst an einer Dame gehörten zum Ideal.",
-                en: "Manners and service to a lady were part of the ideal.",
-              }
-          - text:
-              {
-                de: "Streng nach der Kirche leben und nie kämpfen",
-                en: "Living strictly by the Church and never fighting",
-              }
-            correct: false
-            info:
-              {
-                de: "Das beschreibt eher das Leben im Kloster. Ritter kämpften.",
-                en: "That describes life in a monastery more. Knights fought.",
-              }
+              de: Gerade die Sitten und der Dienst an einer Dame gehörten zum Ideal.
+              en: Manners and service to a lady were part of the ideal.
         explanation:
           de: "Höfische Kultur heißt: Wie ein Ritter am Hof auftritt, singt und lebt."
           en: "Courtly culture means: how a knight behaves, sings and lives at court."
       - type: matching
         id: ritter-begriffe
         text:
-          de: "Gerhard benutzt viele Wörter. Ordne jedem Wort seine Bedeutung zu."
-          en: "Gerhard uses many words. Match each word to its meaning."
+          de: Gerhard benutzt viele Wörter. Ordne jedem Wort seine Bedeutung zu.
+          en: Gerhard uses many words. Match each word to its meaning.
         pairs:
-          - { left: { de: Bergfried, en: Keep }, right: { de: "Hoher Turm der Burg", en: "Tall tower of the castle" } }
-          - {
-              left: { de: Edelknabe, en: Page },
-              right:
-                {
-                  de: "Junge an einem Hof, der Reiten und feine Sitten lernt",
-                  en: "Boy at a court who learns riding and fine manners",
-                },
-            }
-          - {
-              left: { de: Knappe, en: Squire },
-              right: { de: "Junger Mann, der einen Ritter begleitet", en: "Young man who accompanies a knight" },
-            }
-          - {
-              left: { de: Minnesang, en: Minnesang },
-              right: { de: "Lieder, die eine verehrte Dame preisen", en: "Songs that praise a lady they admire" },
-            }
+          - left:
+              de: Bergfried
+              en: Keep
+            right:
+              de: Hoher Turm der Burg
+              en: Tall tower of the castle
+          - left:
+              de: Edelknabe
+              en: Page
+            right:
+              de: Junge an einem Hof, der Reiten und feine Sitten lernt
+              en: Boy at a court who learns riding and fine manners
+          - left:
+              de: Knappe
+              en: Squire
+            right:
+              de: Junger Mann, der einen Ritter begleitet
+              en: Young man who accompanies a knight
+          - left:
+              de: Minnesang
+              en: Minnesang
+            right:
+              de: Lieder, die eine verehrte Dame preisen
+              en: Songs that praise a lady they admire
         explanation:
-          de: "Bergfried, Edelknabe, Knappe und Minnesang gehören zur Burg, zur Ausbildung und zur höfischen Kultur."
-          en: "Keep, page, squire and minnesang belong to the castle, to training and to courtly culture."
+          de: Bergfried, Edelknabe, Knappe und Minnesang gehören zur Burg, zur Ausbildung und zur höfischen Kultur.
+          en: Keep, page, squire and minnesang belong to the castle, to training and to courtly culture.
       - type: number
         id: ritter-dauer
         text:
@@ -150,45 +160,58 @@ blocks:
           en: "Take the rule: at seven years old a boy comes to a court as a page, at twenty-one he is dubbed a knight. How many years does his way to knighthood take?"
         answer: 14
         tolerance: 0
-        unit: { de: Jahre, en: years }
+        unit:
+          de: Jahre
+          en: years
         mistakes:
           - answer: 21
             message:
-              de: "Das ist das Alter beim Ritterschlag. Gefragt ist die Dauer ab dem Beginn als Edelknabe."
-              en: "That is the age at the dubbing. The question asks for the time from the start as a page."
+              de: Das ist das Alter beim Ritterschlag. Gefragt ist die Dauer ab dem Beginn als Edelknabe.
+              en: That is the age at the dubbing. The question asks for the time from the start as a page.
           - answer: 7
             message:
-              de: "Das ist das Alter, mit dem der Weg beginnt. Rechne bis zum Ritterschlag."
-              en: "That is the age at which the way begins. Count up to the dubbing."
+              de: Das ist das Alter, mit dem der Weg beginnt. Rechne bis zum Ritterschlag.
+              en: That is the age at which the way begins. Count up to the dubbing.
         explanation:
-          de: "Von sieben bis einundzwanzig sind es vierzehn Jahre."
-          en: "From seven to twenty-one are fourteen years."
+          de: Von sieben bis einundzwanzig sind es vierzehn Jahre.
+          en: From seven to twenty-one are fourteen years.
       - type: multiple-choice
         id: ritter-burgteile
         text:
-          de: "Gerhard führt Jost über die Burg. Was gehörte zu einer Burg? Wähle alle."
-          en: "Gerhard leads Jost around the castle. What belonged to a castle? Choose all."
+          de: Gerhard führt Jost über die Burg. Was gehörte zu einer Burg? Wähle alle.
+          en: Gerhard leads Jost around the castle. What belonged to a castle? Choose all.
         options:
-          - text: { de: "Ein Graben mit Zugbrücke", en: "A ditch with a drawbridge" }
-            correct: true
-            info: { de: "Er schützte den Eingang.", en: "It protected the entrance." }
-          - text: { de: "Der Bergfried, ein hoher Turm", en: "The keep, a tall tower" }
-            correct: true
-            info:
-              {
-                de: "Er diente der Verteidigung und zeigte die Macht des Herrn.",
-                en: "It served for defence and showed the power of the lord.",
-              }
-          - text: { de: "Ein Marktplatz mit Rathaus", en: "A market square with a town hall" }
+          - text:
+              de: Ein Marktplatz mit Rathaus
+              en: A market square with a town hall
             correct: false
             info:
-              { de: "Das gehört zu einer Stadt, nicht zu einer Burg.", en: "That belongs to a town, not to a castle." }
-          - text: { de: "Dreifelderwirtschaft auf dem Burghof", en: "Three-field farming in the castle yard" }
+              de: Das gehört zu einer Stadt, nicht zu einer Burg.
+              en: That belongs to a town, not to a castle.
+          - text:
+              de: Dreifelderwirtschaft auf dem Burghof
+              en: Three-field farming in the castle yard
             correct: false
-            info: { de: "Die Felder lagen draußen bei den Dörfern.", en: "The fields lay outside, near the villages." }
+            info:
+              de: Die Felder lagen draußen bei den Dörfern.
+              en: The fields lay outside, near the villages.
+          - text:
+              de: Der Bergfried, ein hoher Turm
+              en: The keep, a tall tower
+            correct: true
+            info:
+              de: Er diente der Verteidigung und zeigte die Macht des Herrn.
+              en: It served for defence and showed the power of the lord.
+          - text:
+              de: Ein Graben mit Zugbrücke
+              en: A ditch with a drawbridge
+            correct: true
+            info:
+              de: Er schützte den Eingang.
+              en: It protected the entrance.
         explanation:
-          de: "Mauer, Graben und Turm machten die Burg zur Festung."
-          en: "Wall, ditch and tower made the castle a fortress."
+          de: Mauer, Graben und Turm machten die Burg zur Festung.
+          en: Wall, ditch and tower made the castle a fortress.
   - type: section
     id: urteil
     title:
@@ -204,45 +227,40 @@ blocks:
       - type: multiple-choice
         id: urteil-staende-belege
         text:
-          de: "Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie? Wähle alle Belege, die stimmen."
-          en: "Who did people obey in the Middle Ages, and what did they work for? Choose all the proofs that are right."
+          de: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie? Wähle alle Belege, die stimmen.
+          en: Who did people obey in the Middle Ages, and what did they work for? Choose all the proofs that are right.
         options:
           - text:
-              { de: "Den Stand bekam man in der Regel durch Geburt.", en: "As a rule you got your estate by birth." }
+              de: Die Bauern ernährten alle drei Stände.
+              en: The peasants fed all three estates.
             correct: true
             info:
-              {
-                de: "Darum konnte ein Bauernsohn nicht einfach Ritter werden.",
-                en: "That is why a farmer's son could not simply become a knight.",
-              }
+              de: Sie arbeiteten, damit die anderen beten und kämpfen konnten.
+              en: They worked so that the others could pray and fight.
           - text:
-              {
-                de: "Ein Vasall schuldete seinem Lehnsherrn Treue und Kriegsdienst.",
-                en: "A vassal owed his lord loyalty and military service.",
-              }
-            correct: true
-            info: { de: "Dafür bekam er ein Lehen.", en: "For this he received a fief." }
-          - text: { de: "Die Bauern ernährten alle drei Stände.", en: "The peasants fed all three estates." }
+              de: Ein Vasall schuldete seinem Lehnsherrn Treue und Kriegsdienst.
+              en: A vassal owed his lord loyalty and military service.
             correct: true
             info:
-              {
-                de: "Sie arbeiteten, damit die anderen beten und kämpfen konnten.",
-                en: "They worked so that the others could pray and fight.",
-              }
+              de: Dafür bekam er ein Lehen.
+              en: For this he received a fief.
           - text:
-              {
-                de: "Wer fleißig war, stieg in den nächsten Stand auf.",
-                en: "Whoever worked hard rose to the next estate.",
-              }
+              de: Wer fleißig war, stieg in den nächsten Stand auf.
+              en: Whoever worked hard rose to the next estate.
             correct: false
             info:
-              {
-                de: "Dieses Versprechen gab die Ständeordnung nicht.",
-                en: "The order of estates did not make this promise.",
-              }
+              de: Dieses Versprechen gab die Ständeordnung nicht.
+              en: The order of estates did not make this promise.
+          - text:
+              de: Den Stand bekam man in der Regel durch Geburt.
+              en: As a rule you got your estate by birth.
+            correct: true
+            info:
+              de: Darum konnte ein Bauernsohn nicht einfach Ritter werden.
+              en: That is why a farmer's son could not simply become a knight.
         explanation:
-          de: "Die Ordnung band die Menschen durch Geburt, Treue und Arbeit aneinander."
-          en: "The order bound people together through birth, loyalty and work."
+          de: Die Ordnung band die Menschen durch Geburt, Treue und Arbeit aneinander.
+          en: The order bound people together through birth, loyalty and work.
       - type: single-choice
         id: urteil-staende-art
         text:
@@ -250,32 +268,26 @@ blocks:
           en: "Jost says: The order was fair, because everyone had a task. Bishop Adalbero wrote it, too. How do you judge that?"
         options:
           - text:
-              de: "Das ist die Sicht eines Bischofs. Für die Bauern, die alle ernährten, hieß die Ordnung Abgaben und Gehorsam."
-              en: "That is a bishop's point of view. For the peasants, who fed everyone, the order meant dues and obedience."
+              de: Das stimmt nicht, denn alle drei Stände hatten dieselben Rechte und Pflichten.
+              en: That is wrong, because all three estates had the same rights and duties.
+            correct: false
+            info:
+              de: Die Stände hatten verschiedene Aufgaben und Rechte.
+              en: The estates had different tasks and rights.
+          - text:
+              de: Das ist die Sicht eines Bischofs. Für die Bauern hieß die Ordnung Abgaben und Gehorsam.
+              en: That is a bishop's view. For the peasants the order meant dues and obedience.
             correct: true
             info:
-              {
-                de: "Eine Quelle zeigt die Sicht ihres Verfassers. Man fragt auch, wer davon hatte.",
-                en: "A source shows its author's point of view. You also ask who gained from it.",
-              }
+              de: Eine Quelle zeigt die Sicht ihres Verfassers. Man fragt auch, wer davon hatte.
+              en: A source shows its author's point of view. You also ask who gained from it.
           - text:
-              de: "Das stimmt, denn ein Bischof war ein gelehrter Mann und kannte die Wahrheit."
-              en: "That is right, because a bishop was a learned man and knew the truth."
+              de: Das stimmt, denn ein Bischof war ein gelehrter Mann und kannte die Wahrheit.
+              en: That is right, because a bishop was a learned man and knew the truth.
             correct: false
             info:
-              {
-                de: "Auch ein gelehrter Mann schreibt aus seiner Sicht und mit einem Ziel.",
-                en: "A learned man also writes from his own view and with an aim.",
-              }
-          - text:
-              de: "Das stimmt nicht, denn alle drei Stände hatten dieselben Rechte und Pflichten."
-              en: "That is wrong, because all three estates had the same rights and duties."
-            correct: false
-            info:
-              {
-                de: "Die Stände hatten verschiedene Aufgaben und Rechte.",
-                en: "The estates had different tasks and rights.",
-              }
+              de: Auch ein gelehrter Mann schreibt aus seiner Sicht und mit einem Ziel.
+              en: A learned man also writes from his own view and with an aim.
         explanation:
-          de: "Ein gutes Urteil prüft, wer etwas sagt, für wen und warum, und bezieht auch die anderen Sichten ein."
-          en: "A good judgement checks who says something, for whom and why, and includes the other views."
+          de: Ein gutes Urteil prüft, wer etwas sagt, für wen und warum, und bezieht auch die anderen Sichten ein.
+          en: A good judgement checks who says something, for whom and why, and includes the other views.

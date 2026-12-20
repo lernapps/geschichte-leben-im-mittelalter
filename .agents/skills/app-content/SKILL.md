@@ -103,4 +103,5 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 - `labelled-figure` im Material einer Übung: der `alt` muss jeden Marker mit seinem Teil nennen, auch bei `legend: false`.
 - Eine leere Kopfzelle in `table` bricht den Build: jede Kopfzelle hat Text.
 - Höchstens 350 Wörter in Aufgaben, Erklärungen und Rückmeldungen je Seite; mehr als 3/4 ratbare Auswahlfragen oder gleiche Übungsarten auf der Hälfte der Seiten lösen Funde aus: `number`, `ordering` und `matching` mischen.
+- Die Reihenfolge der Optionen mischen: die richtige Option steht nicht immer vorn, bei „Wähle alle“ nicht immer die richtigen zuerst. Wahr-oder-falsch mit wahren und falschen Sätzen mischen, ohne Signalwörter wie „alle“, „nie“, „wie Sachen“.
 - Jede Übung muss das Thema der Seite brauchen (Nachtrag 3): falsche Optionen sind typische Fehlvorstellungen, gleich lang, glaubhaft.

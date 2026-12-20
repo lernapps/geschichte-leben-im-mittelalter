@@ -5,7 +5,8 @@ title:
 description:
   de: Erklären, wie sich die Bürger einer Stadt mit einem Rat selbst verwalteten und was eine Reichsstadt war.
   en: Explain how the burghers of a town governed themselves with a council and what an imperial city was.
-competencies: [selbstverwaltung-der-stadt]
+competencies:
+  - selbstverwaltung-der-stadt
 blocks:
   - type: section
     id: einstieg
@@ -22,14 +23,16 @@ blocks:
       - type: figure
         image: images/rathaus-bremen-obere-halle-ratsgestuehl.jpg
         alt:
-          de: "Große Halle mit reich verzierter Holzdecke, Kronleuchtern, einem hängenden Segelschiffsmodell und Holzgestühl an der Wand."
-          en: "Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall."
+          de: Große Halle mit reich verzierter Holzdecke, Kronleuchtern, einem hängenden Segelschiffsmodell und Holzgestühl an der Wand.
+          en: Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall.
         caption:
-          de: "Das Ratsgestühl im Rathaus von Bremen, Foto-Postkarte aus der Zeit zwischen 1890 und 1940. Das Foto ist keine Quelle aus dem Mittelalter. Es zeigt die Halle, in der die Ratsherren einer Hansestadt saßen. Die heutige Ausstattung ist jünger als das Mittelalter."
-          en: "The council stalls in the town hall of Bremen, photo postcard from between 1890 and 1940. The photo is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat. Today's furnishing is younger than the Middle Ages."
-        source: "https://www.loc.gov/pictures/item/2025709372/"
-        author: { de: unbekannt, en: unknown }
-        licence: "Public Domain (Library of Congress: keine bekannten Einschränkungen)"
+          de: Das Ratsgestühl im Rathaus von Bremen, Foto-Postkarte aus der Zeit zwischen 1890 und 1940. Das Foto ist keine Quelle aus dem Mittelalter. Es zeigt die Halle, in der die Ratsherren einer Hansestadt saßen. Die heutige Ausstattung ist jünger als das Mittelalter.
+          en: The council stalls in the town hall of Bremen, photo postcard from between 1890 and 1940. The photo is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat. Today's furnishing is younger than the Middle Ages.
+        source: https://www.loc.gov/pictures/item/2025709372/
+        author:
+          de: unbekannt
+          en: unknown
+        licence: Public Domain (Library of Congress)
   - type: section
     id: erklaerung
     title:
@@ -47,12 +50,16 @@ blocks:
 
             An **imperial city** was subject to no prince but directly to the emperor. It had laws and a court of its own. In return it paid taxes to the emperor and, when asked, had to provide him with troops.
       - type: definition
-        term: { de: Rat, en: Council }
+        term:
+          de: Rat
+          en: Council
         explanation:
           de: Die Gruppe von Bürgern, die eine Stadt leitete und über Bau, Markt und Recht entschied.
           en: The group of burghers that led a town and decided on building, market and justice.
       - type: definition
-        term: { de: Reichsstadt, en: Imperial city }
+        term:
+          de: Reichsstadt
+          en: Imperial city
         explanation:
           de: Eine Stadt im Heiligen Römischen Reich, die direkt dem Kaiser unterstand und sich weitgehend selbst verwaltete.
           en: A town in the Holy Roman Empire that was directly subject to the emperor and largely governed itself.
@@ -65,107 +72,121 @@ blocks:
       - type: matching
         id: selbstverwaltung-begriffe
         text:
-          de: "Jost hört im Rathaus viele Wörter. Ordne jedem Wort seine Bedeutung zu."
-          en: "Jost hears many words in the town hall. Match each word to its meaning."
+          de: Jost hört im Rathaus viele Wörter. Ordne jedem Wort seine Bedeutung zu.
+          en: Jost hears many words in the town hall. Match each word to its meaning.
         pairs:
-          - {
-              left: { de: Rat, en: Council },
-              right:
-                {
-                  de: "Leitet die Stadt und entscheidet über Bau, Markt und Recht",
-                  en: "Leads the town and decides on building, market and justice",
-                },
-            }
-          - {
-              left: { de: Reichsstadt, en: Imperial city },
-              right:
-                {
-                  de: "Untersteht direkt dem Kaiser, nicht einem Fürsten",
-                  en: "Is subject directly to the emperor, not to a prince",
-                },
-            }
-          - {
-              left: { de: Patrizier, en: Patrician },
-              right: { de: "Reiche Familie, die oft im Rat sitzt", en: "Rich family that often sits on the council" },
-            }
+          - left:
+              de: Rat
+              en: Council
+            right:
+              de: Leitet die Stadt und entscheidet über Bau, Markt und Recht
+              en: Leads the town and decides on building, market and justice
+          - left:
+              de: Reichsstadt
+              en: Imperial city
+            right:
+              de: Untersteht direkt dem Kaiser, nicht einem Fürsten
+              en: Is subject directly to the emperor, not to a prince
+          - left:
+              de: Patrizier
+              en: Patrician
+            right:
+              de: Reiche Familie, die oft im Rat sitzt
+              en: Rich family that often sits on the council
         explanation:
-          de: "Rat, Reichsstadt und Patrizier gehören zur Selbstverwaltung der Stadt."
-          en: "Council, imperial city and patricians belong to the self-government of the town."
+          de: Rat, Reichsstadt und Patrizier gehören zur Selbstverwaltung der Stadt.
+          en: Council, imperial city and patricians belong to the self-government of the town.
       - type: single-choice
         id: selbstverwaltung-rat
         text:
           de: "In einer Stadt, die von Patriziern regiert wurde: Wer saß im Rat?"
           en: "In a town ruled by patricians: who sat on the council?"
         options:
-          - text: { de: "Vor allem reiche, alteingesessene Familien", en: "Mainly rich, long-established families" }
+          - text:
+              de: Der Bischof und seine Vögte allein
+              en: The bishop and his bailiffs alone
+            correct: false
+            info:
+              de: Das galt für manche Stadtherren, aber nicht für die Selbstverwaltung des Rates.
+              en: That held for some town lords but not for the self-government of the council.
+          - text:
+              de: Vor allem reiche, alteingesessene Familien
+              en: Mainly rich, long-established families
             correct: true
             info:
-              {
-                de: "Sie wollten den Zugang zum Rat für sich behalten.",
-                en: "They wanted to keep access to the council for themselves.",
-              }
+              de: Sie wollten den Zugang zum Rat für sich behalten.
+              en: They wanted to keep access to the council for themselves.
           - text:
-              {
-                de: "Alle erwachsenen Bewohner, auch Gesellen und Tagelöhner",
-                en: "All adult residents, including journeymen and day labourers",
-              }
-            correct: false
-            info: { de: "Unterschichten hatten kaum Mitsprache.", en: "Lower classes had hardly any say." }
-          - text: { de: "Der Bischof und seine Vögte allein", en: "The bishop and his bailiffs alone" }
+              de: Alle erwachsenen Bewohner, auch Gesellen und Tagelöhner
+              en: All adult residents, including journeymen and day labourers
             correct: false
             info:
-              {
-                de: "Das galt für manche Stadtherren, aber nicht für die Selbstverwaltung des Rates.",
-                en: "That held for some town lords but not for the self-government of the council.",
-              }
+              de: Unterschichten hatten kaum Mitsprache.
+              en: Lower classes had hardly any say.
         explanation:
-          de: "Der Rat war in Patrizierstädten fest in der Hand reicher Familien."
-          en: "In patrician towns the council was firmly in the hands of rich families."
+          de: Der Rat war in Patrizierstädten fest in der Hand reicher Familien.
+          en: In patrician towns the council was firmly in the hands of rich families.
       - type: multiple-choice
         id: selbstverwaltung-reichsstadt
         text:
-          de: "Was galt für eine Reichsstadt? Wähle alle richtigen Aussagen."
-          en: "What applied to an imperial city? Choose all the right statements."
+          de: Was galt für eine Reichsstadt? Wähle alle richtigen Aussagen.
+          en: What applied to an imperial city? Choose all the right statements.
         options:
-          - text: { de: "Sie unterstand direkt dem Kaiser.", en: "It was subject directly to the emperor." }
-            correct: true
-            info: { de: "Das nennt man reichsunmittelbar.", en: "That is called imperial immediacy." }
-          - text: { de: "Sie hatte eigene Gesetze und ein eigenes Gericht.", en: "It had laws and a court of its own." }
-            correct: true
-            info: { de: "Darin war sie weitgehend selbstständig.", en: "In this it was largely independent." }
-          - text: { de: "Sie zahlte Steuern an den Kaiser.", en: "It paid taxes to the emperor." }
-            correct: true
-            info: { de: "Dafür bekam sie ihre Freiheiten.", en: "For this she got her freedoms." }
-          - text: { de: "Ein Fürst bestimmte ihren Rat.", en: "A prince decided its council." }
+          - text:
+              de: Ein Fürst bestimmte ihren Rat.
+              en: A prince decided its council.
             correct: false
-            info: { de: "Sie unterstand keinem Fürsten.", en: "It was subject to no prince." }
+            info:
+              de: Sie unterstand keinem Fürsten.
+              en: It was subject to no prince.
+          - text:
+              de: Sie hatte eigene Gesetze und ein eigenes Gericht.
+              en: It had laws and a court of its own.
+            correct: true
+            info:
+              de: Darin war sie weitgehend selbstständig.
+              en: In this it was largely independent.
+          - text:
+              de: Sie unterstand direkt dem Kaiser.
+              en: It was subject directly to the emperor.
+            correct: true
+            info:
+              de: Das nennt man reichsunmittelbar.
+              en: That is called imperial immediacy.
+          - text:
+              de: Sie zahlte Steuern an den Kaiser.
+              en: It paid taxes to the emperor.
+            correct: true
+            info:
+              de: Dafür bekam sie ihre Freiheiten.
+              en: For this she got her freedoms.
         explanation:
-          de: "Eine Reichsstadt war nah beim Kaiser und weitgehend selbstständig."
-          en: "An imperial city was close to the emperor and largely independent."
+          de: Eine Reichsstadt war nah beim Kaiser und weitgehend selbstständig.
+          en: An imperial city was close to the emperor and largely independent.
       - type: ordering
         id: selbstverwaltung-wege
         text:
-          de: "Wie kam eine Stadt zu ihrer Selbstverwaltung? Bringe die Schritte in die richtige Reihenfolge."
-          en: "How did a town come to its self-government? Put the steps in the right order."
+          de: Wie kam eine Stadt zu ihrer Selbstverwaltung? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did a town come to its self-government? Put the steps in the right order.
         items:
-          - { de: "Der Stadtherr verleiht der Stadt das Stadtrecht", en: "The town lord gives the town its charter" }
-          - { de: "Reiche Familien und Zünfte bilden einen Rat", en: "Rich families and guilds form a council" }
-          - {
-              de: "Der Rat regelt Bau, Markt und Recht der Stadt",
-              en: "The council regulates building, market and justice of the town",
-            }
+          - de: Der Stadtherr verleiht der Stadt das Stadtrecht
+            en: The town lord gives the town its charter
+          - de: Reiche Familien und Zünfte bilden einen Rat
+            en: Rich families and guilds form a council
+          - de: Der Rat regelt Bau, Markt und Recht der Stadt
+            en: The council regulates building, market and justice of the town
         explanation:
-          de: "Das Stadtrecht kommt zuerst. Auf seiner Grundlage bildet sich der Rat und verwaltet die Stadt."
-          en: "The charter comes first. On its basis the council forms and governs the town."
+          de: Das Stadtrecht kommt zuerst. Auf seiner Grundlage bildet sich der Rat und verwaltet die Stadt.
+          en: The charter comes first. On its basis the council forms and governs the town.
       - type: true-false
         id: selbstverwaltung-fuerst
         text:
-          de: "Eine Reichsstadt musste dem Fürsten gehorchen, in dessen Land sie lag."
-          en: "An imperial city had to obey the prince in whose land it lay."
-        answer: false
+          de: Eine Reichsstadt musste Steuern an den Kaiser zahlen.
+          en: An imperial city had to pay taxes to the emperor.
+        answer: true
         explanation:
-          de: "Falsch. Sie unterstand direkt dem Kaiser, nicht einem Fürsten."
-          en: "False. It was subject directly to the emperor, not to a prince."
+          de: Richtig. Dafür unterstand sie direkt dem Kaiser und nicht einem Fürsten.
+          en: Right. In return it was subject directly to the emperor and not to a prince.
   - type: section
     id: urteil
     title:
@@ -181,38 +202,40 @@ blocks:
       - type: multiple-choice
         id: urteil-stadt-belege
         text:
-          de: "Warum zogen Menschen in die Stadt, und wer bestimmte dort? Wähle alle Belege, die stimmen."
-          en: "Why did people move to the town, and who decided there? Choose all the proofs that are right."
+          de: Warum zogen Menschen in die Stadt, und wer bestimmte dort? Wähle alle Belege, die stimmen.
+          en: Why did people move to the town, and who decided there? Choose all the proofs that are right.
         options:
           - text:
-              {
-                de: "Wer ein Jahr und einen Tag in der Stadt lebte, konnte nicht mehr zurückgefordert werden.",
-                en: "Whoever lived in the town for a year and a day could no longer be claimed back.",
-              }
+              de: Wer ein Jahr und einen Tag in der Stadt lebte, konnte nicht mehr zurückgefordert werden.
+              en: Whoever lived in the town for a year and a day could no longer be claimed back.
             correct: true
             info:
-              { de: "Das machte die Stadt für Unfreie anziehend.", en: "That made the town attractive for the unfree." }
-          - text: { de: "Reiche Familien besetzten oft den Rat.", en: "Rich families often filled the council." }
-            correct: true
-            info: { de: "Darum bestimmten wenige, wer entschied.", en: "So a few decided who decided." }
+              de: Das machte die Stadt für Unfreie anziehend.
+              en: That made the town attractive for the unfree.
           - text:
-              { de: "Zünfte regelten Preise, Löhne und Qualität.", en: "Guilds regulated prices, wages and quality." }
+              de: Reiche Familien besetzten oft den Rat.
+              en: Rich families often filled the council.
             correct: true
-            info: { de: "Sie ordneten die Arbeit der Handwerker.", en: "They ordered the work of the craftspeople." }
+            info:
+              de: Darum bestimmten wenige, wer entschied.
+              en: So a few decided who decided.
           - text:
-              {
-                de: "In der Stadt hatten alle Bewohner gleich viel zu sagen.",
-                en: "In the town all residents had an equal say.",
-              }
+              de: In der Stadt hatten alle Bewohner gleich viel zu sagen.
+              en: In the town all residents had an equal say.
             correct: false
             info:
-              {
-                de: "Gesellen, Knechte und Tagelöhner hatten kaum Mitsprache.",
-                en: "Journeymen, farmhands and day labourers had hardly any say.",
-              }
+              de: Gesellen, Knechte und Tagelöhner hatten kaum Mitsprache.
+              en: Journeymen, farmhands and day labourers had hardly any say.
+          - text:
+              de: Zünfte regelten Preise, Löhne und Qualität.
+              en: Guilds regulated prices, wages and quality.
+            correct: true
+            info:
+              de: Sie ordneten die Arbeit der Handwerker.
+              en: They ordered the work of the craftspeople.
         explanation:
-          de: "Die Stadt gab Freiheit vom Grundherrn, aber nicht allen gleiche Macht."
-          en: "The town gave freedom from the lord of the manor but not equal power to everyone."
+          de: Die Stadt gab Freiheit vom Grundherrn, aber nicht allen gleiche Macht.
+          en: The town gave freedom from the lord of the manor but not equal power to everyone.
       - type: single-choice
         id: urteil-stadt-art
         text:
@@ -220,35 +243,29 @@ blocks:
           en: "Jost says: In the town everybody was free and equal. How do you judge that?"
         options:
           - text:
-              de: "Frei vom Grundherrn, aber nicht gleich: Patrizier saßen im Rat, Gesellen und Tagelöhner hatten wenig zu sagen."
-              en: "Free from the lord of the manor but not equal: patricians sat on the council, journeymen and day labourers had little say."
+              de: Das stimmt nicht, denn in der Stadt gab es noch mehr Zwang als auf dem Land.
+              en: That is wrong, because in the town there was even more compulsion than in the countryside.
+            correct: false
+            info:
+              de: Wer in der Stadt lebte, war frei von der Grundherrschaft.
+              en: Whoever lived in the town was free from manorialism.
+          - text:
+              de: Das stimmt, denn in der Stadt gab es keine Unterschiede zwischen den Menschen.
+              en: That is right, because in the town there were no differences between people.
+            correct: false
+            info:
+              de: Die Stadtpyramide zeigt Stufen mit verschiedener Macht.
+              en: The town pyramid shows layers with different power.
+          - text:
+              de: "Frei vom Grundherrn, aber nicht gleich: Reiche regierten, Arme hatten wenig zu sagen."
+              en: "Free from the lord of the manor but not equal: the rich ruled, the poor had little say."
             correct: true
             info:
-              {
-                de: "Ein gutes Urteil trennt Freiheit und Gleichheit.",
-                en: "A good judgement separates freedom and equality.",
-              }
-          - text:
-              de: "Das stimmt, denn in der Stadt gab es keine Unterschiede zwischen den Menschen."
-              en: "That is right, because in the town there were no differences between people."
-            correct: false
-            info:
-              {
-                de: "Die Stadtpyramide zeigt Stufen mit verschiedener Macht.",
-                en: "The town pyramid shows layers with different power.",
-              }
-          - text:
-              de: "Das stimmt nicht, denn in der Stadt gab es noch mehr Zwang als auf dem Land."
-              en: "That is wrong, because in the town there was even more compulsion than in the countryside."
-            correct: false
-            info:
-              {
-                de: "Wer in der Stadt lebte, war frei von der Grundherrschaft.",
-                en: "Whoever lived in the town was free from manorialism.",
-              }
+              de: Ein gutes Urteil trennt Freiheit und Gleichheit.
+              en: A good judgement separates freedom and equality.
         explanation:
-          de: "Freiheit vom Grundherrn bedeutete nicht, dass alle die gleiche Macht hatten."
-          en: "Freedom from the lord of the manor did not mean that everyone had the same power."
+          de: Freiheit vom Grundherrn bedeutete nicht, dass alle die gleiche Macht hatten.
+          en: Freedom from the lord of the manor did not mean that everyone had the same power.
   - type: section
     id: heute
     title:
@@ -264,25 +281,33 @@ blocks:
       - type: matching
         id: heute-spuren
         text:
-          de: "Welche Spur in deiner Stadt passt zu welcher Aufgabe im Mittelalter? Ordne zu."
-          en: "Which trace in your town fits which task in the Middle Ages? Match them."
+          de: Welche Spur in deiner Stadt passt zu welcher Aufgabe im Mittelalter? Ordne zu.
+          en: Which trace in your town fits which task in the Middle Ages? Match them.
         pairs:
-          - {
-              left: { de: "Reste einer Stadtmauer oder ein Stadttor", en: "Remains of a town wall or a town gate" },
-              right: { de: "Schutz der Stadt", en: "Protection of the town" },
-            }
-          - {
-              left: { de: "Ein Marktplatz", en: "A market square" },
-              right: { de: "Handel von Händlern und Handwerkern", en: "Trade of merchants and craftspeople" },
-            }
-          - {
-              left: { de: "Ein altes Rathaus", en: "An old town hall" },
-              right: { de: "Sitz des Rates", en: "Seat of the council" },
-            }
-          - {
-              left: { de: "Die Schmiedegasse", en: "Smith Lane" },
-              right: { de: "Hier wohnten Handwerker eines Berufs", en: "Craftspeople of one trade lived here" },
-            }
+          - left:
+              de: Reste einer Stadtmauer oder ein Stadttor
+              en: Remains of a town wall or a town gate
+            right:
+              de: Schutz der Stadt
+              en: Protection of the town
+          - left:
+              de: Ein Marktplatz
+              en: A market square
+            right:
+              de: Handel von Händlern und Handwerkern
+              en: Trade of merchants and craftspeople
+          - left:
+              de: Ein altes Rathaus
+              en: An old town hall
+            right:
+              de: Sitz des Rates
+              en: Seat of the council
+          - left:
+              de: Die Schmiedegasse
+              en: Smith Lane
+            right:
+              de: Hier wohnten Handwerker eines Berufs
+              en: Craftspeople of one trade lived here
         explanation:
-          de: "Mauer, Markt, Rathaus und Straßennamen sind Spuren der mittelalterlichen Stadt. Sie erzählen von Schutz, Handel, Rat und Zunft."
-          en: "Wall, market, town hall and street names are traces of the medieval town. They tell of protection, trade, council and guild."
+          de: Mauer, Markt, Rathaus und Straßennamen sind Spuren der mittelalterlichen Stadt. Sie erzählen von Schutz, Handel, Rat und Zunft.
+          en: Wall, market, town hall and street names are traces of the medieval town. They tell of protection, trade, council and guild.

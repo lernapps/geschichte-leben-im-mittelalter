@@ -5,7 +5,8 @@ title:
 description:
   de: Erklären, wer wem Land gab und wer dafür Treue und Dienste schuldete.
   en: Explain who gave land to whom and who owed loyalty and services for it.
-competencies: [lehnswesen]
+competencies:
+  - lehnswesen
 blocks:
   - type: section
     id: einstieg
@@ -38,39 +39,72 @@ blocks:
       - type: labelled-figure
         image: images/lehnspyramide.svg
         alt:
-          de: "Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen."
-          en: "A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people."
+          de: Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen.
+          en: A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people.
         caption:
           de: "Die Lehnspyramide. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Darstellung (eigene Zeichnung). Sie vereinfacht: In Wirklichkeit war die Ordnung nicht so ordentlich. Die Bauern gehörten zur Grundherrschaft, nicht zum Lehnswesen. Sie stehen unten, weil sie das Land bearbeiteten."
           en: "The feudal pyramid. Land moves from top to bottom, loyalty and services from bottom to top. Representation (own drawing). It simplifies: in reality the order was not so tidy. The peasants belonged to manorialism, not to feudalism. They stand at the bottom because they worked the land."
         legend: true
         labels:
-          - { marker: "▲", x: 50, y: 4, text: { de: "Wenige Menschen", en: "A few people" } }
-          - { marker: "1", x: 50, y: 19.2, text: { de: "König", en: "King" } }
-          - {
-              marker: "2",
-              x: 50,
-              y: 40.4,
-              text: { de: "Herzöge, Grafen und Bischöfe", en: "Dukes, counts and bishops" },
-            }
-          - { marker: "3", x: 50, y: 61.7, text: { de: "Ritter", en: "Knights" } }
-          - { marker: "4", x: 50, y: 82.9, text: { de: "Bauern", en: "Peasants" } }
-          - { marker: "▼", x: 50, y: 97, text: { de: "Die meisten Menschen", en: "Most people" } }
-        source: { de: eigene Zeichnung, en: own drawing }
+          - marker: ▲
+            x: 50
+            y: 4
+            text:
+              de: Wenige Menschen
+              en: A few people
+          - marker: "1"
+            x: 50
+            y: 19.2
+            text:
+              de: König
+              en: King
+          - marker: "2"
+            x: 50
+            y: 40.4
+            text:
+              de: Herzöge, Grafen und Bischöfe
+              en: Dukes, counts and bishops
+          - marker: "3"
+            x: 50
+            y: 61.7
+            text:
+              de: Ritter
+              en: Knights
+          - marker: "4"
+            x: 50
+            y: 82.9
+            text:
+              de: Bauern
+              en: Peasants
+          - marker: ▼
+            x: 50
+            y: 97
+            text:
+              de: Die meisten Menschen
+              en: Most people
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         author: Oliver Jägle
         licence: CC-BY-4.0
       - type: definition
-        term: { de: Lehen, en: Fief }
+        term:
+          de: Lehen
+          en: Fief
         explanation:
           de: Land oder ein Recht, das ein Herr einem anderen leiht. Das Lehen bleibt geliehen, auch wenn der Vasall es nutzt.
           en: Land or a right that a lord lends to someone else. The fief stays lent, even if the vassal uses it.
       - type: definition
-        term: { de: Vasall, en: Vassal }
+        term:
+          de: Vasall
+          en: Vassal
         explanation:
           de: Ein Mann, der von einem Lehnsherrn ein Lehen erhält und ihm dafür Treue und Kriegsdienst schwört.
           en: A man who receives a fief from a lord and swears loyalty and military service in return.
       - type: definition
-        term: { de: Lehnswesen, en: Feudalism }
+        term:
+          de: Lehnswesen
+          en: Feudalism
         explanation:
           de: Die Ordnung, in der Land gegen Treue und Dienste geliehen wird, vom König bis zum Ritter.
           en: The order in which land is lent in return for loyalty and services, from the king to the knight.
@@ -83,80 +117,103 @@ blocks:
       - type: matching
         id: lehnswesen-pyramide
         text:
-          de: "Das Bild zeigt die Stufen der Lehnspyramide. Ordne jeder Stufe die richtige Gruppe zu."
-          en: "The picture shows the layers of the feudal pyramid. Match each layer to the right group."
+          de: Das Bild zeigt die Stufen der Lehnspyramide. Ordne jeder Stufe die richtige Gruppe zu.
+          en: The picture shows the layers of the feudal pyramid. Match each layer to the right group.
         pairsFrom: material
         material:
           - type: labelled-figure
             image: images/lehnspyramide.svg
             alt:
-              de: "Eine Pyramide aus vier Stufen. Von der Spitze bis zur breiten Basis stehen die Marker 1 König, 2 Herzöge, Grafen und Bischöfe, 3 Ritter und 4 Bauern."
-              en: "A pyramid of four layers. From the tip to the wide base stand the markers 1 king, 2 dukes, counts and bishops, 3 knights and 4 peasants."
+              de: Eine Pyramide aus vier Stufen. Von der Spitze bis zur breiten Basis stehen die Marker 1 König, 2 Herzöge, Grafen und Bischöfe, 3 Ritter und 4 Bauern.
+              en: A pyramid of four layers. From the tip to the wide base stand the markers 1 king, 2 dukes, counts and bishops, 3 knights and 4 peasants.
             legend: false
             labels:
-              - { marker: "1", x: 50, y: 19.2, text: { de: "König", en: "King" } }
-              - {
-                  marker: "2",
-                  x: 50,
-                  y: 40.4,
-                  text: { de: "Herzöge, Grafen und Bischöfe", en: "Dukes, counts and bishops" },
-                }
-              - { marker: "3", x: 50, y: 61.7, text: { de: "Ritter", en: "Knights" } }
-              - { marker: "4", x: 50, y: 82.9, text: { de: "Bauern", en: "Peasants" } }
-            source: { de: eigene Zeichnung, en: own drawing }
+              - marker: "1"
+                x: 50
+                y: 19.2
+                text:
+                  de: König
+                  en: King
+              - marker: "2"
+                x: 50
+                y: 40.4
+                text:
+                  de: Herzöge, Grafen und Bischöfe
+                  en: Dukes, counts and bishops
+              - marker: "3"
+                x: 50
+                y: 61.7
+                text:
+                  de: Ritter
+                  en: Knights
+              - marker: "4"
+                x: 50
+                y: 82.9
+                text:
+                  de: Bauern
+                  en: Peasants
+            source:
+              de: eigene Zeichnung
+              en: own drawing
             author: Oliver Jägle
             licence: CC-BY-4.0
         distractors:
-          - { de: "Kaufleute", en: "Merchants" }
+          - de: Kaufleute
+            en: Merchants
         explanation:
-          de: "Der König gibt Land an Fürsten und Bischöfe. Sie geben Teile an Ritter weiter. Auf dem Land arbeiten die Bauern, die selbst kein Lehen bekommen."
-          en: "The king gives land to princes and bishops. They pass parts of it on to knights. The peasants work on the land and get no fief themselves."
+          de: Der König gibt Land an Fürsten und Bischöfe. Sie geben Teile an Ritter weiter. Auf dem Land arbeiten die Bauern, die selbst kein Lehen bekommen.
+          en: The king gives land to princes and bishops. They pass parts of it on to knights. The peasants work on the land and get no fief themselves.
       - type: single-choice
         id: lehnswesen-gegenleistung
         text:
-          de: "Gerhard bekommt vom Grafen ein Lehen. Was muss er dem Grafen dafür versprechen?"
-          en: "Gerhard gets a fief from the count. What must he promise the count for it?"
+          de: Gerhard bekommt vom Grafen ein Lehen. Was muss er dem Grafen dafür versprechen?
+          en: Gerhard gets a fief from the count. What must he promise the count for it?
         options:
-          - text: { de: "Treue und Kriegsdienst", en: "Loyalty and military service" }
+          - text:
+              de: Treue und Kriegsdienst
+              en: Loyalty and military service
             correct: true
             info:
-              {
-                de: "Genau das schwört ein Vasall seinem Lehnsherrn.",
-                en: "That is exactly what a vassal swears to his lord.",
-              }
+              de: Genau das schwört ein Vasall seinem Lehnsherrn.
+              en: That is exactly what a vassal swears to his lord.
           - text:
-              de: "Jedes Jahr einen Teil der Ernte, wie die Bauern"
-              en: "Every year a part of the harvest, like the peasants"
+              de: Einen Kaufpreis in Silber für das Land
+              en: A purchase price in silver for the land
             correct: false
             info:
-              de: "Abgaben von der Ernte schuldeten die Bauern. Ein Ritter dient mit dem Schwert."
-              en: "The peasants owed dues from the harvest. A knight serves with the sword."
-          - text: { de: "Einen Kaufpreis in Silber für das Land", en: "A purchase price in silver for the land" }
+              de: Ein Lehen wird nicht gekauft, sondern geliehen. Der Preis ist Treue.
+              en: A fief is not bought but lent. The price is loyalty.
+          - text:
+              de: Jedes Jahr einen Teil der Ernte, wie die Bauern
+              en: Every year a part of the harvest, like the peasants
             correct: false
             info:
-              de: "Ein Lehen wird nicht gekauft, sondern geliehen. Der Preis ist Treue."
-              en: "A fief is not bought but lent. The price is loyalty."
+              de: Abgaben von der Ernte schuldeten die Bauern. Ein Ritter dient mit dem Schwert.
+              en: The peasants owed dues from the harvest. A knight serves with the sword.
         explanation:
           de: "Land gegen Treue und Dienste: Darum nennt man es geliehenes Gut."
           en: "Land for loyalty and services: that is why it is called lent property."
       - type: true-false
         id: lehnswesen-eigentum
         text:
-          de: "Ein Lehen gehörte dem Vasallen wie ein gekauftes Stück Land. Er konnte damit tun, was er wollte."
-          en: "A fief belonged to the vassal like a piece of land he had bought. He could do with it what he wanted."
-        answer: false
+          de: Ein Vasall schuldete seinem Lehnsherrn auch dann noch Treue und Kriegsdienst, wenn er das Lehen schon besaß.
+          en: A vassal still owed his lord loyalty and military service even when he already held the fief.
+        answer: true
         explanation:
-          de: "Falsch. Ein Lehen ist geliehen. Das Land blieb mit dem Herrn verbunden, und der Vasall schuldete ihm weiter Treue und Dienste."
-          en: "False. A fief is lent. The land stayed tied to the lord, and the vassal still owed him loyalty and services."
+          de: Richtig. Ein Lehen ist geliehen. Treue und Dienste blieben Pflicht.
+          en: Right. A fief is lent. Loyalty and services stayed a duty.
       - type: ordering
         id: lehnswesen-kette
         text:
-          de: "Wie wanderte das Land durch die Ordnung? Bringe die Schritte in die Reihenfolge, vom König bis zu den Bauern."
-          en: "How did land pass through the order? Put the steps in order, from the king down to the peasants."
+          de: Wie wanderte das Land durch die Ordnung? Bringe die Schritte in die Reihenfolge, vom König bis zu den Bauern.
+          en: How did land pass through the order? Put the steps in order, from the king down to the peasants.
         items:
-          - { de: Der König leiht einem Herzog Land, en: The king lends land to a duke }
-          - { de: Der Herzog leiht einem Ritter einen Teil davon, en: The duke lends a part of it to a knight }
-          - { de: Der Ritter lässt Bauern das Land bearbeiten, en: The knight has peasants work the land }
+          - de: Der König leiht einem Herzog Land
+            en: The king lends land to a duke
+          - de: Der Herzog leiht einem Ritter einen Teil davon
+            en: The duke lends a part of it to a knight
+          - de: Der Ritter lässt Bauern das Land bearbeiten
+            en: The knight has peasants work the land
         explanation:
-          de: "Das Land wandert von oben nach unten. Ganz unten arbeiten die Bauern darauf."
-          en: "The land passes from top to bottom. At the very bottom the peasants work on it."
+          de: Das Land wandert von oben nach unten. Ganz unten arbeiten die Bauern darauf.
+          en: The land passes from top to bottom. At the very bottom the peasants work on it.

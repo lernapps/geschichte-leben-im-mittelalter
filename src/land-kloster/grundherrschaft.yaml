@@ -5,7 +5,8 @@ title:
 description:
   de: Erklären, wie Bauern in der Grundherrschaft lebten und arbeiteten, mit Abgaben, Frondiensten und Dreifelderwirtschaft.
   en: Explain how peasants lived and worked under manorialism, with dues, forced labour and the three-field system.
-competencies: [grundherrschaft]
+competencies:
+  - grundherrschaft
 blocks:
   - type: section
     id: einstieg
@@ -17,26 +18,61 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 800, bis: 1500, name: { de: "Leben im Mittelalter", en: "Life in the Middle Ages" } }
+          abschnitt:
+            von: 800
+            bis: 1500
+            name:
+              de: Leben im Mittelalter
+              en: Life in the Middle Ages
           frueher:
-            - { name: { de: "Rom", en: "Rome" }, jahr: -753 }
-            - { name: { de: "Frankenreich", en: "Frankish Empire" }, jahr: 500 }
+            - name:
+                de: Rom
+                en: Rome
+              jahr: -753
+            - name:
+                de: Frankenreich
+                en: Frankish Empire
+              jahr: 500
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
-            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: long timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
             satz:
               de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und dem Beginn des Frankenreichs."
               en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the beginning of the Frankish Empire."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
         nojs:
           de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
           en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
@@ -53,18 +89,40 @@ blocks:
       - type: labelled-figure
         image: images/wimmelbild-2.svg
         alt:
-          de: "Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Der Fronhof, ein größeres Haus, steht links vom Dorf, 2 die Bauernfamilie zwischen den Häusern. 3 Rechts vom Dorf liegen drei Felder, auf den Hügeln stehen links die Burg und rechts 4 das Kloster."
-          en: "Drawing of a landscape. In the middle lies a village with a church. 1 The manor farm, a larger house, stands to the left of the village, 2 the farming family between the houses. 3 To the right of the village lie three fields. On the hills stand the castle on the left and 4 the monastery on the right."
+          de: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Der Fronhof, ein größeres Haus, steht links vom Dorf, 2 die Bauernfamilie zwischen den Häusern. 3 Rechts vom Dorf liegen drei Felder, auf den Hügeln stehen links die Burg und rechts 4 das Kloster.
+          en: Drawing of a landscape. In the middle lies a village with a church. 1 The manor farm, a larger house, stands to the left of the village, 2 the farming family between the houses. 3 To the right of the village lie three fields. On the hills stand the castle on the left and 4 the monastery on the right.
         caption:
           de: "Das Wimmelbild wächst: Jetzt gibt es den Fronhof und das Kloster. Darstellung (eigene Zeichnung, erfundene Figuren)."
-          en: "The busy picture grows: now there are the manor farm and the monastery. Representation (own drawing, invented figures)."
+          en: "The busy scene grows: now there are the manor farm and the monastery. Representation (own drawing, invented figures)."
         legend: true
         labels:
-          - { marker: "1", x: 32, y: 62, text: { de: Fronhof, en: Manor farm } }
-          - { marker: "2", x: 49, y: 77, text: { de: Bauernfamilie, en: Farming family } }
-          - { marker: "3", x: 80, y: 64, text: { de: Felder, en: Fields } }
-          - { marker: "4", x: 82, y: 42, text: { de: Kloster, en: Monastery } }
-        source: { de: eigene Zeichnung, en: own drawing }
+          - marker: "1"
+            x: 32
+            y: 62
+            text:
+              de: Fronhof
+              en: Manor farm
+          - marker: "2"
+            x: 49
+            y: 77
+            text:
+              de: Bauernfamilie
+              en: Farming family
+          - marker: "3"
+            x: 80
+            y: 64
+            text:
+              de: Felder
+              en: Fields
+          - marker: "4"
+            x: 82
+            y: 42
+            text:
+              de: Kloster
+              en: Monastery
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         author: Oliver Jägle
         licence: CC-BY-4.0
   - type: section
@@ -84,25 +142,34 @@ blocks:
           de: Was sich Herr und Bauern schuldeten
           en: What lord and peasants owed each other
         header:
-          - { de: "Der Grundherr", en: "The lord of the manor" }
-          - { de: "Die Bauern", en: "The peasants" }
+          - de: Der Grundherr
+            en: The lord of the manor
+          - de: Die Bauern
+            en: The peasants
         rows:
-          - - {
-                de: "gibt Schutz und Hilfe, zum Beispiel bei Missernte",
-                en: "gives protection and help, for example in a bad harvest",
-              }
-            - { de: "leisten Gehorsam", en: "give obedience" }
-          - - { de: "überlässt ihnen Land zum Bewirtschaften", en: "lets them farm land" }
-            - { de: "geben Abgaben von der Ernte", en: "hand over dues from the harvest" }
-          - - { de: "spricht Recht im Dorf", en: "judges in the village" }
-            - { de: "leisten Frondienst auf dem Land des Herrn", en: "do forced labour on the lord's land" }
+          - - de: gibt Schutz und Hilfe, zum Beispiel bei Missernte
+              en: gives protection and help, for example in a bad harvest
+            - de: leisten Gehorsam
+              en: give obedience
+          - - de: überlässt ihnen Land zum Bewirtschaften
+              en: lets them farm land
+            - de: geben Abgaben von der Ernte
+              en: hand over dues from the harvest
+          - - de: spricht Recht im Dorf
+              en: judges in the village
+            - de: leisten Frondienst auf dem Land des Herrn
+              en: do forced labour on the lord's land
       - type: definition
-        term: { de: Grundherrschaft, en: Manorialism }
+        term:
+          de: Grundherrschaft
+          en: Manorialism
         explanation:
           de: Die Ordnung, in der ein Grundherr Land besitzt und die Bauern darauf von ihm abhängig sind. Sie schulden ihm Abgaben und Dienste, er schuldet ihnen Schutz.
           en: The order in which a lord owns land and the peasants on it depend on him. They owe him dues and services, he owes them protection.
       - type: definition
-        term: { de: Frondienst, en: Forced labour }
+        term:
+          de: Frondienst
+          en: Forced labour
         explanation:
           de: Arbeit, die Bauern ohne Lohn für ihren Grundherrn leisteten, zum Beispiel Pflügen auf seinem Land.
           en: Work that peasants did without pay for their lord, for example ploughing on his land.
@@ -115,36 +182,40 @@ blocks:
       - type: labelled-figure
         image: images/dreifelder.svg
         alt:
-          de: "Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache."
-          en: "Three fields of equal size side by side. 1 The first is drawn with furrows for winter grain, 2 the second with green stalks for summer grain, 3 the third with grass and dots as fallow."
+          de: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache.
+          en: Three fields of equal size side by side. 1 The first is drawn with furrows for winter grain, 2 the second with green stalks for summer grain, 3 the third with grass and dots as fallow.
         caption:
           de: "Die drei Felder im Jahreslauf. Ein Idealbild: In Wirklichkeit lagen die Felder nicht so ordentlich beieinander. Darstellung (eigene Zeichnung)."
           en: "The three fields in a year. An ideal picture: in reality the fields did not lie so neatly together. Representation (own drawing)."
         legend: true
         labels:
-          - {
-              marker: "1",
-              x: 17.5,
-              y: 50,
-              text: { de: "Wintergetreide, im Herbst gesät", en: "Winter grain, sown in autumn" },
-            }
-          - {
-              marker: "2",
-              x: 50,
-              y: 50,
-              text: { de: "Sommergetreide, im Frühjahr gesät", en: "Summer grain, sown in spring" },
-            }
-          - {
-              marker: "3",
-              x: 82.5,
-              y: 50,
-              text: { de: "Brache: ruht und dient als Weide", en: "Fallow: rests and serves as pasture" },
-            }
-        source: { de: eigene Zeichnung, en: own drawing }
+          - marker: "1"
+            x: 17.5
+            y: 50
+            text:
+              de: Wintergetreide, im Herbst gesät
+              en: Winter grain, sown in autumn
+          - marker: "2"
+            x: 50
+            y: 50
+            text:
+              de: Sommergetreide, im Frühjahr gesät
+              en: Summer grain, sown in spring
+          - marker: "3"
+            x: 82.5
+            y: 50
+            text:
+              de: "Brache: ruht und dient als Weide"
+              en: "Fallow: rests and serves as pasture"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         author: Oliver Jägle
         licence: CC-BY-4.0
       - type: definition
-        term: { de: Dreifelderwirtschaft, en: Three-field system }
+        term:
+          de: Dreifelderwirtschaft
+          en: Three-field system
         explanation:
           de: Eine Art zu Ackern, bei der das Land in drei Teile geteilt ist. Ein Teil trägt Wintergetreide, einer Sommergetreide, einer ruht als Brache.
           en: A way of farming in which the land is divided into three parts. One part bears winter grain, one summer grain, one rests as fallow.
@@ -159,34 +230,36 @@ blocks:
           de: Quellenkärtchen zur Urkunde König Arnulfs
           en: Source card for King Arnulf's charter
         header:
-          - { de: Frage, en: Question }
-          - { de: Antwort, en: Answer }
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
         rowHeaders: true
         rows:
-          - - { de: "Was?", en: "What?" }
-            - {
-                de: "Eine Urkunde über Bauern, die einem Herrn unterstellt werden",
-                en: "A charter about peasants who are placed under a lord",
-              }
-          - - { de: "Wer?", en: "Who?" }
-            - { de: "König Arnulf", en: "King Arnulf" }
-          - - { de: "Wann?", en: "When?" }
-            - { de: "893", en: "893" }
-          - - { de: "Für wen?", en: "For whom?" }
-            - {
-                de: "Für den Herrn, dem die Bauern unterstellt wurden",
-                en: "For the lord under whom the peasants were placed",
-              }
-          - - { de: "Warum?", en: "Why?" }
-            - {
-                de: "Die Urkunde sollte die Rechte und Pflichten festhalten.",
-                en: "The charter was meant to record rights and duties.",
-              }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
-            - {
-                de: "Überrest: eine Rechtsurkunde, nicht zum Erzählen geschrieben",
-                en: "Unintentional: a legal charter, not written to tell a story",
-              }
+          - - de: Was?
+              en: What?
+            - de: Eine Urkunde über Bauern, die einem Herrn unterstellt werden
+              en: A charter about peasants who are placed under a lord
+          - - de: Wer?
+              en: Who?
+            - de: König Arnulf
+              en: King Arnulf
+          - - de: Wann?
+              en: When?
+            - de: "893"
+              en: "893"
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den Herrn, dem die Bauern unterstellt wurden
+              en: For the lord under whom the peasants were placed
+          - - de: Warum?
+              en: Why?
+            - de: Die Urkunde sollte die Rechte und Pflichten festhalten.
+              en: The charter was meant to record rights and duties.
+          - - de: Überrest oder Tradition?
+              en: Trace or message?
+            - de: "Überrest: eine Rechtsurkunde, nicht zum Erzählen geschrieben"
+              en: "Trace: a legal charter, not written to tell a story"
   - type: section
     id: uebung
     title:
@@ -196,20 +269,22 @@ blocks:
       - type: number
         id: grundherrschaft-brache
         text:
-          de: "Ein Dorf bewirtschaftet 90 Hektar Ackerland in der Dreifelderwirtschaft. Wie viele Hektar liegen in einem Jahr brach?"
-          en: "A village farms 90 hectares of arable land in the three-field system. How many hectares lie fallow in one year?"
+          de: Ein Dorf bewirtschaftet 90 Hektar Ackerland in der Dreifelderwirtschaft. Wie viele Hektar liegen in einem Jahr brach?
+          en: A village farms 90 hectares of arable land in the three-field system. How many hectares lie fallow in one year?
         answer: 30
         tolerance: 0
-        unit: { de: Hektar, en: hectares }
+        unit:
+          de: Hektar
+          en: hectares
         mistakes:
           - answer: 45
             message:
-              de: "Das wäre die Hälfte. Mit Dreifelderwirtschaft ruht nur ein Drittel."
-              en: "That would be half. With the three-field system only a third rests."
+              de: Das wäre die Hälfte. Mit Dreifelderwirtschaft ruht nur ein Drittel.
+              en: That would be half. With the three-field system only a third rests.
           - answer: 60
             message:
-              de: "Das sind zwei Drittel. Das sind die beiden bestellten Felder, nicht die Brache."
-              en: "That is two thirds. Those are the two fields in use, not the fallow."
+              de: Das sind zwei Drittel. Das sind die beiden bestellten Felder, nicht die Brache.
+              en: That is two thirds. Those are the two fields in use, not the fallow.
         explanation:
           de: "Das Land ist in drei gleiche Teile geteilt. Einer ruht als Brache: ein Drittel von 90 Hektar sind 30 Hektar."
           en: "The land is divided into three equal parts. One rests as fallow: a third of 90 hectares is 30 hectares."
@@ -219,59 +294,62 @@ blocks:
           de: "Jost hört, was im Dorf geschieht. Ordne zu: Wer schuldet es wem?"
           en: "Jost hears what happens in the village. Match each: who owes it to whom?"
         pairs:
-          - {
-              left:
-                { de: "Einen Teil der Ernte zum Fronhof bringen", en: "Bring a part of the harvest to the manor farm" },
-              right: { de: "Abgabe der Bauern", en: "Due of the peasants" },
-            }
-          - {
-              left: { de: "Ohne Lohn auf dem Feld des Herrn pflügen", en: "Plough the lord's field without pay" },
-              right: { de: "Frondienst der Bauern", en: "Forced labour of the peasants" },
-            }
-          - {
-              left: { de: "Bei Missernte Hilfe geben", en: "Give help in a bad harvest" },
-              right: { de: "Schutz durch den Herrn", en: "Protection by the lord" },
-            }
+          - left:
+              de: Einen Teil der Ernte zum Fronhof bringen
+              en: Bring a part of the harvest to the manor farm
+            right:
+              de: Abgabe der Bauern
+              en: Due of the peasants
+          - left:
+              de: Ohne Lohn auf dem Feld des Herrn pflügen
+              en: Plough the lord's field without pay
+            right:
+              de: Frondienst der Bauern
+              en: Forced labour of the peasants
+          - left:
+              de: Bei Missernte Hilfe geben
+              en: Give help in a bad harvest
+            right:
+              de: Schutz durch den Herrn
+              en: Protection by the lord
         explanation:
-          de: "Die Bauern schuldeten Abgaben und Frondienst. Der Herr schuldete Schutz und Hilfe."
-          en: "The peasants owed dues and forced labour. The lord owed protection and help."
+          de: Die Bauern schuldeten Abgaben und Frondienst. Der Herr schuldete Schutz und Hilfe.
+          en: The peasants owed dues and forced labour. The lord owed protection and help.
       - type: single-choice
         id: grundherrschaft-quelle
         text:
-          de: "Was zeigt die Urkunde König Arnulfs über die Bauern?"
-          en: "What does King Arnulf's charter show about the peasants?"
+          de: Was zeigt die Urkunde König Arnulfs über die Bauern?
+          en: What does King Arnulf's charter show about the peasants?
         options:
           - text:
-              de: "Sie sollten ihrem Herrn dienen und bekamen dafür Schutz und Herrschaft."
-              en: "They were to serve their lord and got protection and rule for it."
+              de: Sie bekamen vom König Lohn für ihre Arbeit auf dem Feld.
+              en: They got wages from the king for their work in the field.
+            correct: false
+            info:
+              de: Von Lohn steht dort nichts. Frondienst war unbezahlt.
+              en: Nothing about wages is there. Forced labour was unpaid.
+          - text:
+              de: Sie sollten ihrem Herrn dienen und bekamen dafür Schutz und Herrschaft.
+              en: They were to serve their lord and got protection and rule for it.
             correct: true
             info:
-              {
-                de: "So fasst die Nacherzählung die Urkunde zusammen.",
-                en: "That is how the retelling sums up the charter.",
-              }
+              de: So fasst die Nacherzählung die Urkunde zusammen.
+              en: That is how the retelling sums up the charter.
           - text:
-              de: "Sie wurden freie Besitzer ihres Landes und mussten nichts abgeben."
-              en: "They became free owners of their land and had to give nothing."
-            correct: false
-            info: { de: "Die Urkunde bindet sie an einen Herrn.", en: "The charter ties them to a lord." }
-          - text:
-              de: "Sie bekamen vom König Lohn für ihre Arbeit auf dem Feld."
-              en: "They got wages from the king for their work in the field."
+              de: Sie wurden freie Besitzer ihres Landes und mussten nichts abgeben.
+              en: They became free owners of their land and had to give nothing.
             correct: false
             info:
-              {
-                de: "Von Lohn steht dort nichts. Frondienst war unbezahlt.",
-                en: "Nothing about wages is there. Forced labour was unpaid.",
-              }
+              de: Die Urkunde bindet sie an einen Herrn.
+              en: The charter ties them to a lord.
         explanation:
-          de: "Eine Rechtsurkunde zeigt, wie ein Herrscher Pflichten ordnete, aber nicht, wie die Bauern es erlebten."
-          en: "A legal charter shows how a ruler set duties, but not how the peasants experienced it."
+          de: Eine Rechtsurkunde zeigt, wie ein Herrscher Pflichten ordnete, aber nicht, wie die Bauern es erlebten.
+          en: A legal charter shows how a ruler set duties, but not how the peasants experienced it.
       - type: true-false
         id: grundherrschaft-sachen
         text:
-          de: "In der Grundherrschaft hatten Bauern keinen Anspruch auf Schutz, weil sie dem Herrn wie Sachen gehörten."
-          en: "Under manorialism peasants had no claim to protection, because they belonged to the lord like objects."
+          de: In der Grundherrschaft hatten Bauern keinen Anspruch auf Schutz, weil sie dem Herrn wie Sachen gehörten.
+          en: Under manorialism peasants had no claim to protection, because they belonged to the lord like objects.
         answer: false
         explanation:
           de: "Falsch. Der Herr hatte auch Pflichten: Schutz, Hilfe in Not und Recht im Dorf. Wie stark die Bauern gebunden waren, war verschieden."

@@ -5,7 +5,8 @@ title:
 description:
   de: Erklären, warum das Leben in der Stadt für viele Menschen anziehend war.
   en: Explain why life in the town was attractive for many people.
-competencies: [stadtluft-macht-frei]
+competencies:
+  - stadtluft-macht-frei
 blocks:
   - type: section
     id: einstieg
@@ -40,27 +41,31 @@ blocks:
           de: Zwei Wege für Jost
           en: Two ways for Jost
         header:
-          - { de: "Wo?", en: "Where?" }
-          - { de: "Was gilt für Jost?", en: "What applies to Jost?" }
+          - de: Wo?
+            en: Where?
+          - de: Was gilt für Jost?
+            en: What applies to Jost?
         rowHeaders: true
         rows:
-          - - { de: "Im Dorf", en: "In the village" }
-            - {
-                de: "Er ist an den Grundherrn gebunden und schuldet Abgaben und Frondienst.",
-                en: "He is tied to the lord of the manor and owes dues and forced labour.",
-              }
-          - - { de: "In der Stadt", en: "In the town" }
-            - {
-                de: "Nach Jahr und Tag kann der Herr ihn nicht mehr zurückfordern.",
-                en: "After a year and a day his lord can no longer claim him back.",
-              }
+          - - de: Im Dorf
+              en: In the village
+            - de: Er ist an den Grundherrn gebunden und schuldet Abgaben und Frondienst.
+              en: He is tied to the lord of the manor and owes dues and forced labour.
+          - - de: In der Stadt
+              en: In the town
+            - de: Nach Jahr und Tag kann der Herr ihn nicht mehr zurückfordern.
+              en: After a year and a day his lord can no longer claim him back.
       - type: definition
-        term: { de: Bürger, en: Burgher }
+        term:
+          de: Bürger
+          en: Burgher
         explanation:
           de: Ein Mensch, der in einer Stadt das Bürgerrecht hat. Er ist nicht mehr an einen Grundherrn gebunden.
           en: A person who has the right of citizenship in a town. He is no longer tied to a lord of the manor.
       - type: definition
-        term: { de: Unfreier, en: Unfree person }
+        term:
+          de: Unfreier
+          en: Unfree person
         explanation:
           de: Ein Mensch, der rechtlich an seinen Herrn gebunden war und nicht frei wegziehen durfte.
           en: A person who was legally tied to his lord and was not allowed to move away freely.
@@ -76,137 +81,133 @@ blocks:
           de: "Josts Weg zur Freiheit: Bringe die Schritte in die richtige Reihenfolge."
           en: "Jost's way to freedom: put the steps in the right order."
         items:
-          - { de: Jost flieht aus dem Dorf in die Stadt, en: Jost runs away from the village to the town }
-          - {
-              de: "Er lebt unerkannt in der Stadt, bis die Frist abgelaufen ist",
-              en: "He lives unnoticed in the town until the time limit has passed",
-            }
-          - { de: Sein Herr kann ihn nicht mehr zurückfordern, en: His lord can no longer claim him back }
+          - de: Jost flieht aus dem Dorf in die Stadt
+            en: Jost runs away from the village to the town
+          - de: Er lebt unerkannt in der Stadt, bis die Frist abgelaufen ist
+            en: He lives unnoticed in the town until the time limit has passed
+          - de: Sein Herr kann ihn nicht mehr zurückfordern
+            en: His lord can no longer claim him back
         explanation:
-          de: "Erst nach Jahr und Tag war der Flüchtling frei. Vorher konnte der Herr ihn mit Zeugen zurückholen."
-          en: "Only after a year and a day was the runaway free. Before that the lord could bring him back with witnesses."
+          de: Erst nach Jahr und Tag war der Flüchtling frei. Vorher konnte der Herr ihn mit Zeugen zurückholen.
+          en: Only after a year and a day was the runaway free. Before that the lord could bring him back with witnesses.
       - type: single-choice
         id: stadtluft-fall
         text:
-          de: "Jost lebt seit mehr als einem Jahr und einem Tag unentdeckt in der Stadt. Sein Herr findet ihn. Darf er Jost zurückholen?"
-          en: "Jost has lived undiscovered in the town for more than a year and a day. His lord finds him. May he bring Jost back?"
+          de: Jost lebt seit mehr als einem Jahr und einem Tag unentdeckt in der Stadt. Sein Herr findet ihn. Darf er Jost zurückholen?
+          en: Jost has lived undiscovered in the town for more than a year and a day. His lord finds him. May he bring Jost back?
         options:
           - text:
-              de: "Nein, nach Jahr und Tag konnte ein Herr den Flüchtling nicht mehr zurückfordern."
-              en: "No, after a year and a day a lord could no longer claim the runaway back."
+              de: Nein, die Frist war abgelaufen, der Flüchtling war nun ein Stadtbewohner.
+              en: No, the time limit had passed and the runaway was now a town resident.
             correct: true
             info:
-              {
-                de: "Das ist der Grundsatz Stadtluft macht frei.",
-                en: "That is the principle town air makes you free.",
-              }
+              de: Das ist der Grundsatz Stadtluft macht frei.
+              en: That is the principle town air makes you free.
           - text:
-              de: "Ja, ein Bauer blieb für immer an seinen Herrn gebunden."
-              en: "Yes, a peasant stayed tied to his lord for ever."
+              de: Ja, aber nur, wenn der Bürgermeister es erlaubt.
+              en: Yes, but only if the mayor allows it.
             correct: false
             info:
-              {
-                de: "Für Flüchtlinge in der Stadt galt die Frist von Jahr und Tag.",
-                en: "For runaways in the town the time limit of a year and a day applied.",
-              }
+              de: Nach der Frist half dem Herrn auch keine Erlaubnis mehr.
+              en: After the time limit no permission helped the lord any more.
           - text:
-              de: "Ja, aber nur, wenn der Bürgermeister es erlaubt."
-              en: "Yes, but only if the mayor allows it."
+              de: Ja, ein Bauer blieb für immer an seinen Herrn gebunden.
+              en: Yes, a peasant stayed tied to his lord for ever.
             correct: false
             info:
-              {
-                de: "Nach der Frist half dem Herrn auch keine Erlaubnis mehr.",
-                en: "After the time limit no permission helped the lord any more.",
-              }
+              de: Für Flüchtlinge in der Stadt galt die Frist von Jahr und Tag.
+              en: For runaways in the town the time limit of a year and a day applied.
         explanation:
-          de: "Die Frist von Jahr und Tag befreite den Flüchtling von seinem Herrn."
-          en: "The time limit of a year and a day freed the runaway from his lord."
+          de: Die Frist von Jahr und Tag befreite den Flüchtling von seinem Herrn.
+          en: The time limit of a year and a day freed the runaway from his lord.
       - type: multiple-choice
         id: stadtluft-gruende
         text:
-          de: "Warum zogen viele Menschen in die Stadt? Wähle alle Gründe."
-          en: "Why did many people move to the town? Choose all the reasons."
+          de: Warum zogen viele Menschen in die Stadt? Wähle alle Gründe.
+          en: Why did many people move to the town? Choose all the reasons.
         options:
           - text:
-              {
-                de: "Sie konnten dort nach Jahr und Tag nicht mehr zurückgeholt werden.",
-                en: "There they could no longer be brought back after a year and a day.",
-              }
+              de: Sie konnten dort nach Jahr und Tag nicht mehr zurückgeholt werden.
+              en: There they could no longer be brought back after a year and a day.
             correct: true
             info:
-              { de: "Das machte die Stadt für Unfreie attraktiv.", en: "That made the town attractive for the unfree." }
+              de: Das machte die Stadt für Unfreie attraktiv.
+              en: That made the town attractive for the unfree.
           - text:
-              { de: "Es gab dort Arbeit im Handwerk und im Handel.", en: "There was work in crafts and trade there." }
+              de: Dort galten die Regeln des Grundherrn weiter.
+              en: The rules of the lord of the manor still applied there.
+            correct: false
+            info:
+              de: In der Stadt galt das Stadtrecht, nicht die Grundherrschaft.
+              en: In the town the town charter applied, not manorialism.
+          - text:
+              de: Es gab dort Arbeit im Handwerk und im Handel.
+              en: There was work in crafts and trade there.
             correct: true
-            info: { de: "Handwerk und Handel wuchsen in den Städten.", en: "Crafts and trade grew in the towns." }
+            info:
+              de: Handwerk und Handel wuchsen in den Städten.
+              en: Crafts and trade grew in the towns.
           - text:
-              {
-                de: "Dort gab es keine Regeln, jeder durfte tun, was er wollte.",
-                en: "There were no rules there, everyone could do what he wanted.",
-              }
+              de: Dort gab es keine Zünfte und keine Regeln für Handwerker.
+              en: There were no guilds and no rules for craftspeople there.
             correct: false
-            info: { de: "Die Stadt hatte ihr eigenes Recht mit Regeln.", en: "The town had its own law with rules." }
-          - text:
-              {
-                de: "Die Stadt schenkte jedem Neuen ein Haus und Land.",
-                en: "The town gave every newcomer a house and land.",
-              }
-            correct: false
-            info: { de: "Davon ist nichts bekannt.", en: "Nothing of the kind is known." }
+            info:
+              de: In den Städten gab es Zünfte, die das Handwerk regelten.
+              en: In the towns there were guilds that regulated crafts.
         explanation:
-          de: "Freiheit von der Grundherrschaft und Arbeit machten die Stadt anziehend."
-          en: "Freedom from manorialism and work made the town attractive."
+          de: Freiheit von der Grundherrschaft und Arbeit machten die Stadt anziehend.
+          en: Freedom from manorialism and work made the town attractive.
       - type: matching
         id: stadtluft-begriffe
         text:
-          de: "Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu."
-          en: "Jost hears new words. Match each word to its meaning."
+          de: Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu.
+          en: Jost hears new words. Match each word to its meaning.
         pairs:
-          - {
-              left: { de: Unfreier, en: Unfree person },
-              right: { de: "Rechtlich an einen Herrn gebunden", en: "Legally tied to a lord" },
-            }
-          - {
-              left: { de: Bürger, en: Burgher },
-              right:
-                {
-                  de: "Stadtbewohner mit Bürgerrecht, frei vom Grundherrn",
-                  en: "Town resident with citizenship, free from the lord of the manor",
-                },
-            }
-          - {
-              left: { de: "Jahr und Tag", en: "Year and a day" },
-              right:
-                {
-                  de: "Die Frist, nach der ein Flüchtling nicht mehr zurückgefordert wurde",
-                  en: "The time limit after which a runaway could no longer be claimed back",
-                },
-            }
+          - left:
+              de: Unfreier
+              en: Unfree person
+            right:
+              de: Rechtlich an einen Herrn gebunden
+              en: Legally tied to a lord
+          - left:
+              de: Bürger
+              en: Burgher
+            right:
+              de: Stadtbewohner mit Bürgerrecht, frei vom Grundherrn
+              en: Town resident with citizenship, free from the lord of the manor
+          - left:
+              de: Jahr und Tag
+              en: Year and a day
+            right:
+              de: Die Frist, nach der ein Flüchtling nicht mehr zurückgefordert wurde
+              en: The time limit after which a runaway could no longer be claimed back
         explanation:
-          de: "Unfreier, Bürger und die Frist gehören zum Grundsatz Stadtluft macht frei."
-          en: "Unfree person, burgher and the time limit belong to the principle town air makes you free."
+          de: Unfreier, Bürger und die Frist gehören zum Grundsatz Stadtluft macht frei.
+          en: Unfree person, burgher and the time limit belong to the principle town air makes you free.
       - type: number
         id: stadtluft-zeugen
         text:
-          de: "Josts Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen brauchte er nach dem Rechtsgrundsatz?"
-          en: "Jost's lord wants to prove that Jost is bound to him. How many witnesses did he need under the legal principle?"
+          de: Josts Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen brauchte er nach dem Rechtsgrundsatz?
+          en: Jost's lord wants to prove that Jost is bound to him. How many witnesses did he need under the legal principle?
         answer: 7
         tolerance: 0
-        unit: { de: Zeugen, en: witnesses }
+        unit:
+          de: Zeugen
+          en: witnesses
         mistakes:
           - answer: 1
             message:
-              de: "Ein einzelner Zeuge reichte nicht. Der Beweis brauchte mehrere Zeugen."
-              en: "A single witness was not enough. The proof needed several witnesses."
+              de: Ein einzelner Zeuge reichte nicht. Der Beweis brauchte mehrere Zeugen.
+              en: A single witness was not enough. The proof needed several witnesses.
         explanation:
-          de: "Der Herr musste mit sieben Zeugen beweisen, dass der Mann zu ihm gehörte. Dann musste dieser ihm wieder dienen."
-          en: "The lord had to prove with seven witnesses that the man belonged to him. Then the man had to serve him again."
+          de: Der Herr musste mit sieben Zeugen beweisen, dass der Mann zu ihm gehörte. Dann musste dieser ihm wieder dienen.
+          en: The lord had to prove with seven witnesses that the man belonged to him. Then the man had to serve him again.
       - type: true-false
         id: stadtluft-immer
         text:
-          de: "Der Grundsatz Stadtluft macht frei blieb im Reich für alle Zeit unverändert."
-          en: "The principle town air makes you free stayed unchanged in the Empire for all time."
+          de: Der Grundsatz Stadtluft macht frei blieb im Reich für alle Zeit unverändert.
+          en: The principle town air makes you free stayed unchanged in the Empire for all time.
         answer: false
         explanation:
-          de: "Falsch. Im Reich schränkten die Herrscher die Regel 1231/32 zugunsten der Fürsten ein."
-          en: "False. In the Empire the rulers restricted the rule again in 1231/32 in favour of the princes."
+          de: Falsch. Im Reich schränkten die Herrscher die Regel 1231/32 zugunsten der Fürsten ein.
+          en: False. In the Empire the rulers restricted the rule again in 1231/32 in favour of the princes.

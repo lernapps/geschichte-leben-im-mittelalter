@@ -5,7 +5,8 @@ title:
 description:
   de: Die Ständegesellschaft mit Geistlichen, Adligen und Bauern beschreiben.
   en: Describe medieval society with its clergy, nobles and peasants.
-competencies: [staendegesellschaft]
+competencies:
+  - staendegesellschaft
 blocks:
   - type: section
     id: einstieg
@@ -17,26 +18,61 @@ blocks:
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 800, bis: 1500, name: { de: "Leben im Mittelalter", en: "Life in the Middle Ages" } }
+          abschnitt:
+            von: 800
+            bis: 1500
+            name:
+              de: Leben im Mittelalter
+              en: Life in the Middle Ages
           frueher:
-            - { name: { de: "Rom", en: "Rome" }, jahr: -753 }
-            - { name: { de: "Frankenreich", en: "Frankish Empire" }, jahr: 500 }
+            - name:
+                de: Rom
+                en: Rome
+              jahr: -753
+            - name:
+                de: Frankenreich
+                en: Frankish Empire
+              jahr: 500
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
-            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: long timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
             satz:
               de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und dem Beginn des Frankenreichs."
               en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the beginning of the Frankish Empire."
-            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
-            antike: { de: "Antike", en: "Ancient times" }
-            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
-            neuzeit: { de: "Neuzeit", en: "Modern times" }
-            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
-            christi: { de: "Christi Geburt", en: "Birth of Christ" }
-            heute: { de: "heute", en: "today" }
-            vChr: { de: "v. Chr.", en: "BC" }
-            ereignisse: { de: "Eingetragen:", en: "Marked:" }
-            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
         nojs:
           de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
           en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
@@ -53,18 +89,40 @@ blocks:
       - type: labelled-figure
         image: images/wimmelbild-1.svg
         alt:
-          de: "Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Pfarrer steht neben dem Dorf. Links auf einem Hügel steht 4 eine Burg, an ihrem Weg 3 ein Ritter. Rechts vom Dorf liegen drei Felder, unten fließt ein Fluss."
-          en: "Drawing of a landscape. In the middle lies a village with a church. 1 The farming family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands 4 a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river."
+          de: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf. Links auf einem Hügel steht 4 eine Burg, an ihrem Weg 3 ein Ritter. Rechts vom Dorf liegen drei Felder, unten fließt ein Fluss.
+          en: Drawing of a landscape. In the middle lies a village with a church. 1 The farming family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands 4 a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river.
         caption:
-          de: "Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Darstellung (eigene Zeichnung, erfundene Figuren)."
-          en: "The busy picture of Jost's home. It grows with every chapter. Representation (own drawing, invented figures)."
+          de: Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Darstellung (eigene Zeichnung, erfundene Figuren).
+          en: The busy scene of Jost's home. It grows with every chapter. Representation (own drawing, invented figures).
         legend: true
         labels:
-          - { marker: "1", x: 49, y: 77, text: { de: Bauernfamilie, en: Farming family } }
-          - { marker: "2", x: 61, y: 74, text: { de: Pfarrer, en: Priest } }
-          - { marker: "3", x: 26, y: 43, text: { de: Ritter, en: Knight } }
-          - { marker: "4", x: 17.5, y: 28, text: { de: Burg, en: Castle } }
-        source: { de: eigene Zeichnung, en: own drawing }
+          - marker: "1"
+            x: 49
+            y: 77
+            text:
+              de: Bauernfamilie mit Jost
+              en: Farming family with Jost
+          - marker: "2"
+            x: 61
+            y: 74
+            text:
+              de: Priester
+              en: Priest
+          - marker: "3"
+            x: 26
+            y: 43
+            text:
+              de: Ritter
+              en: Knight
+          - marker: "4"
+            x: 17.5
+            y: 28
+            text:
+              de: Burg
+              en: Castle
+        source:
+          de: eigene Zeichnung
+          en: own drawing
         author: Oliver Jägle
         licence: CC-BY-4.0
   - type: section
@@ -96,62 +154,80 @@ blocks:
 
             The peasants were most of the people. Jost is one of them.
       - type: definition
-        term: { de: Ständegesellschaft, en: Society of estates }
+        term:
+          de: Ständegesellschaft
+          en: Society of estates
         explanation:
           de: Eine Ordnung, in der die Menschen in Gruppen mit festen Aufgaben und Rechten leben. Zu welcher Gruppe man gehört, hängt vor allem von der Geburt ab.
           en: An order in which people live in groups with fixed tasks and rights. Which group you belong to depends mostly on birth.
       - type: definition
-        term: { de: Stand, en: Estate }
+        term:
+          de: Stand
+          en: Estate
         explanation:
           de: Eine Gruppe von Menschen mit eigenen Aufgaben und Rechten, zum Beispiel die Geistlichen, die Adligen oder die Bauern.
           en: A group of people with their own tasks and rights, for example the clergy, the nobles or the peasants.
       - type: text
         text:
           de: |
-            **Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero, Bischof von Laon in Frankreich, ein Gedicht an König Robert. Darin teilt er die Menschen in drei Gruppen: Die einen beten, die anderen kämpfen, die dritten arbeiten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
+            **Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero, Bischof (ein hoher Geistlicher) von Laon in Frankreich, ein Gedicht an König Robert. Darin teilt er die Menschen in drei Gruppen: Die einen beten, die anderen kämpfen, die dritten arbeiten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
           en: |
-            **Source: a bishop explains the order.** About 1025 Adalbero, bishop of Laon in France, wrote a poem to King Robert. In it he divides people into three groups: some pray, some fight, some work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
+            **Source: a bishop explains the order.** About 1025 Adalbero, bishop (a high churchman) of Laon in France, wrote a poem to King Robert. In it he divides people into three groups: some pray, some fight, some work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
       - type: table
         caption:
           de: Quellenkärtchen zu Adalberos Gedicht
           en: Source card for Adalbero's poem
         header:
-          - { de: Frage, en: Question }
-          - { de: Antwort, en: Answer }
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
         rowHeaders: true
         rows:
-          - - { de: "Was?", en: "What?" }
-            - { de: "Ein Gedicht über die Ordnung der Gesellschaft", en: "A poem about the order of society" }
-          - - { de: "Wer?", en: "Who?" }
-            - {
-                de: "Adalbero, Bischof von Laon, also selbst ein Geistlicher",
-                en: "Adalbero, bishop of Laon, so a churchman himself",
-              }
-          - - { de: "Wann?", en: "When?" }
-            - { de: "um 1025", en: "about 1025" }
-          - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für König Robert", en: "For King Robert" }
-          - - { de: "Warum?", en: "Why?" }
-            - {
-                de: "Der Bischof wollte zeigen, dass die Ordnung mit drei Gruppen richtig ist. Das Beten stellte er an die erste Stelle.",
-                en: "The bishop wanted to show that the order with three groups is right. He put praying in first place.",
-              }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
-            - {
-                de: "Tradition: absichtlich geschrieben, um zu überzeugen",
-                en: "Intentional: written on purpose, to convince",
-              }
+          - - de: Was?
+              en: What?
+            - de: Ein Gedicht über die Ordnung der Gesellschaft
+              en: A poem about the order of society
+          - - de: Wer?
+              en: Who?
+            - de: Adalbero, Bischof von Laon, also selbst ein Geistlicher
+              en: Adalbero, bishop of Laon, so a churchman himself
+          - - de: Wann?
+              en: When?
+            - de: um 1025
+              en: about 1025
+          - - de: Für wen?
+              en: For whom?
+            - de: Für König Robert
+              en: For King Robert
+          - - de: Warum?
+              en: Why?
+            - de: Der Bischof wollte zeigen, dass die Ordnung mit drei Gruppen richtig ist. Das Beten stellte er an die erste Stelle.
+              en: The bishop wanted to show that the order with three groups is right. He put praying in first place.
+          - - de: Überrest oder Tradition?
+              en: Trace or message?
+            - de: "Tradition: absichtlich geschrieben, um zu überzeugen"
+              en: "Message: written on purpose, to convince"
       - type: figure
         image: images/drei-staende.jpg
         alt:
-          de: "Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten."
-          en: "A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade."
+          de: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten.
+          en: A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade.
         caption:
           de: "Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library. Das Bild ist verkleinert. Es zeigt die Dreiteilung, die auch Adalbero beschrieb."
           en: "Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library. The picture is reduced in size. It shows the three-part division that Adalbero also described."
-        source: "https://commons.wikimedia.org/wiki/File:Cleric,_Knight,_and_Workman_representing_the_Three_Classes.jpg"
-        author: { de: unbekannt, en: unknown }
-        licence: gemeinfrei
+        source: https://commons.wikimedia.org/wiki/File:Cleric,_Knight,_and_Workman_representing_the_Three_Classes.jpg
+        author:
+          de: unbekannt
+          en: unknown
+        licence: Public Domain
+      - type: definition
+        term:
+          de: Überrest und Tradition
+          en: Trace and message
+        explanation:
+          de: Ein Überrest ist etwas, das nicht zum Erzählen gemacht wurde, zum Beispiel eine Urkunde oder ein Plan. Eine Tradition ist etwas, das man absichtlich für später geschrieben oder gemalt hat, zum Beispiel ein Gedicht oder eine Chronik.
+          en: A trace is something that was not made to tell a story, for example a charter or a plan. A message is something that was written or painted on purpose for later, for example a poem or a chronicle.
   - type: section
     id: uebung
     title:
@@ -168,91 +244,112 @@ blocks:
           - type: labelled-figure
             image: images/wimmelbild-1.svg
             alt:
-              de: "Zeichnung einer Landschaft mit einem Dorf. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Pfarrer steht neben dem Dorf, 3 ein Ritter steht auf dem Weg zur Burg."
-              en: "Drawing of a landscape with a village. 1 The farming family stands between the houses, 2 the priest stands next to the village, 3 a knight stands on the path to the castle."
+              de: Zeichnung einer Landschaft mit einem Dorf. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf, 3 ein Ritter steht auf dem Weg zur Burg.
+              en: Drawing of a landscape with a village. 1 The farming family stands between the houses, 2 the priest stands next to the village, 3 a knight stands on the path to the castle.
             legend: false
             labels:
-              - { marker: "1", x: 49, y: 77, text: { de: "Arbeiten (dritter Stand)", en: "Working (third estate)" } }
-              - { marker: "2", x: 61, y: 74, text: { de: "Beten (erster Stand)", en: "Praying (first estate)" } }
-              - { marker: "3", x: 26, y: 43, text: { de: "Kämpfen (zweiter Stand)", en: "Fighting (second estate)" } }
-            source: { de: eigene Zeichnung, en: own drawing }
+              - marker: "1"
+                x: 49
+                y: 77
+                text:
+                  de: Arbeiten (dritter Stand)
+                  en: Working (third estate)
+              - marker: "2"
+                x: 61
+                y: 74
+                text:
+                  de: Beten (erster Stand)
+                  en: Praying (first estate)
+              - marker: "3"
+                x: 26
+                y: 43
+                text:
+                  de: Kämpfen (zweiter Stand)
+                  en: Fighting (second estate)
+            source:
+              de: eigene Zeichnung
+              en: own drawing
             author: Oliver Jägle
             licence: CC-BY-4.0
         distractors:
-          - { de: "Handeln (vierter Stand)", en: "Trading (fourth estate)" }
+          - de: Handeln (vierter Stand)
+            en: Trading (fourth estate)
         explanation:
-          de: "Der Pfarrer gehört zu den Geistlichen, die beten. Der Ritter gehört zum Adel, der kämpft und schützt. Die Bauernfamilie arbeitet und ernährt alle. Einen vierten Stand für Händler gab es in dieser Ordnung nicht."
-          en: "The priest belongs to the clergy, who pray. The knight belongs to the nobility, who fight and protect. The farming family works and feeds everybody. This order had no fourth estate for traders."
+          de: Der Priester gehört zu den Geistlichen, die beten. Der Ritter gehört zum Adel, der kämpft und schützt. Die Bauernfamilie arbeitet und ernährt alle. Einen vierten Stand für Händler gab es in dieser Ordnung nicht.
+          en: The priest belongs to the clergy, who pray. The knight belongs to the nobility, who fight and protect. The farming family works and feeds everybody. This order had no fourth estate for traders.
       - type: single-choice
         id: staendegesellschaft-quelle
         text:
-          de: "Was wollte Bischof Adalbero dem König mit seinem Gedicht zeigen?"
-          en: "What did Bishop Adalbero want to show the king with his poem?"
+          de: Was wollte Bischof Adalbero dem König mit seinem Gedicht zeigen?
+          en: What did Bishop Adalbero want to show the king with his poem?
         options:
           - text:
-              de: "Die Ordnung mit drei Gruppen ist gottgewollt, jede hat ihre Aufgabe."
-              en: "The order with three groups is wanted by God, each has its task."
+              de: Die drei Gruppen sind gleich viel wert und haben dieselben Rechte.
+              en: The three groups are worth the same and have the same rights.
+            correct: false
+            info:
+              de: Adalbero stellt das Beten an die erste Stelle. Die Gruppen hatten verschiedene Rechte.
+              en: Adalbero puts praying in first place. The groups had different rights.
+          - text:
+              de: Jeder Mensch kann den Stand wechseln, wenn er fleißig genug arbeitet.
+              en: Every person can change estate if they work hard enough.
+            correct: false
+            info:
+              de: Der Stand hing vor allem von der Geburt ab. Davon spricht das Gedicht nicht.
+              en: Your estate depended mostly on birth. The poem does not speak about that.
+          - text:
+              de: Die Ordnung mit drei Gruppen ist gottgewollt, jede hat ihre Aufgabe.
+              en: The order with three groups is wanted by God, each has its task.
             correct: true
             info:
-              de: "Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte die Ordnung begründen."
-              en: "That is what the retelling says. Adalbero wrote as a churchman and wanted to justify the order."
-          - text:
-              de: "Die drei Gruppen sind gleich viel wert und haben dieselben Rechte."
-              en: "The three groups are worth the same and have the same rights."
-            correct: false
-            info:
-              de: "Adalbero stellt das Beten an die erste Stelle. Die Gruppen hatten verschiedene Rechte."
-              en: "Adalbero puts praying in first place. The groups had different rights."
-          - text:
-              de: "Jeder Mensch kann den Stand wechseln, wenn er fleißig genug arbeitet."
-              en: "Every person can change estate if they work hard enough."
-            correct: false
-            info:
-              de: "Der Stand hing vor allem von der Geburt ab. Davon spricht das Gedicht nicht."
-              en: "Your estate depended mostly on birth. The poem does not speak about that."
+              de: Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte die Ordnung begründen.
+              en: That is what the retelling says. Adalbero wrote as a churchman and wanted to justify the order.
         explanation:
           de: "Das Kärtchen zeigt: Ein Bischof schrieb für den König, um die Ordnung zu rechtfertigen. Eine Quelle zeigt immer die Sicht ihres Verfassers."
           en: "The card shows: a bishop wrote for the king to justify the order. A source always shows the point of view of its author."
       - type: true-false
         id: staendegesellschaft-geburt
         text:
-          de: "Ein Bauernsohn wurde Ritter, sobald er genug Geld gespart hatte."
-          en: "A farmer's son became a knight as soon as he had saved enough money."
+          de: Ein Bauernsohn wurde Ritter, sobald er genug Geld gespart hatte.
+          en: A farmer's son became a knight as soon as he had saved enough money.
         answer: false
         explanation:
-          de: "Falsch. In der Regel wurde man in seinen Stand hineingeboren. Geld allein änderte den Stand nicht."
-          en: "False. As a rule you were born into your estate. Money alone did not change it."
+          de: Falsch. In der Regel wurde man in seinen Stand hineingeboren. Geld allein änderte den Stand nicht.
+          en: False. As a rule you were born into your estate. Money alone did not change it.
       - type: multiple-choice
         id: staendegesellschaft-anwenden
         text:
-          de: "Jost trifft diese Menschen. Wer von ihnen gehört zum dritten Stand, also zu den Arbeitenden? Wähle alle."
-          en: "Jost meets these people. Which of them belong to the third estate, the working people? Choose all."
+          de: Jost trifft diese Menschen. Wer von ihnen gehört zum dritten Stand, also zu den Arbeitenden? Wähle alle.
+          en: Jost meets these people. Which of them belong to the third estate, the working people? Choose all.
         options:
-          - text: { de: "Eine Bäuerin, die Getreide anbaut", en: "A peasant woman who grows grain" }
+          - text:
+              de: Eine Bäuerin, die Getreide anbaut
+              en: A peasant woman who grows grain
             correct: true
             info:
-              { de: "Sie arbeitet auf dem Feld und ernährt andere.", en: "She works in the field and feeds others." }
+              de: Sie arbeitet auf dem Feld und ernährt andere.
+              en: She works in the field and feeds others.
           - text:
-              de: "Ein reicher Bauer mit großem Hof und vielen Knechten"
-              en: "A rich peasant with a big farm and many farmhands"
+              de: Ein Priester, der im Dorf die Messe hält
+              en: A priest who holds mass in the village
+            correct: false
+            info:
+              de: Er gehört zu den Geistlichen und damit zum ersten Stand.
+              en: He belongs to the clergy and so to the first estate.
+          - text:
+              de: Ein reicher Bauer mit großem Hof und vielen Knechten
+              en: A rich peasant with a big farm and many farmhands
             correct: true
             info:
-              de: "Auch viel Besitz machte ihn nicht zum Adligen. Der Stand hing von der Geburt und der Aufgabe ab."
-              en: "Even a lot of property did not make him a noble. Estate depended on birth and task."
+              de: Auch viel Besitz machte ihn nicht zum Adligen. Der Stand hing von der Geburt und der Aufgabe ab.
+              en: Even a lot of property did not make him a noble. Estate depended on birth and task.
           - text:
-              de: "Ein Ritter, der nur noch ein kleines Gut besitzt"
-              en: "A knight who owns only a small estate now"
+              de: Ein Ritter, der nur noch wenig Land besitzt
+              en: A knight who owns only little land now
             correct: false
             info:
-              de: "Er bleibt Adliger, weil seine Aufgabe das Kämpfen ist, auch wenn er wenig besitzt."
-              en: "He stays a noble because his task is fighting, even if he owns little."
-          - text:
-              de: "Ein Priester, der im Dorf die Messe hält"
-              en: "A priest who holds mass in the village"
-            correct: false
-            info:
-              de: "Er gehört zu den Geistlichen und damit zum ersten Stand."
-              en: "He belongs to the clergy and so to the first estate."
+              de: Er bleibt Adliger, weil seine Aufgabe das Kämpfen ist, auch wenn er wenig besitzt.
+              en: He stays a noble because his task is fighting, even if he owns little.
         explanation:
-          de: "Der Stand richtete sich nach Geburt und Aufgabe, nicht nach dem Besitz."
-          en: "Estate followed birth and task, not property."
+          de: Der Stand richtete sich nach Geburt und Aufgabe, nicht nach dem Besitz.
+          en: Estate followed birth and task, not property.
