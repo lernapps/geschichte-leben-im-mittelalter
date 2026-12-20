@@ -228,7 +228,7 @@ Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintrage
 - [x] Kapitel 1 (staende): Wiederholung, lehnswesen mit Lehnspyramide, ritter-und-burg mit Urteil
 - [x] Kapitel 2 (land-kloster): grundherrschaft und kloster mit Wimmelbild 2 und Urteil
 - [x] Kapitel 3 (stadt): stadtgruendung, stadtluft-macht-frei, stadtgesellschaft mit Stadtpyramide, selbstverwaltung-der-stadt mit Wimmelbild 3 und Urteil
-- [ ] Kapitel 4 (handel): hanse-und-fernhandel, handel-mit-asien-und-afrika mit Handelskarte und Urteil
+- [x] Kapitel 4 (handel): hanse-und-fernhandel, handel-mit-asien-und-afrika mit Handelskarte und Urteil
 - [ ] Kapitel 5 (juden-pest): Wiederholung, juden-im-mittelalter, pest mit Wimmelbild 5, Urteil und Gegenwartsbezug
 - [ ] Glossar, Einschätzung, Content guide, Zugänglichkeit und lernapps check ohne Fehler
 - [ ] Zwei Prüfer (Lernende, Fach) und Funde einarbeiten, dann Vorschau-PR work nach main

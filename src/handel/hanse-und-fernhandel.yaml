@@ -1,0 +1,267 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Hanse und Fernhandel
+  en: The Hanseatic League and long-distance trade
+description:
+  de: Erklären, wie Kaufleute im Mittelalter Fernhandel trieben und sich Städte in der Hanse verbündeten.
+  en: Explain how merchants did long-distance trade in the Middle Ages and how towns allied in the Hanseatic League.
+competencies: [hanse-und-fernhandel]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Berthold lädt sein Schiff
+      en: Berthold loads his ship
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 800, bis: 1500, name: { de: "Leben im Mittelalter", en: "Life in the Middle Ages" } }
+          frueher:
+            - { name: { de: "Rom", en: "Rome" }, jahr: -753 }
+            - { name: { de: "Karl der Große", en: "Charlemagne" }, jahr: 768 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und der Zeit Karls des Großen."
+              en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the time of Charlemagne."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und die Zeit Karls des Großen (ab 768)."
+          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the time of Charlemagne (from 768)."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie kamen Waren aus der Ferne in die Stadt, und was brachte der Handel den Menschen?**
+
+            **Berthold** ist ein erfundener Kaufmann. Er verlädt Pelze und Wachs auf sein Schiff und will nach Westen segeln. Allein ist das gefährlich. Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter Fernhandel trieben und wie sich Städte in der **Hanse** verbündeten. Du kennst schon die Stadt: Kaufleute gehörten zu den reichen Familien.
+          en: |
+            **Key question: How did goods from far away reach the town, and what did trade bring to people?**
+
+            **Berthold** is an invented merchant. He loads furs and wax onto his ship and wants to sail west. Alone that is dangerous. After this page you can explain how merchants did long-distance trade in the Middle Ages and how towns allied in the **Hanseatic League**. You already know the town: merchants belonged to the rich families.
+      - type: labelled-figure
+        image: images/handelskarte.svg
+        alt:
+          de: "Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite."
+          en: "Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page."
+        caption:
+          de: "Der Hansehandel auf einer schematischen Karte (nicht maßstabsgetreu). Die durchgezogene Linie ist der Hanseweg. Darstellung (eigene Zeichnung)."
+          en: "Hanseatic trade on a schematic map (not to scale). The solid line is the Hanseatic route. Representation (own drawing)."
+        legend: true
+        labels:
+          - {
+              marker: "1",
+              x: 35.4,
+              y: 11.4,
+              text: { de: "Nowgorod: Pelze, Wachs, Holz und Getreide", en: "Novgorod: furs, wax, timber and grain" },
+            }
+          - {
+              marker: "2",
+              x: 21.2,
+              y: 18.3,
+              text:
+                {
+                  de: "Lübeck: wichtige Hafenstadt an der Ostsee",
+                  en: "Lübeck: important port town on the Baltic Sea",
+                },
+            }
+          - {
+              marker: "3",
+              x: 15,
+              y: 22.2,
+              text: { de: "Brügge und London: Tuche und Wein", en: "Bruges and London: cloth and wine" },
+            }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Zusammen sicher über das Meer
+      en: Safely across the sea together
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Hanse** entstand im 12. Jahrhundert aus Gemeinschaften von Kaufleuten an Nord- und Ostsee. Sie wollten sicher über das Meer kommen und ihre Interessen im Ausland vertreten. Lübeck, die erste deutsche Ostseestadt, war wichtig. Man handelte so: Aus Nordrussland kamen Getreide, Holz, Wachs, Felle und Pelze. Aus Westeuropa kamen fertige Waren wie Tuche und Wein. Die **Kogge**, ein Handelsschiff, wurde zum Symbol der Hanse.
+
+            Später, spätestens Mitte des 14. Jahrhunderts, schlossen sich auch die **Städte** zusammen und trafen sich zu Hansetagen. Zeitweise gehörten fast 300 Städte dazu. Die Hanse war aber kein Staat. Ihre Städte standen weiter unter ihren eigenen Herren.
+          en: |
+            The **Hanseatic League** arose in the 12th century from communities of merchants on the North and Baltic Seas. They wanted to cross the sea safely and to represent their interests abroad. Lübeck, the first German Baltic town, was important. Trade worked like this: from northern Russia came grain, timber, wax, hides and furs. From western Europe came finished goods such as cloth and wine. The **cog**, a trading ship, became the symbol of the Hanse.
+
+            Later, at the latest in the middle of the 14th century, the **towns** also joined together and met at Hanseatic diets. At times nearly 300 towns belonged to it. But the Hanse was not a state. Its towns stayed under their own lords.
+      - type: definition
+        term: { de: Hanse, en: Hanseatic League }
+        explanation:
+          de: Ein Bund von Kaufleuten und später von Städten im Norden Europas, der den Handel und die Überfahrt sichern wollte.
+          en: A union of merchants and later of towns in northern Europe that wanted to secure trade and the crossing.
+      - type: figure
+        image: images/hansekaufmann-derick-berck-holbein-1536.jpg
+        alt:
+          de: "Porträt eines bärtigen Mannes mit schwarzer Mütze und schwarzem Gewand, der an einem roten Tisch sitzt und einen Brief hält. Links hängt ein grüner Vorhang."
+          en: "Portrait of a bearded man with a black cap and black robe who sits at a red table holding a letter. A green curtain hangs on the left."
+        caption:
+          de: "Bildquelle: Der Hansekaufmann Derick Berck aus Köln, Gemälde von Hans Holbein dem Jüngeren, 1536. Er lebte im Londoner Stalhof, dem Haus der Hanse in London. Das Bild ist jünger als der Höhepunkt der Hanse."
+          en: "Picture source: the Hanseatic merchant Derick Berck of Cologne, painting by Hans Holbein the Younger, 1536. He lived in the Steelyard in London, the house of the Hanse in London. The picture is younger than the height of the Hanse."
+        source: "https://www.metmuseum.org/art/collection/search/436659"
+        author: Hans Holbein der Jüngere
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Bildnis von Derick Berck
+          en: Source card for the portrait of Derick Berck
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein gemaltes Bildnis eines Kaufmanns mit Brief",
+                en: "A painted portrait of a merchant with a letter",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Hans Holbein der Jüngere, Maler", en: "Hans Holbein the Younger, painter" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1536", en: "1536" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Das wissen wir aus unseren Quellen nicht sicher.",
+                en: "We do not know this for sure from our sources.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Das Bild zeigt einen Kaufmann, der Briefe und Geschäfte hat. Das ist eine Deutung.",
+                en: "The picture shows a merchant who has letters and business. That is an interpretation.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich gemalt, um ihn zu zeigen",
+                en: "Intentional: painted on purpose, to show him",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: hanse-waren
+        text:
+          de: "Berthold sortiert seine Ladung. Ordne zu, woher die Waren kamen oder wofür sie standen."
+          en: "Berthold sorts his cargo. Match where the goods came from or what they stood for."
+        pairs:
+          - {
+              left: { de: "Wachs und Pelze", en: "Wax and furs" },
+              right: { de: "Waren aus Nordrussland", en: "Goods from northern Russia" },
+            }
+          - {
+              left: { de: "Tuche und Wein", en: "Cloth and wine" },
+              right: { de: "Waren aus Westeuropa", en: "Goods from western Europe" },
+            }
+          - {
+              left: { de: Kogge, en: Cog },
+              right: { de: "Schiff, das zum Symbol der Hanse wurde", en: "Ship that became the symbol of the Hanse" },
+            }
+        explanation:
+          de: "Aus dem Osten kamen Rohstoffe, aus dem Westen Fertigwaren. Die Kogge verband die Städte."
+          en: "From the east came raw materials, from the west finished goods. The cog connected the towns."
+      - type: single-choice
+        id: hanse-was
+        text:
+          de: "Was war die Hanse?"
+          en: "What was the Hanseatic League?"
+        options:
+          - text:
+              de: "Ein Bund von Kaufleuten und später von Städten für Handel und sichere Überfahrt"
+              en: "A union of merchants and later of towns for trade and a safe crossing"
+            correct: true
+            info: { de: "So fasst es die Erklärung zusammen.", en: "That is how the explanation sums it up." }
+          - text:
+              de: "Ein Staat mit einem König und festen Grenzen"
+              en: "A state with a king and fixed borders"
+            correct: false
+            info:
+              {
+                de: "Die Städte standen weiter unter ihren eigenen Herren.",
+                en: "The towns stayed under their own lords.",
+              }
+          - text:
+              de: "Eine Zunft für alle Schiffbauer der Ostsee"
+              en: "A guild for all shipbuilders of the Baltic Sea"
+            correct: false
+            info:
+              {
+                de: "Eine Zunft schloss Handwerker eines Berufs zusammen, die Hanse Kaufleute und Städte.",
+                en: "A guild joined craftspeople of one trade, the Hanse merchants and towns.",
+              }
+        explanation:
+          de: "Die Hanse verband Kaufleute und Städte, ohne ein Staat zu sein."
+          en: "The Hanse joined merchants and towns without being a state."
+      - type: ordering
+        id: hanse-entwicklung
+        text:
+          de: "Wie entwickelte sich die Hanse? Bringe die Schritte in die richtige Reihenfolge."
+          en: "How did the Hanse develop? Put the steps in the right order."
+        items:
+          - {
+              de: Lübeck wird als erste deutsche Ostseestadt gegründet,
+              en: Lübeck is founded as the first German Baltic town,
+            }
+          - {
+              de: Kaufleute schließen sich zur Kaufmannshanse zusammen,
+              en: Merchants join together as a merchants' Hanse,
+            }
+          - { de: Die Städte treffen sich zu gemeinsamen Hansetagen, en: The towns meet at joint Hanseatic diets }
+        explanation:
+          de: "Lübeck wurde 1143 gegründet. Die Kaufmannshanse entstand im 12. Jahrhundert. Gemeinsame Hansetage der Städte gab es spätestens Mitte des 14. Jahrhunderts."
+          en: "Lübeck was founded in 1143. The merchants' Hanse arose in the 12th century. Joint Hanseatic diets of the towns existed at the latest in the middle of the 14th century."
+      - type: multiple-choice
+        id: hanse-ladung
+        text:
+          de: "Was gehörte zum Handel der Hanse? Wähle alle."
+          en: "What was part of the trade of the Hanse? Choose all."
+        options:
+          - text: { de: "Pelze und Wachs aus dem Osten nach Westen", en: "Furs and wax from the east to the west" }
+            correct: true
+            info: { de: "Das waren Rohstoffe aus Nordrussland.", en: "Those were raw materials from northern Russia." }
+          - text: { de: "Tuche und Wein aus dem Westen nach Osten", en: "Cloth and wine from the west to the east" }
+            correct: true
+            info: { de: "Das waren Fertigwaren aus Westeuropa.", en: "Those were finished goods from western Europe." }
+          - text: { de: "Seide aus China direkt nach Lübeck", en: "Silk from China directly to Lübeck" }
+            correct: false
+            info:
+              {
+                de: "Seide kam über die Seidenstraße, nicht mit dem Hansehandel.",
+                en: "Silk came over the Silk Road, not with Hanseatic trade.",
+              }
+          - text: { de: "Gold aus Timbuktu auf Koggen", en: "Gold from Timbuktu on cogs" }
+            correct: false
+            info:
+              {
+                de: "Gold aus Westafrika ging durch die Sahara. Darum geht es auf der nächsten Seite.",
+                en: "Gold from West Africa went through the Sahara. The next page is about that.",
+              }
+        explanation:
+          de: "Der Hansehandel verband Nordrussland, Ostsee und Westeuropa."
+          en: "Hanseatic trade joined northern Russia, the Baltic Sea and western Europe."
+      - type: true-false
+        id: hanse-staat
+        text:
+          de: "Die Hanse war ein Staat mit einem Herrscher und einem Gründungsjahr."
+          en: "The Hanse was a state with a ruler and a founding year."
+        answer: false
+        explanation:
+          de: "Falsch. Es gibt kein Gründungsdatum der Hanse, und ihre Städte standen weiter unter ihren Herren."
+          en: "False. There is no founding date of the Hanse, and its towns stayed under their lords."

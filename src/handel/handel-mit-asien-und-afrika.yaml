@@ -1,0 +1,340 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Handelswege nach Asien und Afrika
+  en: Trade routes to Asia and Africa
+description:
+  de: Beschreiben, wie Europa im Mittelalter über Handelswege zu Land und zur See mit Asien und Afrika verbunden war.
+  en: Describe how Europe was linked with Asia and Africa by trade routes on land and by sea in the Middle Ages.
+competencies: [handel-mit-asien-und-afrika]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Woher kommt der Pfeffer?
+      en: Where does the pepper come from?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Berthold hat in Brügge Gewürze und feinen Stoff gesehen, die weder aus Nordrussland noch aus Westeuropa kommen. Er fragt: Woher kommen diese Waren? Nach dieser Seite kannst du beschreiben, wie Europa im Mittelalter über Handelswege mit Asien und Afrika verbunden war. Du kennst schon den Hansehandel im Norden.
+          en: |
+            In Bruges Berthold has seen spices and fine cloth that come neither from northern Russia nor from western Europe. He asks: Where do these goods come from? After this page you can describe how Europe was linked with Asia and Africa by trade routes in the Middle Ages. You already know the Hanseatic trade in the north.
+      - type: labelled-figure
+        image: images/handelskarte.svg
+        alt:
+          de: "Schematische Karte von Europa, Nordafrika und Asien. Eine gestrichelte Linie verbindet 1 die Küste des Mittelmeers im Osten mit 2 Chang'an in China. Eine gepunktete Linie verläuft in Westafrika von 3 Sidschilmasa im Norden über 4 Taghaza nach 5 Timbuktu im Süden. Im Norden liegen die Wege der Hanse."
+          en: "Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse."
+        caption:
+          de: "Handelswege nach Asien und Afrika auf einer schematischen Karte (nicht maßstabsgetreu). Gestrichelt: Seidenstraße. Gepunktet: Sahara-Weg. Darstellung (eigene Zeichnung)."
+          en: "Trade routes to Asia and Africa on a schematic map (not to scale). Dashed: Silk Road. Dotted: Sahara route. Representation (own drawing)."
+        legend: true
+        labels:
+          - {
+              marker: "1",
+              x: 38.6,
+              y: 47,
+              text:
+                {
+                  de: "Küste des Mittelmeers: Hier wurden Waren verschifft",
+                  en: "Coast of the Mediterranean: goods were shipped from here",
+                },
+            }
+          - {
+              marker: "2",
+              x: 88.9,
+              y: 48,
+              text:
+                { de: "Chang'an in China: Anfang der Seidenstraße", en: "Chang'an in China: start of the Silk Road" },
+            }
+          - {
+              marker: "3",
+              x: 10.8,
+              y: 52.6,
+              text: { de: "Sidschilmasa: Ende des Weges im Norden", en: "Sijilmasa: end of the route in the north" },
+            }
+          - { marker: "4", x: 11, y: 64.2, text: { de: "Taghaza: Salz", en: "Taghaza: salt" } }
+          - {
+              marker: "5",
+              x: 11.7,
+              y: 74.5,
+              text: { de: "Timbuktu: Handelsstadt in Westafrika", en: "Timbuktu: trading town in West Africa" },
+            }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Karawanen und Schiffe
+      en: Caravans and ships
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Seidenstraße** war ein Netz von Karawanenstraßen. Sie verband das Mittelmeer über Zentralasien mit Ostasien. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber. Kaum ein Kaufmann reiste die ganze Strecke. Die Waren gingen von Zwischenhändler zu Zwischenhändler. Am Mittelmeer wurden sie verschifft. Mit den Waren wanderten auch Ideen, zum Beispiel Papier.
+
+            Durch die Sahara führte ein zweiter Weg. **Kamele** trugen Salz aus dem Norden nach Westafrika. Dort wurde es gegen Gold getauscht. Mali, ein reiches Reich in Westafrika, handelte so. Timbuktu wurde ein wichtiges Handelszentrum.
+          en: |
+            The **Silk Road** was a network of caravan routes. It joined the Mediterranean with East Asia across Central Asia. Silk, porcelain and spices went west, wool, gold and silver went east. Hardly a merchant travelled the whole way. The goods went from middleman to middleman. At the Mediterranean they were shipped. With the goods ideas travelled too, for example paper.
+
+            A second route led through the Sahara. **Camels** carried salt from the north to West Africa. There it was traded for gold. Mali, a rich empire in West Africa, traded this way. Timbuktu became an important trading centre.
+      - type: definition
+        term: { de: Seidenstraße, en: Silk Road }
+        explanation:
+          de: Ein altes Netz von Karawanenstraßen, das das Mittelmeer mit Ostasien verband.
+          en: An old network of caravan routes that joined the Mediterranean with East Asia.
+      - type: figure
+        image: images/katalanischer-atlas-mansa-musa.jpg
+        alt:
+          de: "Ausschnitt aus einer alten Karte. Ein Herrscher mit goldener Krone sitzt auf einem Thron und hält in der einen Hand einen goldenen Klumpen, in der anderen ein Zepter. Um ihn stehen kleine Städte und Texte in alter Schrift."
+          en: "Detail from an old map. A ruler with a golden crown sits on a throne and holds a golden nugget in one hand and a sceptre in the other. Around him stand small towns and texts in old script."
+        caption:
+          de: "Bildquelle: Mansa Musa, König von Mali, mit einem Goldklumpen. Ausschnitt aus dem Katalanischen Atlas, 1375. Der Atlas ist verkleinert abgebildet."
+          en: "Picture source: Mansa Musa, king of Mali, with a gold nugget. Detail from the Catalan Atlas, 1375. The atlas is shown reduced in size."
+        source: "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg"
+        author: Abraham Cresques (Werkstatt)
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Katalanischen Atlas
+          en: Source card for the Catalan Atlas
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Kartenausschnitt mit einem Herrscher aus Westafrika",
+                en: "A map detail with a ruler from West Africa",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Die Werkstatt von Abraham Cresques", en: "The workshop of Abraham Cresques" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1375", en: "1375" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Das wissen wir aus unseren Quellen nicht sicher.",
+                en: "We do not know this for sure from our sources.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Karte zeigt, dass man in Europa von einem goldreichen Herrscher in Afrika wusste. Das ist eine Deutung.",
+                en: "The map shows that people in Europe knew of a gold-rich ruler in Africa. That is an interpretation.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich gezeichnet, um die Welt zu zeigen",
+                en: "Intentional: drawn on purpose, to show the world",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: handel-wege
+        text:
+          de: "Berthold hört von drei Wegen. Ordne zu, welche Waren auf welchem Weg handelten."
+          en: "Berthold hears of three routes. Match which goods were traded on which route."
+        pairs:
+          - {
+              left: { de: "Seide, Porzellan, Gewürze", en: "Silk, porcelain, spices" },
+              right: { de: Seidenstraße, en: Silk Road },
+            }
+          - { left: { de: "Salz gegen Gold", en: "Salt for gold" }, right: { de: Sahara-Weg, en: Sahara route } }
+          - {
+              left: { de: "Pelze, Wachs, Tuche", en: "Furs, wax, cloth" },
+              right: { de: Hansehandel, en: Hanseatic trade },
+            }
+        explanation:
+          de: "Jeder Weg hatte seine Waren: Seide im Osten, Salz und Gold in der Sahara, Pelze und Tuche im Norden."
+          en: "Each route had its goods: silk in the east, salt and gold in the Sahara, furs and cloth in the north."
+      - type: ordering
+        id: handel-seide
+        text:
+          de: "Wie kam Seide nach Europa? Bringe die Schritte in die richtige Reihenfolge."
+          en: "How did silk reach Europe? Put the steps in the right order."
+        items:
+          - { de: Die Ware beginnt ihren Weg in Ostasien, en: The goods begin their journey in East Asia }
+          - {
+              de: Zwischenhändler reichen sie von Station zu Station weiter,
+              en: Middlemen pass them on from station to station,
+            }
+          - {
+              de: An der Mittelmeerküste wird sie nach Europa verschifft,
+              en: On the Mediterranean coast they are shipped to Europe,
+            }
+        explanation:
+          de: "Kaum ein Händler reiste die ganze Strecke. Die Waren gingen gestaffelt über Zwischenhändler und wurden am Mittelmeer verschifft."
+          en: "Hardly a merchant travelled the whole way. The goods went in stages via middlemen and were shipped at the Mediterranean."
+      - type: single-choice
+        id: handel-mansa
+        text:
+          de: "Was zeigt der Katalanische Atlas mit Mansa Musa über Europa im Jahr 1375?"
+          en: "What does the Catalan Atlas with Mansa Musa show about Europe in 1375?"
+        options:
+          - text:
+              de: "Man wusste in Europa von einem goldreichen Herrscher in Westafrika."
+              en: "People in Europe knew of a gold-rich ruler in West Africa."
+            correct: true
+            info:
+              {
+                de: "Das ist die Deutung des Bildes mit dem Goldklumpen.",
+                en: "That is the interpretation of the picture with the gold nugget.",
+              }
+          - text:
+              de: "Europa hatte keine Verbindung zu Afrika."
+              en: "Europe had no link to Africa."
+            correct: false
+            info:
+              {
+                de: "Der Handel durch die Sahara und über das Mittelmeer verband sie.",
+                en: "Trade through the Sahara and across the Mediterranean joined them.",
+              }
+          - text:
+              de: "Mansa Musa hat die Karte selbst gezeichnet."
+              en: "Mansa Musa drew the map himself."
+            correct: false
+            info:
+              {
+                de: "Die Karte stammt aus der Werkstatt von Abraham Cresques.",
+                en: "The map comes from the workshop of Abraham Cresques.",
+              }
+        explanation:
+          de: "Eine Karte zeigt, was ihre Macher wussten oder zeigen wollten, nicht die ganze Wirklichkeit."
+          en: "A map shows what its makers knew or wanted to show, not the whole reality."
+      - type: multiple-choice
+        id: handel-sahara
+        text:
+          de: "Was stimmt über den Handel durch die Sahara? Wähle alle."
+          en: "What is true about trade through the Sahara? Choose all."
+        options:
+          - text: { de: "Kamele trugen die Waren.", en: "Camels carried the goods." }
+            correct: true
+            info:
+              {
+                de: "Das Kamel erleichterte die Reise durch die Wüste.",
+                en: "The camel made the journey through the desert easier.",
+              }
+          - text: { de: "Salz wurde gegen Gold getauscht.", en: "Salt was traded for gold." }
+            correct: true
+            info:
+              {
+                de: "Salz war im tropischen Westafrika sehr begehrt.",
+                en: "Salt was in great demand in tropical West Africa.",
+              }
+          - text:
+              { de: "Timbuktu wurde ein wichtiges Handelszentrum.", en: "Timbuktu became an important trading centre." }
+            correct: true
+            info:
+              {
+                de: "Dort trafen sich die Händler aus dem Norden und Süden.",
+                en: "There traders from the north and south met.",
+              }
+          - text: { de: "Die Hanse organisierte diesen Handel.", en: "The Hanse organised this trade." }
+            correct: false
+            info:
+              { de: "Die Hanse handelte in Nord- und Ostsee.", en: "The Hanse traded in the North and Baltic Seas." }
+        explanation:
+          de: "Kamele, Salz, Gold und Timbuktu gehören zum Handel durch die Sahara."
+          en: "Camels, salt, gold and Timbuktu belong to trade through the Sahara."
+      - type: true-false
+        id: handel-ganze-strecke
+        text:
+          de: "Die meisten Kaufleute reisten auf der Seidenstraße die ganze Strecke von China bis ans Mittelmeer."
+          en: "Most merchants travelled the whole way on the Silk Road from China to the Mediterranean."
+        answer: false
+        explanation:
+          de: "Falsch. Nur wenige Kaufleute reisten die ganze Strecke. Die Waren gingen von Zwischenhändler zu Zwischenhändler."
+          en: "False. Only a few merchants travelled the whole way. The goods went from middleman to middleman."
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie kamen Waren aus der Ferne in die Stadt, und was brachte der Handel den Menschen?** Berthold hat den Hansehandel und die Wege nach Asien und Afrika kennengelernt. Wie lautet deine Antwort, und womit begründest du sie?
+          en: |
+            **Key question: How did goods from far away reach the town, and what did trade bring to people?** Berthold has got to know Hanseatic trade and the routes to Asia and Africa. What is your answer, and how do you support it?
+      - type: multiple-choice
+        id: urteil-handel-belege
+        text:
+          de: "Wie kamen Waren aus der Ferne in die Stadt? Wähle alle Belege, die stimmen."
+          en: "How did goods from far away reach the town? Choose all the proofs that are right."
+        options:
+          - text:
+              {
+                de: "Die Hanse brachte Pelze und Wachs nach Westen und Tuche und Wein nach Osten.",
+                en: "The Hanse brought furs and wax west and cloth and wine east.",
+              }
+            correct: true
+            info: { de: "Das war der Handel im Norden.", en: "That was trade in the north." }
+          - text:
+              {
+                de: "Auf der Seidenstraße gingen Waren von Zwischenhändler zu Zwischenhändler.",
+                en: "On the Silk Road goods went from middleman to middleman.",
+              }
+            correct: true
+            info: { de: "Am Mittelmeer wurden sie verschifft.", en: "At the Mediterranean they were shipped." }
+          - text:
+              {
+                de: "Durch die Sahara trugen Kamele Salz und Gold.",
+                en: "Through the Sahara camels carried salt and gold.",
+              }
+            correct: true
+            info:
+              {
+                de: "So war Westafrika mit der Mittelmeerwelt verbunden.",
+                en: "That is how West Africa was linked with the Mediterranean world.",
+              }
+          - text:
+              {
+                de: "Europa war im Mittelalter von der übrigen Welt abgeschnitten.",
+                en: "Europe was cut off from the rest of the world in the Middle Ages.",
+              }
+            correct: false
+            info:
+              {
+                de: "Handelswege verbanden Europa mit Asien und Afrika.",
+                en: "Trade routes linked Europe with Asia and Africa.",
+              }
+        explanation:
+          de: "Waren kamen über mehrere Wege und viele Zwischenstationen."
+          en: "Goods came by several routes and many stops."
+      - type: single-choice
+        id: urteil-handel-art
+        text:
+          de: "Berthold sagt: Der Fernhandel brachte nur Gewinn für alle. Wie beurteilst du das?"
+          en: "Berthold says: Long-distance trade brought only gain for everyone. How do you judge that?"
+        options:
+          - text:
+              de: "Er machte Städte und Kaufleute reich. Auf den Wegen wurde aber auch mit Menschen gehandelt, und Krankheiten konnten mitwandern."
+              en: "It made towns and merchants rich. But on the routes people were also traded, and diseases could travel with them."
+            correct: true
+            info:
+              {
+                de: "Handel hatte Gewinner und Schattenseiten. Sklaven waren auf der Sahara-Route eine Ware.",
+                en: "Trade had winners and shadows. Slaves were a commodity on the Sahara route.",
+              }
+          - text:
+              de: "Das stimmt, denn alle Menschen an den Handelswegen wurden reich."
+              en: "That is right, because all people along the trade routes became rich."
+            correct: false
+            info:
+              {
+                de: "Reich wurden vor allem Kaufleute und Städte, nicht alle.",
+                en: "Mainly merchants and towns became rich, not all.",
+              }
+          - text:
+              de: "Das stimmt nicht, denn der Handel brachte nur Schaden."
+              en: "That is wrong, because trade brought only harm."
+            correct: false
+            info: { de: "Handel brachte auch Reichtum und neue Ideen.", en: "Trade also brought wealth and new ideas." }
+        explanation:
+          de: "Ein gutes Urteil nennt Gewinn und Preis des Handels."
+          en: "A good judgement names the gain and the cost of trade."
