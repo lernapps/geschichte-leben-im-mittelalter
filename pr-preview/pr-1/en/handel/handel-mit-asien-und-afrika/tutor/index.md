@@ -155,7 +155,7 @@ Source card for the Catalan Atlas:
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ That is right, because all people along the trade routes became rich. – Mainly merchants and towns became rich, not all.
   - ✗ That is wrong, because trade brought only harm. – Trade also brought wealth and new ideas.
-  - ✓ It made people rich but also brought injustice such as the slave trade, and diseases. – Trade had winners and shadows. Slaves were a commodity on the Sahara route.
-- Solution: It made people rich but also brought injustice such as the slave trade, and diseases.
+  - ✓ It made people rich but also brought the slave trade and diseases. – Trade had winners and shadows. Slaves were a commodity on the Sahara route.
+- Solution: It made people rich but also brought the slave trade and diseases.
 - Explanation: A good judgement names the gain and the cost of trade.
 - Link: [../?via=tutor#urteil-handel-art](../?via=tutor#urteil-handel-art)

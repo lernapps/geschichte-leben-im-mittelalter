@@ -155,7 +155,7 @@ Quellenkärtchen zum Katalanischen Atlas:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das stimmt, denn alle Menschen an den Handelswegen wurden reich. – Reich wurden vor allem Kaufleute und Städte, nicht alle.
   - ✗ Das stimmt nicht, denn der Handel brachte nur Schaden. – Handel brachte auch Reichtum und neue Ideen.
-  - ✓ Er machte reich, brachte aber auch Unrecht wie Sklavenhandel und Krankheiten mit. – Handel hatte Gewinner und Schattenseiten. Sklaven waren auf der Sahara-Route eine Ware.
-- Lösung: Er machte reich, brachte aber auch Unrecht wie Sklavenhandel und Krankheiten mit.
+  - ✓ Er machte reich, brachte aber auch Sklavenhandel und Krankheiten mit. – Handel hatte Gewinner und Schattenseiten. Sklaven waren auf der Sahara-Route eine Ware.
+- Lösung: Er machte reich, brachte aber auch Sklavenhandel und Krankheiten mit.
 - Erklärung: Ein gutes Urteil nennt Gewinn und Preis des Handels.
 - Link: [../?via=tutor#urteil-handel-art](../?via=tutor#urteil-handel-art)

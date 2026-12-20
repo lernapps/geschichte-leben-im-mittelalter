@@ -123,10 +123,10 @@ Today, too, people look for someone to blame in crises. That is how you recognis
 - Task: How can you tell that the accusation of poisoning wells was invented?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The Jews themselves were not affected by the plague. – Jews also died of the plague.
-  - ✓ Some pogroms happened before the plague, and places without Jews also fell ill. – That shows that the plague did not come from the Jews.
-  - ✗ Courts found proofs that were checked later. – Confessions were forced by torture and prove nothing.
-- Solution: Some pogroms happened before the plague, and places without Jews also fell ill.
+  - ✗ The Jews themselves were spared by the plague, their neighbours were not. – Jews also died of the plague.
+  - ✓ Some pogroms came before the plague, and places without Jews also fell ill. – That shows that the plague did not come from the Jews.
+  - ✗ Courts found clear proofs that were checked later. – Confessions were forced by torture and prove nothing.
+- Solution: Some pogroms came before the plague, and places without Jews also fell ill.
 - Explanation: The accusations did not fit what happened. The plague spread along trade routes.
 - Link: [../?via=tutor#pest-brunnen](../?via=tutor#pest-brunnen)
 

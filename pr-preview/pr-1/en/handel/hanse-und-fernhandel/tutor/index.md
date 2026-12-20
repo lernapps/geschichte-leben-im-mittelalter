@@ -95,10 +95,10 @@ Source card for the portrait of Derick Berck:
 - Task: What was the Hanseatic League?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A union of princes against the emperor – The Hanse joined merchants and towns, not princes.
-  - ✗ A state with a king and fixed borders – The towns stayed under their own lords.
-  - ✓ A union of merchants and later of towns for trade and a safe crossing – That is how the explanation sums it up.
-- Solution: A union of merchants and later of towns for trade and a safe crossing
+  - ✗ A union of knights and princes for war against Denmark – Knights and princes were not the members of the Hanse. It was not a war league but a trade league.
+  - ✓ A union of merchants and towns for trade – The Hanse joined merchants and towns on the North and Baltic Seas. They wanted to trade safely across the sea.
+  - ✗ A union of bishops and monasteries for mission in the north – The Hanse traded in goods. Bishops and monasteries were not among its founders.
+- Solution: A union of merchants and towns for trade
 - Explanation: The Hanse joined merchants and towns without being a state.
 - Link: [../?via=tutor#hanse-was](../?via=tutor#hanse-was)
 

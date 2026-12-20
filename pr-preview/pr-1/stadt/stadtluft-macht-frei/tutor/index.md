@@ -87,10 +87,10 @@ Zwei Wege für Jost:
 - Aufgabe: Jost lebt seit mehr als einem Jahr und einem Tag unentdeckt in der Stadt. Sein Herr findet ihn. Darf er Jost zurückholen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, die Frist war abgelaufen, der Flüchtling war nun ein Stadtbewohner. – Das ist der Grundsatz Stadtluft macht frei.
+  - ✓ Nein, die Frist war abgelaufen, er war nun Stadtbewohner. – Das ist der Grundsatz Stadtluft macht frei.
   - ✗ Ja, aber nur, wenn der Bürgermeister es erlaubt. – Nach der Frist half dem Herrn auch keine Erlaubnis mehr.
   - ✗ Ja, ein Bauer blieb für immer an seinen Herrn gebunden. – Für Flüchtlinge in der Stadt galt die Frist von Jahr und Tag.
-- Lösung: Nein, die Frist war abgelaufen, der Flüchtling war nun ein Stadtbewohner.
+- Lösung: Nein, die Frist war abgelaufen, er war nun Stadtbewohner.
 - Erklärung: Die Frist von Jahr und Tag befreite den Flüchtling von seinem Herrn.
 - Link: [../?via=tutor#stadtluft-fall](../?via=tutor#stadtluft-fall)
 

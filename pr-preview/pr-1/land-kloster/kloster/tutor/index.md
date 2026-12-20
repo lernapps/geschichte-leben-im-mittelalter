@@ -101,10 +101,10 @@ Quellenkärtchen zum St. Galler Klosterplan:
 - Aufgabe: Was versprach, wer in ein Kloster nach der Benediktsregel eintrat?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beständigkeit, ein klösterliches Leben und Gehorsam – So beschreibt es das Kapitel 58 der Regel.
+  - ✓ Beständigkeit, Lebenswandel und Gehorsam – So beschreibt es das Kapitel 58 der Regel.
   - ✗ Treue zum König und Kriegsdienst – Das schwor ein Vasall. Mönche und Nonnen versprachen etwas anderes.
   - ✗ Armut, Ehelosigkeit und Schweigen – Diese drei Versprechen nennt die Regel für das Kloster hier nicht.
-- Lösung: Beständigkeit, ein klösterliches Leben und Gehorsam
+- Lösung: Beständigkeit, Lebenswandel und Gehorsam
 - Erklärung: Mit dem Versprechen band man sich an ein Kloster, eine Lebensweise und an die Regel.
 - Link: [../?via=tutor#kloster-versprechen](../?via=tutor#kloster-versprechen)
 

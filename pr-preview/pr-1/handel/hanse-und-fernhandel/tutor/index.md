@@ -95,10 +95,10 @@ Quellenkärtchen zum Bildnis von Derick Berck:
 - Aufgabe: Was war die Hanse?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Bund der Fürsten gegen den Kaiser – Die Hanse verband Kaufleute und Städte, nicht Fürsten.
-  - ✗ Ein Staat mit einem König und festen Grenzen – Die Städte standen weiter unter ihren eigenen Herren.
-  - ✓ Ein Bund von Kaufleuten und später von Städten für Handel und sichere Überfahrt – So fasst es die Erklärung zusammen.
-- Lösung: Ein Bund von Kaufleuten und später von Städten für Handel und sichere Überfahrt
+  - ✗ Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark – Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war kein Kriegsbund, sondern ein Handelsbund.
+  - ✓ Ein Bund von Kaufleuten und Städten für den Handel – Die Hanse verband Kaufleute und Städte an Nord- und Ostsee. Sie wollten sicher über das Meer handeln.
+  - ✗ Ein Bund von Bischöfen und Klöstern für die Mission im Norden – Die Hanse handelte mit Waren. Bischöfe und Klöster gehörten nicht zu ihren Gründern.
+- Lösung: Ein Bund von Kaufleuten und Städten für den Handel
 - Erklärung: Die Hanse verband Kaufleute und Städte, ohne ein Staat zu sein.
 - Link: [../?via=tutor#hanse-was](../?via=tutor#hanse-was)
 

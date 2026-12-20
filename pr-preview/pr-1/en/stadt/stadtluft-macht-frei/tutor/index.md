@@ -87,10 +87,10 @@ Two ways for Jost:
 - Task: Jost has lived undiscovered in the town for more than a year and a day. His lord finds him. May he bring Jost back?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ No, the time limit had passed and the runaway was now a town resident. – That is the principle town air makes you free.
+  - ✓ No, the time limit had passed, he was now a town resident. – That is the principle town air makes you free.
   - ✗ Yes, but only if the mayor allows it. – After the time limit no permission helped the lord any more.
   - ✗ Yes, a peasant stayed tied to his lord for ever. – For runaways in the town the time limit of a year and a day applied.
-- Solution: No, the time limit had passed and the runaway was now a town resident.
+- Solution: No, the time limit had passed, he was now a town resident.
 - Explanation: The time limit of a year and a day freed the runaway from his lord.
 - Link: [../?via=tutor#stadtluft-fall](../?via=tutor#stadtluft-fall)
 

@@ -123,10 +123,10 @@ Auch heute suchen Menschen in Krisen Schuldige. Daran erkennst du einen Sündenb
 - Aufgabe: Woran sieht man, dass der Vorwurf der Brunnenvergiftung erfunden war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Juden selbst waren von der Pest nicht betroffen. – Auch Juden starben an der Pest.
-  - ✓ Manche Pogrome geschahen vor der Pest, und auch Orte ohne Juden erkrankten. – Das zeigt, dass die Pest nicht von den Juden kam.
-  - ✗ Gerichte fanden Beweise, die man später prüfte. – Geständnisse wurden mit Folter erzwungen und beweisen nichts.
-- Lösung: Manche Pogrome geschahen vor der Pest, und auch Orte ohne Juden erkrankten.
+  - ✗ Die Juden selbst blieben von der Pest verschont, ihre Nachbarn nicht. – Auch Juden starben an der Pest.
+  - ✓ Manche Pogrome kamen vor der Pest, auch Orte ohne Juden erkrankten. – Das zeigt, dass die Pest nicht von den Juden kam.
+  - ✗ Gerichte fanden klare Beweise, die später geprüft wurden. – Geständnisse wurden mit Folter erzwungen und beweisen nichts.
+- Lösung: Manche Pogrome kamen vor der Pest, auch Orte ohne Juden erkrankten.
 - Erklärung: Die Vorwürfe passten nicht zu dem, was geschah. Die Pest verbreitete sich über Handelswege.
 - Link: [../?via=tutor#pest-brunnen](../?via=tutor#pest-brunnen)
 

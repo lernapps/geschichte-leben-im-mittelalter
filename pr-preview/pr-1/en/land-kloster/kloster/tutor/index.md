@@ -101,10 +101,10 @@ Source card for the Plan of St Gall:
 - Task: What did a person promise who joined a monastery under the Rule of Benedict?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Stability, a monastic way of life and obedience – That is how chapter 58 of the rule describes it.
+  - ✓ Stability, way of life and obedience – That is how chapter 58 of the rule describes it.
   - ✗ Loyalty to the king and military service – That was what a vassal swore. Monks and nuns promised something different.
   - ✗ Poverty, celibacy and silence – The rule does not name these three promises here.
-- Solution: Stability, a monastic way of life and obedience
+- Solution: Stability, way of life and obedience
 - Explanation: With the promise you bound yourself to one monastery, a way of life and the rule.
 - Link: [../?via=tutor#kloster-versprechen](../?via=tutor#kloster-versprechen)
 
