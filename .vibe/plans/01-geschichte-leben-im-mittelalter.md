@@ -222,9 +222,10 @@ Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintrage
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 (staende): Wiederholung, lehnswesen mit Lehnspyramide, ritter-und-burg mit Urteil
+      Creator: Ja
+- [x] Kapitel 1 (staende): Wiederholung, lehnswesen mit Lehnspyramide, ritter-und-burg mit Urteil
 - [ ] Kapitel 2 (land-kloster): grundherrschaft und kloster mit Wimmelbild 2 und Urteil
 - [ ] Kapitel 3 (stadt): stadtgruendung, stadtluft-macht-frei, stadtgesellschaft mit Stadtpyramide, selbstverwaltung-der-stadt mit Wimmelbild 3 und Urteil
 - [ ] Kapitel 4 (handel): hanse-und-fernhandel, handel-mit-asien-und-afrika mit Handelskarte und Urteil

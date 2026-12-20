@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: geschichte/karl-der-grosse
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann erklären, wie Karl der Große sein Reich regierte und verwaltete, zum Beispiel mit Pfalzen, Grafen und Königsboten.**
+
+        Karl der Große war König der Franken und regierte ein riesiges Reich. Er reiste von Pfalz zu Pfalz. Das waren seine Königshöfe. Er setzte Grafen ein, die für ihn in ihrem Gebiet herrschten. Königsboten sahen nach, ob die Grafen ihre Aufgaben erfüllten. Weißt du das noch nicht genau? Dann lies es auf der Seite zu Karl dem Großen nach.
+      en: |
+        Can you do this already? **I can explain how Charlemagne ruled and managed his empire, for example with palaces, counts and royal envoys.**
+
+        Charlemagne was king of the Franks and ruled a huge empire. He travelled from palace to palace. These were his royal courts. He appointed counts who ruled for him in their areas. Royal envoys checked whether the counts did their tasks. Not sure yet? Then read it again on the page about Charlemagne.
