@@ -67,6 +67,7 @@ Wege und Fehlvorstellungen (eine Zeile je Baustein):
 - juden-im-mittelalter: Leben in der Gemeinde, Ausgrenzung und Verfolgung aus Quellen. Fehlvorstellung: Juden seien freiwillig abgesondert gewesen; Beschuldigungen seien wahr.
 - pest: Ausbreitung und Folgen, Sündenbock-Muster ableiten. Fehlvorstellung: Juden seien schuld gewesen; die Pest kam als Strafe.
 Umfang: In: die 13 Bausteine in 5 Kapiteln, Deutsch und Englisch vollständig, Wimmelbild, Lehns- und Stadtpyramide, Handelskarte als eigene SVG ohne Text. Raum: mittelalterliches Mitteleuropa, Handel nach Osten (Seidenstraße) und Süden (Sahara). Zeit: etwa 800 bis 1500. Aus: König/Papst/Fürsten (#511), Glaube und Kreuzzüge (#508), echte Bilddateien von Wikimedia (nicht abrufbar), Kapitel der Stufe 9-10. Keine eigene Eingabe-Komponente; nur ZeitstrahlAnzeige. Die Handelskarte ist ein `labelled-figure`, keine KarteAnzeige.
+Prüfung der Musterseite (Aufgaben Lernenden- und Fach-Prüfung der Musterseite): von mir selbst im Browser-Screenshot (360 px) und gegen die Fragen von `references/page.md` geprüft, nicht von einem Unter-Agenten; Fund: längste Option war die richtige (Frage `staendegesellschaft-quelle`), gekürzt. Die zwei unabhängigen Prüfer (Lernende, Fach) laufen am Ende für die ganze App.
 Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan St. Gallen, Pestbilder) von hier nicht abrufbar.
 
 ## Explore
@@ -219,8 +220,8 @@ Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintrage
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite staende/staendegesellschaft: Kopie ZeitstrahlAnzeige (G-01) mit Test, Wimmelbild 1, Quelle mit Kärtchen, Leitfrage, Übungen in Deutsch und Englisch
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 (staende): Wiederholung, lehnswesen mit Lehnspyramide, ritter-und-burg mit Urteil

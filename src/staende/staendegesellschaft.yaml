@@ -179,8 +179,8 @@ blocks:
           en: "What did Bishop Adalbero want to show the king with his poem?"
         options:
           - text:
-              de: "Die Ordnung mit drei Gruppen ist gottgewollt, und jede Gruppe hat ihre Aufgabe."
-              en: "The order with three groups is wanted by God, and each group has its task."
+              de: "Die Ordnung mit drei Gruppen ist gottgewollt, jede hat ihre Aufgabe."
+              en: "The order with three groups is wanted by God, each has its task."
             correct: true
             info:
               de: "Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte die Ordnung begründen."
