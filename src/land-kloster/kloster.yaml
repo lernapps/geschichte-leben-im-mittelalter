@@ -196,15 +196,6 @@ blocks:
         explanation:
           de: "Erst kommt die Aufnahme als Neuling, dann die Zeit als Novize. Das Versprechen steht am Ende dieser Probezeit."
           en: "First comes the admission as a newcomer, then the time as a novice. The promise stands at the end of this trial period."
-      - type: true-false
-        id: kloster-wechseln
-        text:
-          de: "Ein Mönch durfte das Kloster, in das er eingetreten war, nach Belieben wechseln."
-          en: "A monk could change the monastery he had joined whenever he liked."
-        answer: false
-        explanation:
-          de: "Falsch. Mönche und Nonnen waren meist ein Leben lang an ihr Kloster gebunden."
-          en: "False. Monks and nuns were mostly bound to their monastery for life."
       - type: multiple-choice
         id: kloster-bedeutung
         text:

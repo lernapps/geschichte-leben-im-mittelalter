@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stadtluft macht frei
+  en: Town air makes you free
+summary:
+  de: "Leitfrage: Warum zogen Menschen in die Stadt, und wer bestimmte dort?"
+  en: "Key question: Why did people move to the town, and who decided there?"
+pages: [stadtgruendung, stadtluft-macht-frei, stadtgesellschaft, selbstverwaltung-der-stadt]

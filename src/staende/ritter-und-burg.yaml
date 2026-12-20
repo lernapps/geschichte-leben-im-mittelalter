@@ -80,8 +80,8 @@ blocks:
           - { de: Er begleitet einen Ritter als Knappe, en: He accompanies a knight as a squire }
           - { de: Er wird zum Ritter geschlagen, en: He is dubbed a knight }
         explanation:
-          de: "Zuerst bleibt der Junge bei der Mutter, etwa bis sieben. Dann dient er als Edelknabe, mit etwa vierzehn als Knappe. Erst mit etwa einundzwanzig wird er Ritter."
-          en: "First the boy stays with his mother, until about seven. Then he serves as a page, and at about fourteen as a squire. Only at about twenty-one does he become a knight."
+          de: "Erst die Mutter, dann Edelknabe, mit etwa vierzehn Knappe, mit etwa einundzwanzig Ritter."
+          en: "First the mother, then page, at about fourteen squire, at about twenty-one knight."
       - type: single-choice
         id: ritter-hoefisch
         text:
@@ -143,15 +143,26 @@ blocks:
         explanation:
           de: "Bergfried, Edelknabe, Knappe und Minnesang gehören zur Burg, zur Ausbildung und zur höfischen Kultur."
           en: "Keep, page, squire and minnesang belong to the castle, to training and to courtly culture."
-      - type: true-false
-        id: ritter-arm-reich
+      - type: number
+        id: ritter-dauer
         text:
-          de: "Jeder Ritter lebte reich in einer großen Burg."
-          en: "Every knight lived richly in a big castle."
-        answer: false
+          de: "Nimm die Regel: Mit sieben Jahren kommt ein Junge als Edelknabe an einen Hof, mit einundzwanzig wird er zum Ritter geschlagen. Wie viele Jahre dauert sein Weg zum Ritter?"
+          en: "Take the rule: at seven years old a boy comes to a court as a page, at twenty-one he is dubbed a knight. How many years does his way to knighthood take?"
+        answer: 14
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 21
+            message:
+              de: "Das ist das Alter beim Ritterschlag. Gefragt ist die Dauer ab dem Beginn als Edelknabe."
+              en: "That is the age at the dubbing. The question asks for the time from the start as a page."
+          - answer: 7
+            message:
+              de: "Das ist das Alter, mit dem der Weg beginnt. Rechne bis zum Ritterschlag."
+              en: "That is the age at which the way begins. Count up to the dubbing."
         explanation:
-          de: "Falsch. Viele Ritter waren ursprünglich Dienstleute eines Herrn. Wie viel sie besaßen, war sehr verschieden."
-          en: "False. Many knights were originally servants of a lord. How much they owned varied a lot."
+          de: "Von sieben bis einundzwanzig sind es vierzehn Jahre."
+          en: "From seven to twenty-one are fourteen years."
       - type: multiple-choice
         id: ritter-burgteile
         text:
