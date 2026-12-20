@@ -141,6 +141,17 @@ blocks:
                 de: "Tradition: absichtlich geschrieben, um zu überzeugen",
                 en: "Intentional: written on purpose, to convince",
               }
+      - type: figure
+        image: images/drei-staende.jpg
+        alt:
+          de: "Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten."
+          en: "A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade."
+        caption:
+          de: "Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library. Das Bild ist verkleinert. Hier zeigt es Josts Welt im Original."
+          en: "Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library. The picture is reduced in size. Here it shows Jost's world as it was painted."
+        source: "https://commons.wikimedia.org/wiki/File:Cleric,_Knight,_and_Workman_representing_the_Three_Classes.jpg"
+        author: { de: unbekannt, en: unknown }
+        licence: gemeinfrei
   - type: section
     id: uebung
     title:
