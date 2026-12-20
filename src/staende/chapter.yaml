@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Drei Stände: Beten, Kämpfen, Arbeiten"
+  en: "Three estates: praying, fighting, working"
+summary:
+  de: "Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?"
+  en: "Key question: Who did people obey in the Middle Ages, and what did they work for?"
+pages: [staendegesellschaft]

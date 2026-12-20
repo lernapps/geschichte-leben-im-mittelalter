@@ -29,6 +29,7 @@ Lernende (Mittelstufe, beide Sprachen) erklären die Ordnung des Mittelalters in
 - Eigene Komponente nur `ZeitstrahlAnzeige` (G-01, kopiert aus app-templates `konzepte/geschichte`, `docs/konzepte/komponenten/G-01/`). Wimmelbild, Pyramiden und Handelskarte sind `labelled-figure` mit eigenem SVG ohne Text.
 - Bilder: keine Downloads von Wikimedia (Rate-Limit am Proxy). Eigene Zeichnungen (SVG) als Darstellung; alte Quellentexte (gemeinfrei) in eigener Übersetzung. (guess)
 - Zeitstrahl auf der ersten Lernseite jedes Kapitels, nicht auf der Wiederholung (Regel `recap-no-setting`). (guess)
+- Kein `scope`: keine `open-task`, kein Material des Erstellers.
 - Lehnspyramide und Stadtpyramide zuerst nach eigener Vorlage, später an die #501-Vorlage angleichen. (guess)
 
 ## Notes
@@ -211,12 +212,12 @@ Spätere Kapitel: Seite nach der Musterseite anlegen, in `chapter.yaml` eintrage
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite staende/staendegesellschaft: Kopie ZeitstrahlAnzeige (G-01) mit Test, Wimmelbild 1, Quelle mit Kärtchen, Leitfrage, Übungen in Deutsch und Englisch
+- [x] Musterseite staende/staendegesellschaft: Kopie ZeitstrahlAnzeige (G-01) mit Test, Wimmelbild 1, Quelle mit Kärtchen, Leitfrage, Übungen in Deutsch und Englisch
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
