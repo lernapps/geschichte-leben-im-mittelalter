@@ -1,0 +1,239 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Juden im Mittelalter
+  en: Jews in the Middle Ages
+description:
+  de: Beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden.
+  en: Describe how Jews lived in medieval towns and how they were excluded and persecuted.
+competencies: [juden-im-mittelalter]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Jost trifft Rachel
+      en: Jost meets Rachel
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 800, bis: 1500, name: { de: "Leben im Mittelalter", en: "Life in the Middle Ages" } }
+          frueher:
+            - { name: { de: "Rom", en: "Rome" }, jahr: -753 }
+            - { name: { de: "Karl der Große", en: "Charlemagne" }, jahr: 768 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: long timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und der Zeit Karls des Großen."
+              en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the time of Charlemagne."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und die Zeit Karls des Großen (ab 768)."
+          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the time of Charlemagne (from 768)."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie sucht Angst nach Schuldigen, und was geschah mit den Juden in der Pest?**
+
+            Auf dem Markt trifft Jost **Rachel**. Sie ist eine erfundene Jüdin, zwölf Jahre alt, ihre Familie handelt mit Stoffen. Jost fragt sie: Wem gehorchst du? Was darfst du? Sie antwortet: Unserer Gemeinde und dem Schutzbrief des Königs. Nach dieser Seite kannst du beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden.
+          en: |
+            **Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?**
+
+            At the market Jost meets **Rachel**. She is an invented Jewish girl, twelve years old, her family trades in cloth. Jost asks her: Who do you obey? What are you allowed to do? She answers: Our community and the king's letter of protection. After this page you can describe how Jews lived in medieval towns and how they were excluded and persecuted.
+      - type: labelled-figure
+        image: images/wimmelbild-5.svg
+        alt:
+          de: "Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 In der Stadt führt eine enge Gasse zu einem Haus mit Spitzdach, das Haus der Familie Meir. Links davon liegen Dorf, Burg, Kloster und Hafen am Fluss."
+          en: "Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river."
+        caption:
+          de: "Das Wimmelbild wächst: Jetzt gibt es auch die Gasse der jüdischen Gemeinde. Darstellung (eigene Zeichnung, erfundene Figuren)."
+          en: "The busy picture grows: now there is also the lane of the Jewish community. Representation (own drawing, invented figures)."
+        legend: true
+        labels:
+          - {
+              marker: "1",
+              x: 93,
+              y: 76,
+              text: { de: "Gasse und Haus der Familie Meir", en: "Lane and house of the Meir family" },
+            }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Schutz, Sonderrecht, Gewalt
+      en: Protection, special law, violence
+    blocks:
+      - type: text
+        text:
+          de: |
+            Juden lebten im Mittelalter in vielen Städten, oft in einer eigenen **Gemeinde** mit einer Synagoge. Sie handelten und gaben Kredit, denn Christen durften keine Zinsen nehmen. Handwerker kamen nicht in die christlichen Zünfte. Für sich selbst durften sie eigene Streitfälle regeln.
+
+            Der König stellte sie gegen Geld unter seinen **Schutz**. Aber ein Schutzbrief konnte jederzeit zurückgenommen werden. Seit dem 12. Jahrhundert wurden die Rechte der Juden kleiner. 1236 erklärte der Kaiser sie zu seinen Kammerknechten. Das hieß: Schutz für Leben und Eigentum, aber weniger Freiheit und Sondersteuern.
+
+            Immer wieder gab es **Pogrome**: 1096 am Rhein, 1298 und 1336 bis 1339. Man warf Juden erfundene Taten vor, zum Beispiel Ritualmord und Hostienfrevel.
+          en: |
+            In the Middle Ages Jews lived in many towns, often in a **community** of their own with a synagogue. They traded and gave credit, because Christians were not allowed to take interest. Craftspeople did not get into the Christian guilds. For themselves they could settle their own disputes.
+
+            The king put them under his **protection** for money. But a letter of protection could be withdrawn at any time. From the 12th century on the rights of the Jews became smaller. In 1236 the emperor declared them his servants of the chamber. That meant: protection of life and property, but less freedom and special taxes.
+
+            Again and again there were **pogroms**: in 1096 on the Rhine, in 1298 and from 1336 to 1339. Jews were accused of invented deeds, for example ritual murder and desecration of the host.
+      - type: definition
+        term: { de: Pogrom, en: Pogrom }
+        explanation:
+          de: Ein gewaltsamer Überfall auf eine Gruppe von Menschen, oft mit Mord und Raub.
+          en: A violent attack on a group of people, often with murder and robbery.
+      - type: definition
+        term: { de: Schutzbrief, en: Letter of protection }
+        explanation:
+          de: Eine Urkunde, mit der ein Herrscher Menschen gegen Zahlung schützte. Er konnte sie wieder zurücknehmen.
+          en: A document with which a ruler protected people in return for payment. He could withdraw it again.
+      - type: text
+        text:
+          de: |
+            **Quelle: Ein Schutzprivileg von 1090.** Im Privileg von Worms erneuerten die salischen Könige 1090 den Schutz der Juden und stellten sie unter die königliche Kammer. **Nacherzählung** (eigener Text, nicht der Wortlaut).
+          en: |
+            **Source: a privilege of protection from 1090.** In the privilege of Worms the Salian kings renewed the protection of the Jews in 1090 and put them under the royal chamber. **Retelling** (own text, not the original wording).
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Wormser Privileg von 1090
+          en: Source card for the privilege of Worms of 1090
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Schutzurkunde für Juden", en: "A charter of protection for Jews" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Die salischen Könige", en: "The Salian kings" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1090", en: "1090" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Juden im Reich", en: "For Jews in the Empire" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Der König wollte Schutz geben. Er verdiente auch daran, denn der Schutz kostete Geld.",
+                en: "The king wanted to give protection. He also earned from it, because protection cost money.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Überrest: eine Rechtsurkunde, nicht zum Erzählen geschrieben",
+                en: "Unintentional: a legal charter, not written to tell a story",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: juden-begriffe
+        text:
+          de: "Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu."
+          en: "Jost hears new words. Match each word to its meaning."
+        pairs:
+          - {
+              left: { de: Schutzbrief, en: Letter of protection },
+              right:
+                {
+                  de: "Urkunde, die gegen Geld schützte und zurückgenommen werden konnte",
+                  en: "Document that protected for money and could be withdrawn",
+                },
+            }
+          - {
+              left: { de: Pogrom, en: Pogrom },
+              right: { de: "Gewaltsamer Überfall auf eine Gruppe", en: "Violent attack on a group" },
+            }
+          - {
+              left: { de: Kammerknechtschaft, en: "Servitude of the chamber" },
+              right:
+                {
+                  de: "Schutz durch den Kaiser mit weniger Freiheit und Sondersteuern",
+                  en: "Protection by the emperor with less freedom and special taxes",
+                },
+            }
+        explanation:
+          de: "Schutz kostete Geld und nahm Freiheit. Gegen Pogrome half er nicht immer."
+          en: "Protection cost money and took freedom. It did not always help against pogroms."
+      - type: ordering
+        id: juden-schutz
+        text:
+          de: "Wie veränderte sich die Lage der Juden im Reich? Bringe die Schritte in die richtige Reihenfolge."
+          en: "How did the situation of the Jews in the Empire change? Put the steps in the right order."
+        items:
+          - {
+              de: Könige stellen Juden gegen Schutzgeld unter ihren Schutz,
+              en: Kings put Jews under their protection for protection money,
+            }
+          - {
+              de: Kreuzzugspogrome treffen jüdische Gemeinden am Rhein,
+              en: Crusade pogroms hit Jewish communities on the Rhine,
+            }
+          - {
+              de: Der Kaiser erklärt die Juden zu Kammerknechten,
+              en: The emperor declares the Jews servants of the chamber,
+            }
+          - {
+              de: Die Herrscher geben den Judenschutz an Fürsten ab,
+              en: The rulers hand the protection of Jews to princes,
+            }
+        explanation:
+          de: "Zuerst gab es Schutz gegen Geld (Karolingerzeit). Dann kamen die Pogrome 1096, die Kammerknechtschaft 1236 und die Übergabe des Schutzes an die Fürsten in der Goldenen Bulle 1356."
+          en: "First there was protection for money (Carolingian age). Then came the pogroms of 1096, the servitude of the chamber in 1236 and the handing over of protection to the princes in the Golden Bull of 1356."
+      - type: single-choice
+        id: juden-vorwurf
+        text:
+          de: "Eine Chronik berichtet, Juden hätten einen Ritualmord begangen. Wie ordnest du das ein?"
+          en: "A chronicle reports that Jews committed a ritual murder. How do you classify that?"
+        options:
+          - text:
+              de: "Eine erfundene Beschuldigung, die Kaiser Friedrich II. bekämpfte"
+              en: "An invented accusation that Emperor Frederick II fought against"
+            correct: true
+            info:
+              {
+                de: "Ritualmordvorwürfe tauchten seit 1234/35 auf und waren Legenden.",
+                en: "Ritual murder accusations appeared from 1234/35 and were legends.",
+              }
+          - text:
+              de: "Ein wahrer Bericht, denn eine Chronik schreibt nur Tatsachen auf"
+              en: "A true report, because a chronicle writes down only facts"
+            correct: false
+            info:
+              {
+                de: "Eine Chronik zeigt die Sicht ihres Verfassers und kann Gerüchte weitergeben.",
+                en: "A chronicle shows its author's point of view and can pass on rumours.",
+              }
+          - text:
+              de: "Ein Verbrechen, das die jüdischen Gemeinden vor Gericht verantworten mussten"
+              en: "A crime that the Jewish communities had to answer for in court"
+            correct: false
+            info:
+              {
+                de: "Es gab keine solche Tat. Die Beschuldigung war der Anlass für Gewalt.",
+                en: "There was no such deed. The accusation was the occasion for violence.",
+              }
+        explanation:
+          de: "Solche Vorwürfe waren erfunden. Sie dienten als Anlass für Gewalt."
+          en: "Such accusations were invented. They served as an occasion for violence."
+      - type: true-false
+        id: juden-ghetto
+        text:
+          de: "Schon im frühen Mittelalter mussten alle Juden in einem abgeschlossenen Ghetto wohnen."
+          en: "Already in the early Middle Ages all Jews had to live in a closed ghetto."
+        answer: false
+        explanation:
+          de: "Falsch. Im frühen Mittelalter war das Verhältnis zur Umgebung eher entspannt. Eine strengere Trennung forderte erst der Schwabenspiegel um 1275, und üblich wurde sie bis 1350 nicht."
+          en: "False. In the early Middle Ages the relationship with the surroundings was rather relaxed. A stricter separation was first demanded by the Swabian Mirror around 1275, and it did not become usual until 1350."

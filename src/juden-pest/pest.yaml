@@ -1,0 +1,353 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Pest im 14. Jahrhundert
+  en: The Black Death
+description:
+  de: Erklären, wie die Pest im 14. Jahrhundert die Menschen in Europa traf und warum sie Sündenböcke suchten.
+  en: Explain how the plague hit people in Europe in the 14th century and why they looked for scapegoats.
+competencies: [pest]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Stadt wird still
+      en: The town falls silent
+    blocks:
+      - type: text
+        text:
+          de: |
+            In Josts Stadt sterben immer mehr Menschen. Niemand weiß, warum. Jost sieht, wie Särge getragen werden. Er fragt sich: Wer ist schuld? Nach dieser Seite kannst du erklären, wie die **Pest** im 14. Jahrhundert die Menschen in Europa traf und warum sie **Sündenböcke** suchten. Du kennst schon die Judengemeinde und die Handelswege.
+          en: |
+            In Jost's town more and more people die. Nobody knows why. Jost sees coffins being carried. He wonders: Who is to blame? After this page you can explain how the **plague** hit people in Europe in the 14th century and why they looked for **scapegoats**. You already know the Jewish community and the trade routes.
+      - type: figure
+        image: images/pest-tournai-1353.jpg
+        alt:
+          de: "Mittelalterliche Buchmalerei. Viele Männer tragen Särge und legen sie in Gräber. Rechts unten gräbt ein Mann am Boden."
+          en: "Medieval manuscript illumination. Many men carry coffins and lay them in graves. At the bottom right a man digs in the ground."
+        caption:
+          de: "Bildquelle: Menschen in Tournai begraben Pestopfer. Buchmalerei zur Chronik des Gilles li Muisis, um 1353. Das Bild ist klein, die Datei hat nur 400 Pixel Breite."
+          en: "Picture source: people in Tournai bury plague victims. Manuscript illumination for the chronicle of Gilles li Muisis, about 1353. The picture is small, the file is only 400 pixels wide."
+        source: "https://commons.wikimedia.org/wiki/File:Burying_Plague_Victims_of_Tournai.jpg"
+        author: Pierart dou Tielt
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Bild aus Tournai
+          en: Source card for the picture from Tournai
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Buchmalerei von der Beerdigung von Pestopfern",
+                en: "A manuscript illumination of the burial of plague victims",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Pierart dou Tielt, Maler, für die Chronik des Abtes Gilles li Muisis",
+                en: "Pierart dou Tielt, painter, for the chronicle of Abbot Gilles li Muisis",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "um 1353", en: "about 1353" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leserinnen und Leser der Chronik", en: "For readers of the chronicle" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Chronik hielt fest, was in der Stadt geschah. Das ist eine Deutung.",
+                en: "The chronicle recorded what happened in the town. That is an interpretation.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: absichtlich gemalt, um das Geschehen festzuhalten",
+                en: "Intentional: painted on purpose, to record what happened",
+              }
+  - type: section
+    id: erklaerung
+    title:
+      de: Von der Seuche zum Sündenbock
+      en: From the plague to the scapegoat
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Pest, auch **Schwarzer Tod** genannt, kam von 1346 bis 1353 nach Europa. Sie trat zuerst in Zentralasien auf und gelangte über die Handelswege nach Europa. 1347 erreichte ein Schiff mit Pesttoten Messina. Von dort breitete sich die Seuche über See- und Landwege aus. Schätzungen sagen, dass ein Drittel und mehr der Menschen in Europa starb. Im heutigen Deutschland starb nach Schätzungen etwa jeder Zehnte.
+
+            Die Menschen kannten den Erreger nicht. Viele sahen in der Pest eine Strafe Gottes. Andere suchten Schuldige und beschuldigten die **Juden**, Brunnen vergiftet zu haben. Zwischen 1348 und 1351 kam es in vielen Städten zu Pogromen. Manche geschahen, bevor die Pest den Ort erreicht hatte. Ein **Sündenbock** ist jemand, dem man die Schuld gibt, obwohl er sie nicht trägt.
+          en: |
+            The plague, also called the **Black Death**, came to Europe from 1346 to 1353. It first appeared in Central Asia and reached Europe along the trade routes. In 1347 a ship with plague dead reached Messina. From there the disease spread by sea and land routes. Estimates say that a third and more of the people in Europe died. In today's Germany roughly one in ten died, by estimates.
+
+            People did not know the cause. Many saw the plague as a punishment from God. Others looked for someone to blame and accused the **Jews** of poisoning wells. Between 1348 and 1351 there were pogroms in many towns. Some happened before the plague reached the place. A **scapegoat** is someone who is blamed although he is not guilty.
+      - type: definition
+        term: { de: Sündenbock, en: Scapegoat }
+        explanation:
+          de: Jemand, dem man die Schuld an etwas gibt, obwohl er sie nicht trägt.
+          en: Someone who is blamed for something although he is not guilty.
+      - type: text
+        text:
+          de: |
+            **Quelle: Der Papst warnt.** Papst Clemens VI. verbot, Juden ohne Gerichtsverfahren hinzurichten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Er sagte, auch Juden stürben an der Pest, und auch Orte ohne Juden seien betroffen. Seine Warnung half nur in Avignon.
+          en: |
+            **Source: the pope warns.** Pope Clement VI forbade executing Jews without a trial. **Retelling** (own text, not the original wording): he said that Jews also died of the plague, and that places without Jews were also hit. His warning helped only in Avignon.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: pest-weg
+        text:
+          de: "Wie kam die Pest nach Europa? Bringe die Schritte in die richtige Reihenfolge."
+          en: "How did the plague come to Europe? Put the steps in the right order."
+        items:
+          - { de: Die Seuche tritt zuerst in Zentralasien auf, en: The disease first appears in Central Asia }
+          - {
+              de: Sie gelangt über Handelswege in den Mittelmeerraum,
+              en: It reaches the Mediterranean region along trade routes,
+            }
+          - { de: Ein Schiff mit Pesttoten erreicht Messina, en: A ship with plague dead reaches Messina }
+          - {
+              de: Die Seuche breitet sich über See- und Landwege in ganz Europa aus,
+              en: The disease spreads by sea and land routes across Europe,
+            }
+        explanation:
+          de: "Die Pest folgte den Handelswegen. Das erinnert an die Seidenstraße. 1347 erreichte sie Messina, dann ganz Europa."
+          en: "The plague followed the trade routes. That recalls the Silk Road. In 1347 it reached Messina, then all of Europe."
+      - type: number
+        id: pest-zehntel
+        text:
+          de: "Im Gebiet des heutigen Deutschland starb nach Schätzungen jeder zehnte Einwohner an der Pest. Wie viele Menschen wären das in einer Stadt mit 8000 Einwohnern?"
+          en: "In the area of today's Germany roughly one in ten of the inhabitants died of the plague, by estimates. How many people would that be in a town with 8000 inhabitants?"
+        answer: 800
+        tolerance: 0
+        unit: { de: Menschen, en: people }
+        mistakes:
+          - answer: 80
+            message:
+              de: "Das wäre nur jeder Hundertste. Jeder Zehnte sind zehn von hundert."
+              en: "That would be only one in a hundred. One in ten is ten out of a hundred."
+          - answer: 7200
+            message:
+              de: "Das sind die Überlebenden. Gefragt sind die Toten."
+              en: "That is the survivors. The question asks for the dead."
+        explanation:
+          de: "Ein Zehntel von 8000 sind 800 Menschen."
+          en: "A tenth of 8000 is 800 people."
+      - type: single-choice
+        id: pest-brunnen
+        text:
+          de: "Woran sieht man, dass der Vorwurf der Brunnenvergiftung erfunden war?"
+          en: "How can you tell that the accusation of poisoning wells was invented?"
+        options:
+          - text:
+              de: "Manche Pogrome geschahen vor der Pest, und auch Orte ohne Juden erkrankten."
+              en: "Some pogroms happened before the plague, and places without Jews also fell ill."
+            correct: true
+            info:
+              {
+                de: "Das zeigt, dass die Pest nicht von den Juden kam.",
+                en: "That shows that the plague did not come from the Jews.",
+              }
+          - text:
+              de: "Die Juden selbst waren von der Pest nicht betroffen."
+              en: "The Jews themselves were not affected by the plague."
+            correct: false
+            info: { de: "Auch Juden starben an der Pest.", en: "Jews also died of the plague." }
+          - text:
+              de: "Gerichte fanden Beweise, die man später prüfte."
+              en: "Courts found proofs that were checked later."
+            correct: false
+            info:
+              {
+                de: "Geständnisse wurden mit Folter erzwungen und beweisen nichts.",
+                en: "Confessions were forced by torture and prove nothing.",
+              }
+        explanation:
+          de: "Die Vorwürfe passten nicht zu dem, was geschah. Die Pest verbreitete sich über Handelswege."
+          en: "The accusations did not fit what happened. The plague spread along trade routes."
+      - type: matching
+        id: pest-akteure
+        text:
+          de: "Wer tat was in den Jahren der Pogrome? Ordne jeder Person oder Gruppe ihre Rolle zu."
+          en: "Who did what in the years of the pogroms? Match each person or group to their role."
+        pairs:
+          - {
+              left: { de: "Bürger und Zünfte", en: "Burghers and guilds" },
+              right: { de: "Sie waren die Hauptakteure der Pogrome", en: "They were the main actors of the pogroms" },
+            }
+          - {
+              left: { de: "Papst Clemens VI.", en: "Pope Clement VI" },
+              right:
+                { de: "Er verbot Hinrichtungen ohne Gerichtsverfahren", en: "He forbade executions without trial" },
+            }
+          - {
+              left: { de: "Herzog Albrecht II. von Österreich", en: "Duke Albert II of Austria" },
+              right: { de: "Er verhinderte Pogrome in seinem Gebiet", en: "He prevented pogroms in his area" },
+            }
+          - {
+              left: { de: "Kaiser Karl IV.", en: "Emperor Charles IV" },
+              right:
+                {
+                  de: "Er sicherte Straffreiheit für Morde zu und wurde so Mittäter",
+                  en: "He promised impunity for murders and so became an accomplice",
+                },
+            }
+        explanation:
+          de: "Die Sichten waren verschieden. Manche Mächtige verhinderten Gewalt, andere halfen dabei."
+          en: "The views were different. Some powerful people prevented violence, others helped it."
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie sucht Angst nach Schuldigen, und was geschah mit den Juden in der Pest?** Jost hat Rachels Familie und die Pest erlebt. Wie lautet deine Antwort, und womit begründest du sie?
+          en: |
+            **Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?** Jost has experienced Rachel's family and the plague. What is your answer, and how do you support it?
+      - type: multiple-choice
+        id: urteil-pest-belege
+        text:
+          de: "Was zeigt das Kapitel über Angst und Sündenböcke? Wähle alle Belege, die stimmen."
+          en: "What does the chapter show about fear and scapegoats? Choose all the proofs that are right."
+        options:
+          - text:
+              {
+                de: "Manche Pogrome begannen, bevor die Pest den Ort erreichte.",
+                en: "Some pogroms began before the plague reached the place.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Beschuldigung war nicht aus der Pest entstanden.",
+                en: "The accusation had not arisen from the plague.",
+              }
+          - text:
+              {
+                de: "Die Täter waren vor allem Bürger und Zünfte.",
+                en: "The perpetrators were mainly burghers and guilds.",
+              }
+            correct: true
+            info:
+              {
+                de: "Auch Nachbarn und Stadtbewohner waren Täter.",
+                en: "Neighbours and town residents were perpetrators too.",
+              }
+          - text:
+              {
+                de: "Manche Herrscher verhinderten Pogrome, andere nutzten sie aus.",
+                en: "Some rulers prevented pogroms, others used them.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Urteil nennt auch diese verschiedenen Sichten.",
+                en: "A judgement names these different views too.",
+              }
+          - text:
+              {
+                de: "Die Juden waren selbst schuld an ihrer Verfolgung.",
+                en: "The Jews were to blame for their own persecution.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Vorwürfe waren erfunden. Schuld waren die Täter.",
+                en: "The accusations were invented. The perpetrators were to blame.",
+              }
+        explanation:
+          de: "Aus Angst wurde Gewalt, weil Menschen Schuldige suchten und Mächtige mitmachten oder wegsahen."
+          en: "Fear turned into violence because people looked for someone to blame and the powerful joined in or looked away."
+      - type: single-choice
+        id: urteil-pest-art
+        text:
+          de: "Jost sagt: Rachels Familie hatte sich abgesondert, darum traf es sie. Wie beurteilst du das?"
+          en: "Jost says: Rachel's family had kept apart, that is why it hit them. How do you judge that?"
+        options:
+          - text:
+              de: "Das ist falsch. Die Beschuldigung war erfunden, und Menschen aus der Stadt griffen an."
+              en: "That is wrong. The accusation was invented, and people from the town attacked."
+            correct: true
+            info:
+              {
+                de: "Ein Sündenbock trägt die Schuld nicht, auch nicht durch sein Verhalten.",
+                en: "A scapegoat does not carry the blame, not even through his behaviour.",
+              }
+          - text:
+              de: "Das stimmt, wer sich absondert, ist selbst schuld."
+              en: "That is right, whoever keeps apart is to blame."
+            correct: false
+            info:
+              {
+                de: "Die Absonderung war oft von außen erzwungen und kein Grund für Gewalt.",
+                en: "The separation was often forced from outside and no reason for violence.",
+              }
+          - text:
+              de: "Das stimmt, denn es gab wirklich Brunnenvergifter."
+              en: "That is right, because there really were well poisoners."
+            correct: false
+            info:
+              {
+                de: "Der Vorwurf war erfunden und mit Folter erzwungenen Geständnissen gestützt.",
+                en: "The accusation was invented and backed by confessions forced by torture.",
+              }
+        explanation:
+          de: "Ein gutes Urteil trennt Ursache und Vorwand und fragt, wer Gewalt ausübte."
+          en: "A good judgement separates cause and pretext and asks who used violence."
+  - type: section
+    id: heute
+    title:
+      de: Und heute?
+      en: And today?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auch heute suchen Menschen in Krisen Schuldige. Daran erkennst du einen Sündenbock: Eine Gruppe wird für etwas verantwortlich gemacht, das sie gar nicht verursachen konnte. Du kannst prüfen, ob eine Beschuldigung stimmt.
+          en: |
+            Today, too, people look for someone to blame in crises. That is how you recognise a scapegoat: a group is held responsible for something that it could not have caused. You can check whether an accusation is true.
+      - type: multiple-choice
+        id: heute-sundenbock
+        text:
+          de: "Woran erkennst du einen Sündenbock? Wähle alle Merkmale."
+          en: "How do you recognise a scapegoat? Choose all the signs."
+        options:
+          - text:
+              {
+                de: "Eine ganze Gruppe wird für etwas verantwortlich gemacht, das sie nicht verursachen konnte.",
+                en: "A whole group is held responsible for something it could not have caused.",
+              }
+            correct: true
+            info:
+              {
+                de: "So war es bei den Juden und der Brunnenvergiftung.",
+                en: "That is how it was with the Jews and the poisoning of wells.",
+              }
+          - text:
+              {
+                de: "Es gibt Gerüchte, aber keine Belege, die man prüfen kann.",
+                en: "There are rumours, but no proofs that you can check.",
+              }
+            correct: true
+            info: { de: "Gute Quellen kann man prüfen.", en: "Good sources can be checked." }
+          - text: { de: "Geständnisse werden mit Gewalt erzwungen.", en: "Confessions are forced by violence." }
+            correct: true
+            info: { de: "Erzwungene Geständnisse beweisen nichts.", en: "Forced confessions prove nothing." }
+          - text:
+              {
+                de: "Eine Beschuldigung nennt Belege, und Fachleute können sie prüfen.",
+                en: "An accusation names proofs, and experts can check them.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das ist das Gegenteil: Prüfbare Belege sprechen gegen einen Sündenbock.",
+                en: "That is the opposite: proofs that can be checked speak against a scapegoat.",
+              }
+        explanation:
+          de: "Wer Belege prüft und fragt, wem eine Beschuldigung nützt, erkennt Sündenböcke früher."
+          en: "Whoever checks proofs and asks whom an accusation serves recognises scapegoats earlier."

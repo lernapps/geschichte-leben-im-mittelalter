@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Juden in der Stadt und die Pest
+  en: Jews in the town and the plague
+summary:
+  de: "Leitfrage: Wie sucht Angst nach Schuldigen, und was geschah mit den Juden in der Pest?"
+  en: "Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?"
+pages: [wiederholung, juden-im-mittelalter, pest]

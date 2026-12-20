@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: geschichte/drei-religionen
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann gemeinsame Wurzeln und Unterschiede von Judentum, Christentum und Islam beschreiben.**
+
+        Judentum, Christentum und Islam glauben an einen Gott und haben gemeinsame Wurzeln. Sie haben aber verschiedene heilige Schriften, Gebetshäuser und Feste. Juden beten in der Synagoge, Christen in der Kirche, Muslime in der Moschee. In dieser Zeit lebten Juden und Christen in europäischen Städten als Nachbarn, aber mit verschiedenen Rechten. Weißt du das noch nicht genau? Dann lies es auf der Seite zu den drei Religionen nach.
+      en: |
+        Can you do this already? **I can describe common roots and differences of Judaism, Christianity and Islam.**
+
+        Judaism, Christianity and Islam believe in one God and have common roots. But they have different holy scriptures, houses of prayer and festivals. Jews pray in the synagogue, Christians in the church, Muslims in the mosque. In this time Jews and Christians lived in European towns as neighbours, but with different rights. Not sure yet? Then read it again on the page about the three religions.
