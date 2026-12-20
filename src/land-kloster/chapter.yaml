@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Auf dem Land und im Kloster
+  en: In the countryside and in the monastery
+summary:
+  de: "Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?"
+  en: "Key question: How did manorialism shape the lives of peasants, and how did monks and nuns live?"
+pages: [grundherrschaft, kloster]
