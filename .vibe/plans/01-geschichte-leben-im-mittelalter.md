@@ -41,6 +41,31 @@ Kapitel 4 Handel: hanse-und-fernhandel, handel-mit-asien-und-afrika
 Kapitel 5 Juden und Pest: juden-im-mittelalter, pest
 Didaktik: Wimmelbild wächst je Kapitel; Figuren Bauernfamilie, Ritter, Nonne, Kaufmann, Bauernsohn (alle erfunden); jüdische Familie ab Kapitel 5 (erfunden). Leitfrage am Kapitelanfang, begründetes Urteil am Ende.
 Quellen: Lernlandkarte map/geschichte.yaml, .vibe/research-geschichte.md. Nicht geprüft: Zitate aus Originalquellen, bis geöffnet.
+Üben (Muster Geschichte): Quelle (`quote`/`figure` mit Herkunft, Kärtchen als `table`) → `single-choice` zur Aussage; Ordnen (`ordering` ohne Zahlen in Optionen); Zuordnen (`matching`) Stand/Figur/Pflicht; Pyramide als `labelled-figure` mit `matching` (legend: false); Urteil (`multiple-choice` Belege, `single-choice` Urteilsart); `number` für Zahlen (Dritteil Brache, Dauer). Seitenaufbau: einstieg (Leitfrage, Figur, Quelle), erklaerung, uebung, urteil (letzte Seite des Kapitels), heute (letzte Seite des Explainers).
+Geöffnete Quellen (Wikipedia de, Wikitext, 2026-12): Lehnswesen, Grundherrschaft, Dreifelderwirtschaft, Frondienst, Kloster, St. Galler Klosterplan, Stadtluft macht frei, Zunft, Hanse, Ritter, Burg, Schwarzer Tod. Nicht abrufbar (Fehlerseite): Dreiständelehre, Ständeordnung, Stadtrecht, Rat (Stadt), Seidenstraße, Transsaharahandel, Stadtgründung, Patriziat, Hörigkeit. Wikimedia Commons: 429.
+Primärtexte (Adalbero von Laon, Sachsenspiegel, Berichte zur Pest und zu Pogromen) noch nicht geöffnet: als ungeprüft markiert; Wörtliches erst nach dem Öffnen, sonst eigene Nacherzählung als solche gekennzeichnet.
+Seiten und Kapitel (ids `src/<kapitel>/<seite>`):
+- staende: wiederholung (recap karl-der-grosse), staendegesellschaft, lehnswesen, ritter-und-burg. Nicht geübt: karl-der-grosse (Wiederholung).
+- land-kloster: grundherrschaft, kloster. Nichts außerhalb der App nötig (staendegesellschaft ist geübt).
+- stadt: stadtgruendung, stadtluft-macht-frei, stadtgesellschaft, selbstverwaltung-der-stadt. Alles aus der App.
+- handel: hanse-und-fernhandel, handel-mit-asien-und-afrika.
+- juden-pest: wiederholung (recap drei-religionen), juden-im-mittelalter, pest.
+Reihenfolge nach requires der Karte; keine `ahead`.
+Wege und Fehlvorstellungen (eine Zeile je Baustein):
+- staendegesellschaft: Kinder ordnen Figuren (Bauernfamilie, Ritter, Nonne) den drei Ständen zu und lesen eine Quelle mit Kärtchen. Fehlvorstellung: Stand sei Leistung, nicht Geburt.
+- lehnswesen: Kinder füllen die Lehnspyramide (Wer gibt wem Land, wer schuldet was). Fehlvorstellung: Land wurde verkauft statt geliehen.
+- ritter-und-burg: Tagesablauf und Ausbildung ordnen, höfische Regeln zuordnen. Fehlvorstellung: alle Ritter lebten in Prunk.
+- grundherrschaft: Abgaben und Frondienste dem Hof zuordnen, Dreifelderwirtschaft ableiten (ein Drittel Brache). Fehlvorstellung: Bauern gehörten dem Herrn wie Sachen.
+- kloster: Tagesablauf aus der Regel ordnen, Aufgaben zuordnen. Fehlvorstellung: Klöster nur zum Beten.
+- stadtgruendung: Markt, Mauer, Stadtrecht einem Gründungsgrund zuordnen. Fehlvorstellung: Städte wuchsen ungeplant.
+- stadtluft-macht-frei: Fall des Bauernsohns (Jahr und Tag) beurteilen. Fehlvorstellung: Alle in der Stadt waren frei und gleich.
+- stadtgesellschaft: Stadtpyramide füllen, mit Lehnspyramide vergleichen. Fehlvorstellung: Zünfte nur für Männer, alle Bürger gleich.
+- selbstverwaltung-der-stadt: Wer entscheidet was im Rat; Reichsstadt. Fehlvorstellung: alle durften im Rat mitreden.
+- hanse-und-fernhandel: Handelskarte lesen, Waren zuordnen. Fehlvorstellung: Hanse sei ein Staat.
+- handel-mit-asien-und-afrika: Routen und Waren zuordnen. Fehlvorstellung: Europa sei abgeschottet gewesen.
+- juden-im-mittelalter: Leben in der Gemeinde, Ausgrenzung und Verfolgung aus Quellen. Fehlvorstellung: Juden seien freiwillig abgesondert gewesen; Beschuldigungen seien wahr.
+- pest: Ausbreitung und Folgen, Sündenbock-Muster ableiten. Fehlvorstellung: Juden seien schuld gewesen; die Pest kam als Strafe.
+Umfang: In: die 13 Bausteine in 5 Kapiteln, Deutsch und Englisch vollständig, Wimmelbild, Lehns- und Stadtpyramide, Handelskarte als eigene SVG ohne Text. Raum: mittelalterliches Mitteleuropa, Handel nach Osten (Seidenstraße) und Süden (Sahara). Zeit: etwa 800 bis 1500. Aus: König/Papst/Fürsten (#511), Glaube und Kreuzzüge (#508), echte Bilddateien von Wikimedia (nicht abrufbar), Kapitel der Stufe 9-10. Keine eigene Eingabe-Komponente; nur ZeitstrahlAnzeige. Die Handelskarte ist ein `labelled-figure`, keine KarteAnzeige.
 Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan St. Gallen, Pestbilder) von hier nicht abrufbar.
 
 ## Explore
@@ -52,30 +77,30 @@ Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -83,19 +108,18 @@ Offene Frage an den Orchestrator: Wikimedia-Bilder (Dreiständebild, Klosterplan
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+<!-- Quelle der Antworten: der Auftrag des Orchestrators (Session `session_016NmpwarY25x5gKKFt2Qstk`), Issue lernapps/apps#510 und die Regeln des Epics. Keine Antwort eines Menschen im Chat außer "Du darfst npx ausführen". -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: Explainer Leben im Mittelalter (Land, Burg, Kloster, Stadt), alle Kapitel, 13 Bausteine, Wimmelbild das von Kapitel zu Kapitel wächst.
+- Learners: Mittelstufe (intern 7-8), Kinder etwa 11-13, Deutsch und Englisch, keine Klassenstufe in Texten.
+- Model and focus: Explainer-Vorbilder des Epics (Zeit und Quellen); Quellen lesen, Leitfrage und Urteil.
+- Hurdles (guess): Ständegesellschaft als reine Abhängigkeit, Judenverfolgung und Pest nicht als Schuld der Opfer.
+- Content: Claude aus Quellen, Lernlandkarte und Lehrplänen; Bilder eigene SVG.
+- Amount: 5 Kapitel, 13 Seiten plus 2 Wiederholungen.
+- Languages: Deutsch und Englisch.
+- Look and feel: fixed by the archetype (Epochenfarbe Mittelalter grün nur im Zeitstrahl).
+- Terms (guess): Stände, Lehen, Grundherrschaft, Stadtluft, Zunft, Rat.
+- Finding the app (guess): Mittelalter, Ritter, Burg, Kloster, Stadt, Hanse, Pest.
 
 ## Plan
 
