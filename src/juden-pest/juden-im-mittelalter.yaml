@@ -35,8 +35,8 @@ blocks:
               jahr: 500
           texte:
             massstab:
-              de: "Zeitleiste, nicht maßstabsgetreu"
-              en: "Timeline, not to scale"
+              de: Nicht maßstabsgetreu
+              en: Not to scale
             kaestchen:
               de: Ein Kästchen ist ein Jahr.
               en: One box is one year.
@@ -95,8 +95,8 @@ blocks:
           de: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 In der Stadt führt eine enge Gasse zu einem Haus mit Spitzdach, das Haus der Familie Meir. Links davon liegen Dorf, Burg, Kloster und Hafen am Fluss.
           en: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river.
         caption:
-          de: "Wo wohnt Rachel? Das Wimmelbild wächst: Jetzt zeigt es auch die Gasse der jüdischen Gemeinde (eigene Zeichnung, erfundene Figuren)."
-          en: "Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community (own drawing, invented figures)."
+          de: "Wo wohnt Rachel? Das Wimmelbild wächst: Jetzt zeigt es auch die Gasse der jüdischen Gemeinde. Eigene Zeichnung, erfundene Figuren."
+          en: "Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community. Own drawing, invented figures."
         legend: true
         labels:
           - marker: "1"
@@ -179,8 +179,8 @@ blocks:
               en: A letter of protection for Jews
           - - de: Wer?
               en: Who?
-            - de: "Kaiser Heinrich IV. aus der Familie der Salier"
-              en: "Emperor Henry IV of the Salian family"
+            - de: "Kaiser Heinrich IV."
+              en: "Emperor Henry IV"
           - - de: Wann?
               en: When?
             - de: "1090"

@@ -81,16 +81,31 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 - Wrong options are typical misconceptions (see the list in the plan, "Wege und Fehlvorstellungen"), of equal length, believable; each `info` says why it does not fit.
 - No data files: each fact stands once in a page.
 
+## Components
+
+Wo eine Komponente zum ersten Mal vorkommt, steht eine kleine Szene: was man sieht, was man bedienen kann (hier: nichts anklicken). Spätere Seiten nennen nur die Aufgabe. Keine Markierung, kein Legendeneintrag, kein Begriff, den die Seite nicht braucht oder nicht erklärt. Kurven gibt es nicht.
+
+| Name | Eingeführt auf | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl / timeline | `staende/staendegesellschaft` | nur ansehen | Zeitstrahl, dunkler Balken | „Nicht maßstabsgetreu“ / "Not to scale", Balken „Leben im Mittelalter“, „Das kennst du schon:“ / "You already know:", „Ausschnitt“ / "Close-up" |
+| Wimmelbild / busy scene | `staende/staendegesellschaft` | nur ansehen; in `staendegesellschaft-zuordnen` je Nummer auswählen | Wimmelbild, Zahl | Zahlen nur für Dinge, die die Seite braucht; Familie heißt „Bauernfamilie mit Jost“; Bildtext endet „Eigene Zeichnung, erfundene Figuren.“ |
+| Karte / map | `handel/hanse-und-fernhandel` | nur ansehen | Karte, Linie, Punkt | durchgezogen (blau) „Weg der Hanse“, gestrichelt (rot) „Seidenstraße“, gepunktet (grün) „Weg durch die Sahara“; „nicht maßstabsgetreu“ |
+| Pyramide / pyramid | `staende/lehnswesen` | nur ansehen | Stufe; höher = mehr Macht, breiter = mehr Menschen; Lehnspyramide, Stadtpyramide | ▲ „Wenige Menschen“, ▼ „Die meisten Menschen“, Zahlen von oben nach unten |
+| Weitere Schaubilder (Dreifelder, Klosteranlage) | `land-kloster/grundherrschaft`, `land-kloster/kloster` | nur ansehen | wie im Text der Seite | Zahlen mit Legende, Bildtext sagt „vereinfacht“ |
+| Quellenkärtchen / source card | `staende/staendegesellschaft` (Überrest und Tradition vor dem Kärtchen erklärt) | nur lesen | Quellenkärtchen; Überrest / trace, Tradition / message | Bildtext „<Frage>? Quellenkärtchen zu …“; Spalten Frage, Antwort; Zeilen Was?, Wer?, Wann?, Für wen?, Warum?, Überrest oder Tradition? |
+
+Eine Übung zielt nur auf einen Fehler, den die Seite vorher erklärt hat: Jede falsche Option lässt sich mit dem Text davor widerlegen.
+
 ## Figures
 
 - Eigene Zeichnungen (SVG, ohne Text im Bild) liegen in `src/images/` und stehen in einem `labelled-figure` mit `labels` (`{ de, en }`); `source: eigene Zeichnung`, `author: Oliver Jägle`, `licence: CC-BY-4.0`. Erzeugt von Skripten in `.vibe/sketches/`: `wimmelbild.py`, `figuren-kapitel2.py`, `handelskarte.py`.
 - Wimmelbild (gleiche Standorte in allen Fassungen): `wimmelbild-1.svg` Dorf mit Kirche, Felder, Fluss, Burg auf dem Hügel; `wimmelbild-2.svg` + Fronhof und Kloster; `wimmelbild-3.svg` + Stadt mit Mauer, Rathaus, Markt; `wimmelbild-5.svg` + Hafen und Judengasse. Die Marken stehen neben den Figuren, damit sie nichts verdecken; unten rechts liegt die Lizenzangabe über dem Bild. Maßgeblich sind die Seiten, `LABELS` im Skript hält dieselben Werte fest. Nach jeder Änderung bei 360 px im Browser ansehen, auch die Übung `staendegesellschaft-zuordnen`.
 - Pyramiden: `lehnspyramide.svg` (4 Stufen) und `stadtpyramide.svg` (3 Stufen) nach der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/pyramide/`). Marker zählen von oben nach unten; Randmarken ▲ (y 4) und ▼ (y 97) nur in der Erklärung. In einer Übung: `legend: false`, ohne Randmarken, und der `alt` nennt jeden Marker mit seinem Teil.
-- Weitere eigene Schaubilder: `dreifelder.svg` (drei Felder), `klosteranlage.svg` (Schema eines Klosters, ausdrücklich nicht der echte Klosterplan), `handelskarte.svg` (schematisch, nicht maßstabsgetreu; durchgezogen Hanse, gestrichelt Seidenstraße, gepunktet Sahara).
+- Weitere eigene Schaubilder: `dreifelder.svg` (drei Felder), `klosteranlage.svg` (Schema eines Klosters, ausdrücklich nicht der St. Galler Klosterplan; Schlafsaal und Speisesaal sind gezeichnet, aber nicht beschriftet), `handelskarte.svg` (schematisch, nicht maßstabsgetreu; durchgezogen Hanse, gestrichelt Seidenstraße, gepunktet Sahara).
 - Originalbilder (Nachtrag 4): als `figure` mit Nachweis (`source` URL, `author`, `licence`). Sie kommen von der Bilder-Session, Quelle `bilder/geschichte-leben-im-mittelalter/nachweis.yaml` im Branch `vorgaben`: `drei-staende.jpg`, `burg-eltz-postkarte-um-1900.jpg`, `moenche-choralbuch-initiale-1476.jpg`, `schedel-augsburg-1493.jpg`, `rathaus-bremen-obere-halle-ratsgestuehl.jpg`, `hansekaufmann-derick-berck-holbein-1536.jpg`, `katalanischer-atlas-mansa-musa.jpg`, `pest-tournai-1353.jpg`. Jüngere Bilder (Postkarte, Foto) sagen im Bildtext, dass sie keine Quelle aus dem Mittelalter sind.
 - Nicht eingebaut: `monatsbild-juni-psalter-13jh.jpg` (Szenen kaum erkennbar), `hansestadt-danzig-langer-markt-um-1895.jpg`. Für Lehnswesen, Juden im Mittelalter und Handwerker fehlt ein freies Original: dort steht kein Bild.
 - Erfundene Figuren: Jost (Bauernsohn, 13), Gerhard von Eschenbach (Ritter), Schwester Adelheid (Nonne), Berthold (Kaufmann), Rachel (jüdisch, 12, Familie Meir, handelt mit Stoffen). Nie Stereotype, nie Bilder historischer Personen als Zeichnung.
-- Komponente: nur `ZeitstrahlAnzeige` (G-01) auf der ersten Lernseite jedes Kapitels (`massstab: gross`, `abschnitt` 800 bis 1500, `frueher` Rom und Karl der Große, `texte.ausschnitt` „Ausschnitt“ / „Close-up“). Die Dateien in `src/components/` sind eine Kopie der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/G-01/ZeitstrahlAnzeige.*`): dort neu holen, nicht hier umbauen.
+- Komponente: nur `ZeitstrahlAnzeige` (G-01) auf der ersten Lernseite jedes Kapitels (`massstab: gross`, `abschnitt` 800 bis 1500, `frueher` Rom und Frankenreich, `texte.ausschnitt` „Ausschnitt“ / „Close-up“). Die Dateien in `src/components/` sind eine Kopie der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/G-01/ZeitstrahlAnzeige.*`): dort neu holen, nicht hier umbauen.
 
 ## Sources
 

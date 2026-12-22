@@ -38,25 +38,29 @@ blocks:
       - type: text
         text:
           de: |
-            Das Wort **Lehen** kommt von „leihen“: Ein Lehen ist **geliehenes Land**. Ein **Lehnsherr** überlässt es einem anderen, dem **Vasallen**, ohne es ihm zu schenken. Der Vasall darf von dem Land leben. Dafür verspricht er seinem Herrn **Treue** und **Kriegsdienst**. Beide schwören, einander nicht zu schaden.
+            Das Wort **Lehen** kommt von „leihen“: Ein Lehen ist **geliehenes Land**. Ein **Lehnsherr** überlässt es einem anderen, dem **Vasallen**, ohne es ihm zu schenken oder zu verkaufen. Der Vasall darf von dem Land leben. Dafür verspricht er seinem Herrn **Treue** und **Kriegsdienst**. Beide schwören, einander nicht zu schaden.
 
             **Warum taten sie das?** Ein König konnte sein großes Reich nicht allein verwalten, und er brauchte Krieger. Reichtum bestand damals vor allem aus Land. Deshalb belohnte er seine Helfer mit Land. Ein Ritter wiederum brauchte Einkommen, denn Pferd und Rüstung waren teuer.
 
-            Der König gab Land an Herzöge, Grafen und Bischöfe. Diese gaben Teile davon an Ritter weiter. Auf dem Land arbeiteten Bauern. Wer stand also oben und wer unten? Das zeigt das Bild als Pyramide.
+            Der König gab Land an Herzöge, Grafen und Bischöfe. Diese gaben Teile davon an Ritter weiter. Auf dem Land arbeiteten Bauern. Sie bekamen kein Lehen, sondern gaben ihrem Herrn einen Teil der Ernte.
+
+            Wer stand also oben und wer unten? Das zeigt eine **Pyramide**: Jede Stufe ist eine Gruppe. Je höher die Stufe, desto mehr Macht. Je breiter die Stufe, desto mehr Menschen. Unter dem Bild steht, was jedes Zeichen bedeutet. Du musst nichts anklicken.
           en: |
-            A **fief** is land that is lent. A **lord** lets another person, the **vassal**, have it without giving it to him as a present. The vassal may live from the land. In return he promises his lord **loyalty** and **military service**. Both swear not to harm each other.
+            A **fief** is land that is lent. A **lord** lets another person, the **vassal**, have it without giving or selling it to him. The vassal may live from the land. In return he promises his lord **loyalty** and **military service**. Both swear not to harm each other.
 
             **Why did they do this?** A king could not manage his big empire alone, and he needed warriors. In those days wealth was mainly land. So he rewarded his helpers with land. A knight, in turn, needed an income, because horse and armour were expensive.
 
-            The king gave land to dukes, counts and bishops. They passed parts of it on to knights. Peasants worked on the land. So who was at the top and who at the bottom? The picture shows this as a pyramid.
+            The king gave land to dukes, counts and bishops. They passed parts of it on to knights. Peasants worked on the land. They got no fief but gave their lord a part of the harvest.
+
+            So who was at the top and who at the bottom? A **pyramid** shows this: each layer is a group. The higher the layer, the more power. The wider the layer, the more people. Below the picture you can read what each sign means. You do not need to click anything.
       - type: labelled-figure
         image: images/lehnspyramide.svg
         alt:
           de: Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen.
           en: A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people.
         caption:
-          de: "Die Lehnspyramide, eine eigene Zeichnung. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Die Zeichnung vereinfacht, denn in Wirklichkeit war die Ordnung weniger übersichtlich. Die Bauern bekamen kein Lehen. Für sie und ihren Herrn galt eine eigene Ordnung, die Grundherrschaft. Sie stehen unten, weil sie das Land bearbeiteten."
-          en: "The feudal pyramid, an own drawing. Land moves from top to bottom, loyalty and services from bottom to top. The drawing simplifies, because in reality the order was less clear. The peasants got no fief. For them and their lord there was a separate order, manorialism. They stand at the bottom because they worked the land."
+          de: "Die Lehnspyramide, eine eigene Zeichnung. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Die Zeichnung vereinfacht, denn in Wirklichkeit war die Ordnung weniger übersichtlich. Die Bauern bekamen kein Lehen. Für sie und ihren Herrn galt eine eigene Ordnung, die du im nächsten Kapitel kennenlernst. Sie stehen unten, weil sie das Land bearbeiteten."
+          en: "The feudal pyramid, an own drawing. Land moves from top to bottom, loyalty and services from bottom to top. The drawing simplifies, because in reality the order was less clear. The peasants got no fief. For them and their lord there was a separate order, which you will meet in the next chapter. They stand at the bottom because they worked the land."
         legend: true
         labels:
           - marker: ▲

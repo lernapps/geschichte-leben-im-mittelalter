@@ -73,11 +73,11 @@ blocks:
       - type: labelled-figure
         image: images/klosteranlage.svg
         alt:
-          de: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, 4 daneben der Schlafsaal, 5 unter dem Kreuzgang der Speisesaal. 6 Das Gästehaus liegt in der Ecke bei der Kirche, 7 die Werkstätten und Ställe liegen am Rand.
-          en: Plan of a monastery complex surrounded by a dashed wall. 1 The cross-shaped church lies on one side. 2 The cloister, a walkway around a green courtyard, lies in the middle. 3 Above the cloister lies the writing room with library, 4 next to it the dormitory, 5 below the cloister the dining hall. 6 The guest house lies in the corner near the church, 7 the workshops and stables lie at the edge.
+          de: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, daneben und darunter weitere Räume. 4 Das Gästehaus liegt in der Ecke bei der Kirche, 5 die Werkstätten und Ställe liegen am Rand.
+          en: Plan of a monastery complex surrounded by a dashed wall. 1 The cross-shaped church lies on one side. 2 The cloister, a walkway around a green courtyard, lies in the middle. 3 Above the cloister lies the writing room with library, next to and below the cloister further rooms. 4 The guest house lies in the corner near the church, 5 the workshops and stables lie at the edge.
         caption:
-          de: Eigene, vereinfachte Zeichnung, nicht der Klosterplan.
-          en: Own, simplified drawing, not the monastery plan.
+          de: "Eigene, vereinfachte Zeichnung eines Klosters, nicht der St. Galler Klosterplan, den du weiter unten kennenlernst."
+          en: "Own, simplified drawing of a monastery, not the Plan of St Gall, which you will meet further down."
         legend: true
         labels:
           - marker: "1"
@@ -90,8 +90,8 @@ blocks:
             x: 50
             y: 54
             text:
-              de: Kreuzgang um einen Innenhof
-              en: Cloister around a courtyard
+              de: "Kreuzgang: ein Gang um einen Innenhof"
+              en: "Cloister: a walkway around a courtyard"
           - marker: "3"
             x: 50
             y: 27
@@ -99,24 +99,12 @@ blocks:
               de: Schreibstube und Bibliothek
               en: Writing room and library
           - marker: "4"
-            x: 69
-            y: 54
-            text:
-              de: Schlafsaal
-              en: Dormitory
-          - marker: "5"
-            x: 50
-            y: 80
-            text:
-              de: Speisesaal
-              en: Dining hall
-          - marker: "6"
             x: 19
             y: 75
             text:
               de: Gästehaus
               en: Guest house
-          - marker: "7"
+          - marker: "5"
             x: 86
             y: 56
             text:
@@ -156,16 +144,12 @@ blocks:
         text:
           de: |
             **Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau der Plan eines Klosters. Er heißt so, weil er heute in St. Gallen aufbewahrt wird. Eine frühere Klosterzeichnung aus dem Mittelalter kennen wir nicht. **Nacherzählung** (eigener Text): Auf Pergament, einer Tierhaut zum Schreiben, sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
-
-            Wer zeichnete ihn, für wen und wozu?
           en: |
             **Source: the Plan of St Gall.** About 825/26 the plan of a monastery was made in Reichenau monastery. It is named so because it is kept in St Gall today. We know of no earlier drawing of a monastery from the Middle Ages. **Retelling** (own text): on parchment, an animal skin for writing on, a church, living rooms, workrooms and gardens are drawn.
-
-            Who drew it, for whom and what for?
       - type: table
         caption:
-          de: Quellenkärtchen zum St. Galler Klosterplan
-          en: Source card for the Plan of St Gall
+          de: Wer zeichnete den Plan, für wen und wozu? Quellenkärtchen zum St. Galler Klosterplan
+          en: Who drew the plan, for whom and what for? Source card for the Plan of St Gall
         header:
           - de: Frage
             en: Question

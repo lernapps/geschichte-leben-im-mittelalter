@@ -116,8 +116,8 @@ blocks:
             x: 49
             y: 85
             text:
-              de: Bauernfamilie
-              en: Peasant family
+              de: Bauernfamilie mit Jost
+              en: Peasant family with Jost
           - marker: "3"
             x: 85
             y: 66
@@ -211,8 +211,8 @@ blocks:
           de: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache.
           en: Three fields of equal size side by side. 1 The first is drawn with furrows for winter grain, 2 the second with green stalks for summer grain, 3 the third with grass and dots as fallow.
         caption:
-          de: "Was wächst auf den drei Feldern? Vereinfacht: In Wirklichkeit weniger ordentlich."
-          en: "What grows on the three fields? Simplified: in reality less neat."
+          de: "Was wächst auf den drei Feldern? Vereinfacht: In Wirklichkeit weniger ordentlich. Eigene Zeichnung."
+          en: "What grows on the three fields? Simplified: in reality less neat. Own drawing."
         legend: true
         labels:
           - marker: "1"
@@ -249,16 +249,12 @@ blocks:
         text:
           de: |
             **Quelle: Eine Urkunde von 893.** Eine Urkunde hält Rechte und Pflichten verbindlich fest. König Arnulf bestimmte darin: Bauern, die unter die Macht eines Herrn kamen, sollten ihm von nun an dienen. Dafür sollte der Herr sie schützen und über sie bestimmen. **Nacherzählung** (nicht der Wortlaut).
-
-            Im Kärtchen heißt „Tradition“: absichtlich für andere gemacht.
           en: |
             **Source: a charter from 893.** A charter records rights and duties in a binding way. In it King Arnulf decided: peasants who came under the power of a lord should serve him from then on. In return the lord should protect them and have power over them. **Retelling** (not the original wording).
-
-            In the card, “message” means: made on purpose for others.
       - type: table
         caption:
-          de: Wer stellte die Urkunde aus, für wen und warum? (Quellenkärtchen)
-          en: Who issued the charter, for whom and why? (Source card)
+          de: Wer stellte die Urkunde aus, für wen und warum? Quellenkärtchen zur Urkunde von 893
+          en: Who issued the charter, for whom and why? Source card for the charter of 893
         header:
           - de: Frage
             en: Question

@@ -101,8 +101,8 @@ blocks:
       - type: labelled-figure
         image: images/wimmelbild-3.svg
         alt:
-          de: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Ein Haus mit Turm ist das Rathaus. 3 Zwischen den Häusern liegt der Markt, 4 davor steht ein Kaufmann. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster.
-          en: Drawing of a landscape. At the bottom right lies a town with a wall. 1 The town wall has battlements. 2 A house with a tower is the town hall. 3 Between the houses lies the market, 4 in front of it stands a merchant. To the left of it lie village, fields, manor farm, castle and monastery.
+          de: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Zwischen den Häusern liegt der Markt. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster.
+          en: Drawing of a landscape. At the bottom right lies a town with a wall. 1 The town wall has battlements. 2 Between the houses lies the market. To the left of it lie village, fields, manor farm, castle and monastery.
         caption:
           de: "Das Wimmelbild wächst: Jetzt gehört eine Stadt dazu. Eigene Zeichnung, erfundene Figuren."
           en: "The busy scene grows: now a town is part of it. Own drawing, invented figures."
@@ -115,23 +115,11 @@ blocks:
               de: Stadtmauer
               en: Town wall
           - marker: "2"
-            x: 95
-            y: 48
-            text:
-              de: Rathaus mit Turm
-              en: Town hall with tower
-          - marker: "3"
             x: 94
             y: 75
             text:
               de: Markt
               en: Market
-          - marker: "4"
-            x: 75
-            y: 77
-            text:
-              de: Kaufmann
-              en: Merchant
         source:
           de: eigene Zeichnung
           en: own drawing
@@ -150,7 +138,7 @@ blocks:
 
             **Wer eine Stadt gründete.** Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, konnte einen solchen Ort zur Stadt machen. Dazu gab er ihm das **Stadtrecht**. Das tat er auch zu seinem eigenen Vorteil: Wo viel gehandelt wurde, konnte er Zölle und Abgaben einnehmen.
 
-            **Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**.
+            **Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**. Eine Kirche hatte dagegen auch manches Dorf.
 
             **Was das Stadtrecht war.** Es war kein einzelnes Gesetz, sondern mehrere Rechte zusammen. Am Anfang stand meist das Marktrecht. Dazu kamen ein eigenes Gericht und das Recht, eine Mauer zu bauen.
           en: |
@@ -158,7 +146,7 @@ blocks:
 
             **Who founded a town.** A **town lord**, for example a king, prince or bishop, could turn such a place into a town. To do so he gave it the **town charter**. He did this for his own advantage too: where there was much trade, he could collect tolls and dues.
 
-            **What set the town apart from the village.** A town had above all three things: a **market**, where people traded, a **wall**, which protected, and the **town charter**.
+            **What set the town apart from the village.** A town had above all three things: a **market**, where people traded, a **wall**, which protected, and the **town charter**. A church, however, many a village had too.
 
             **What the town charter was.** It was not one single law but several rights together. Usually the market right came first. A court of its own and the right to build a wall were added.
       - type: definition
@@ -194,8 +182,8 @@ blocks:
         licence: Public Domain
       - type: table
         caption:
-          de: Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? (Quellenkärtchen)
-          en: Who made the picture of Augsburg, when, for whom and why? (source card)
+          de: Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? Quellenkärtchen zum Bild von Augsburg
+          en: Who made the picture of Augsburg, when, for whom and why? Source card for the picture of Augsburg
         header:
           - de: Frage
             en: Question

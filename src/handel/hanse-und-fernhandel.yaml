@@ -91,21 +91,21 @@ blocks:
 
             **Berthold** ist ein erfundener Kaufmann. Wie du schon weißt, gehörten Kaufleute in der Stadt zu den reichen Familien. Berthold lädt Pelze und Wachs auf sein Schiff. Er will damit nach Westen segeln, weil er die Waren dort gut verkaufen kann. Doch allein ist die Fahrt gefährlich: Seeräuber können das Schiff überfallen.
 
-            Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt die Karte.
+            Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt eine **Karte**: Die Linien sind Handelswege, die Punkte Orte. Unter der Karte steht, was jede Zahl bedeutet. Du musst nichts anklicken.
           en: |
             **Key question: How did goods from far away reach the town, and what did trade bring to people?**
 
             **Berthold** is an invented merchant. As you already know, merchants in the town belonged to the rich families. Berthold loads furs and wax onto his ship. He wants to sail west with them because he can sell the goods well there. But the journey is dangerous if he goes alone: pirates can attack the ship.
 
-            After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? The map shows you.
+            After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? A **map** shows this: the lines are trade routes, the dots are places. Below the map you can read what each number means. You do not need to click anything.
       - type: labelled-figure
         image: images/handelskarte.svg
         alt:
           de: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite.
           en: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page.
         caption:
-          de: Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Die durchgezogene Linie zeigt den Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung.
-          en: The trade of the Hanse on a simplified map (not to scale). The solid line shows the route of the Hanse. You will get to know the other lines on the next page. Own drawing.
+          de: "Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Durchgezogen: Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung."
+          en: "The trade of the Hanse on a simplified map (not to scale). Solid: route of the Hanse. You will get to know the other lines on the next page. Own drawing."
         legend: true
         labels:
           - marker: "1"
@@ -248,8 +248,8 @@ blocks:
           en: What was the Hanseatic League?
         options:
           - text:
-              de: Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark
-              en: A union of knights and princes for war against Denmark
+              de: "Ein Bund von Rittern und Fürsten, der Kriege führte"
+              en: A union of knights and princes that waged wars
             correct: false
             info:
               de: Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war vor allem ein Bund für den Handel.
@@ -300,12 +300,12 @@ blocks:
               de: Tuche und Wein waren fertige Waren aus Westeuropa.
               en: Cloth and wine were finished goods from western Europe.
           - text:
-              de: Seide aus China direkt nach Lübeck
-              en: Silk from China directly to Lübeck
+              de: Tuche und Wein aus Nordrussland nach Westen
+              en: Cloth and wine from northern Russia to the west
             correct: false
             info:
-              de: Die Schiffe der Hanse fuhren nicht bis China. Seide kam auf anderen Wegen nach Europa.
-              en: The ships of the Hanse did not sail to China. Silk came to Europe by other routes.
+              de: Tuche und Wein kamen aus Westeuropa. Aus Nordrussland kamen zum Beispiel Holz und Getreide.
+              en: Cloth and wine came from western Europe. From northern Russia came timber and grain, for example.
           - text:
               de: Pelze und Wachs aus dem Osten nach Westen
               en: Furs and wax from the east to the west
@@ -314,12 +314,12 @@ blocks:
               de: Pelze und Wachs waren Rohstoffe aus Nordrussland.
               en: Furs and wax were raw materials from northern Russia.
           - text:
-              de: Gold aus Afrika auf Koggen
-              en: Gold from Africa on cogs
+              de: Pelze und Wachs aus Westeuropa nach Osten
+              en: Furs and wax from western Europe to the east
             correct: false
             info:
-              de: Die Koggen der Hanse fuhren vor allem auf Nord- und Ostsee, nicht nach Afrika. Um Gold aus Afrika geht es auf der nächsten Seite.
-              en: The cogs of the Hanse sailed mainly on the North and Baltic Seas, not to Africa. The next page is about gold from Africa.
+              de: Pelze und Wachs kamen aus Nordrussland. Aus Westeuropa kamen fertige Waren.
+              en: Furs and wax came from northern Russia. From western Europe came finished goods.
         explanation:
           de: Der Handel der Hanse verband Nordrussland, Ostsee und Westeuropa.
           en: The trade of the Hanse joined northern Russia, the Baltic Sea and western Europe.

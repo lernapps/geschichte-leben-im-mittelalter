@@ -369,9 +369,9 @@ blocks:
       - type: text
         text:
           de: |
-            Auch heute suchen Menschen in Krisen Schuldige, weil eine einfache Erklärung beruhigt. Deshalb solltest du prüfen, ob eine Beschuldigung stimmt.
+            Auch heute suchen Menschen in Krisen Schuldige, weil eine einfache Erklärung beruhigt. Prüfe deshalb: Gibt es Belege oder nur Gerüchte?
           en: |
-            Today, too, people look for someone to blame in crises, because a simple explanation is reassuring. So you should check whether an accusation is true.
+            Today, too, people look for someone to blame in crises, because a simple explanation is reassuring. So check: is there evidence, or only rumours?
       - type: multiple-choice
         id: heute-sundenbock
         text:

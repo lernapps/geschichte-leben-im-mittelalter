@@ -35,8 +35,8 @@ blocks:
           de: Schematische Karte von Europa, Nordafrika und Asien. Eine gestrichelte Linie verbindet 1 die Küste des Mittelmeers im Osten mit 2 Chang'an in China. Eine gepunktete Linie verläuft in Westafrika von 3 Sidschilmasa im Norden über 4 Taghaza nach 5 Timbuktu im Süden. Im Norden liegen die Wege der Hanse.
           en: Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse.
         caption:
-          de: "Handelswege nach Asien und Afrika auf einer vereinfachten Karte (nicht maßstabsgetreu). Gestrichelt: Seidenstraße. Gepunktet: Weg durch die Sahara. Eigene Zeichnung."
-          en: "Trade routes to Asia and Africa on a simplified map (not to scale). Dashed: Silk Road. Dotted: route through the Sahara. Own drawing."
+          de: "Handelswege nach Asien und Afrika auf einer vereinfachten Karte (nicht maßstabsgetreu). Durchgezogen: Weg der Hanse. Gestrichelt: Seidenstraße. Gepunktet: Weg durch die Sahara. Eigene Zeichnung."
+          en: "Trade routes to Asia and Africa on a simplified map (not to scale). Solid: route of the Hanse. Dashed: Silk Road. Dotted: route through the Sahara. Own drawing."
         legend: true
         labels:
           - marker: "1"
@@ -83,19 +83,19 @@ blocks:
       - type: text
         text:
           de: |
-            Die **Seidenstraße** war ein Netz von Wegen für Karawanen (Händler, die mit Lasttieren in Gruppen reisen). Sie führte vom Mittelmeer durch Zentralasien bis nach Ostasien. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber.
+            Die **Seidenstraße** war ein Netz von Wegen für Karawanen (Händler, die mit Lasttieren in Gruppen reisen). Sie führte vom Mittelmeer durch Zentralasien bis nach Ostasien, wo sie in Chang'an in China begann. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber.
 
             Die ganze Strecke war sehr weit und mühsam. Deshalb reiste kaum ein Kaufmann von einem Ende zum anderen. Ein Zwischenhändler kaufte die Waren, trug sie ein Stück weiter und verkaufte sie teurer an den nächsten. Am Mittelmeer kamen sie auf Schiffe. Mit den Waren wanderten auch Ideen, zum Beispiel das Wissen, wie man Papier macht, und leider auch Krankheiten.
 
-            Ein anderer Weg führte durch die Sahara. In Westafrika gab es Gold, aber wenig Salz, und jeder Mensch braucht Salz. Händler aus Nordafrika wollten das Gold. Deshalb brachten ihre **Kamele** Salz, zum Beispiel aus Taghaza mitten in der Wüste, nach Süden. Dort tauschten sie es gegen Gold. Das Reich Mali wurde durch diesen Handel reich, und seine Stadt Timbuktu wurde ein wichtiges Handelszentrum.
+            Ein anderer Weg führte durch die Sahara. In Westafrika gab es Gold, aber wenig Salz, und jeder Mensch braucht Salz. Händler aus Nordafrika wollten das Gold. Viele Karawanen brachen in Sidschilmasa auf, am Nordrand der Sahara. Deshalb brachten ihre **Kamele** Salz, zum Beispiel aus Taghaza mitten in der Wüste, nach Süden. Dort tauschten sie es gegen Gold. Das Reich Mali wurde durch diesen Handel reich, und seine Stadt Timbuktu wurde ein wichtiges Handelszentrum.
 
             Auf den Wegen durch die Sahara wurden auch Menschen gehandelt. Händler verschleppten sie aus Westafrika nach Norden und verkauften sie als Sklaven. Die Verschleppten verloren ihre Freiheit. Das war schweres Unrecht.
           en: |
-            The **Silk Road** was a network of routes for caravans (traders who travel in groups with pack animals). It led from the Mediterranean across Central Asia to East Asia. Silk, porcelain and spices went west, wool, gold and silver went east.
+            The **Silk Road** was a network of routes for caravans (traders who travel in groups with pack animals). It led from the Mediterranean across Central Asia to East Asia, where it started in Chang'an in China. Silk, porcelain and spices went west, wool, gold and silver went east.
 
             The whole way was very long and hard. So hardly any merchant travelled from one end to the other. A middleman bought the goods, carried them a part of the way and sold them for more to the next one. At the Mediterranean they were loaded onto ships. Ideas travelled with the goods, for example the knowledge of how to make paper, and sadly diseases too.
 
-            Another route led through the Sahara. West Africa had gold but little salt, and every person needs salt. Traders from North Africa wanted the gold. So their **camels** carried salt, for example from Taghaza in the middle of the desert, to the south. There they traded it for gold. The empire of Mali grew rich from this trade, and its town Timbuktu became an important trading centre.
+            Another route led through the Sahara. West Africa had gold but little salt, and every person needs salt. Traders from North Africa wanted the gold. Many caravans set out from Sijilmasa, on the northern edge of the Sahara. So their **camels** carried salt, for example from Taghaza in the middle of the desert, to the south. There they traded it for gold. The empire of Mali grew rich from this trade, and its town Timbuktu became an important trading centre.
 
             People were also traded on the routes through the Sahara. Traders took them by force from West Africa to the north and sold them as slaves. Those taken lost their freedom. That was a grave injustice.
       - type: definition

@@ -119,26 +119,19 @@ blocks:
           de: Wovon hing der Platz eines Menschen in den beiden Pyramiden ab?
           en: What did a person's place in the two pyramids depend on?
         header:
-          - de: Frage
-            en: Question
           - de: Lehnspyramide
             en: Feudal pyramid
           - de: Stadtpyramide
             en: Town pyramid
-        rowHeaders: true
         rows:
-          - - de: Wovon hing der Platz ab?
-              en: What did the place depend on?
-            - de: von Geburt und Lehen
-              en: on birth and fief
-            - de: von Besitz, Beruf und Familie
-              en: on property, trade and family
-          - - de: Wem oder was musste man folgen?
-              en: Whom or what did you have to obey?
-            - de: dem Lehnsherrn, der das Land gab
-              en: the lord who gave the land
-            - de: dem Stadtrecht und den Regeln der Zunft
-              en: the town charter and the rules of the guild
+          - - de: Der Platz hing von Geburt und Lehen ab.
+              en: Your place depended on birth and fief.
+            - de: Der Platz hing von Besitz, Beruf und Familie ab.
+              en: Your place depended on property, trade and family.
+          - - de: Man folgte dem Lehnsherrn, der das Land gab.
+              en: You obeyed the lord who gave the land.
+            - de: Man folgte dem Stadtrecht und den Regeln der Zunft.
+              en: You obeyed the town charter and the rules of the guild.
       - type: definition
         term:
           de: Zunft
