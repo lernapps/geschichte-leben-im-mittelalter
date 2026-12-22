@@ -7,6 +7,11 @@ description:
   en: Explain why towns were founded in the Middle Ages and what set a town apart from a village.
 competencies:
   - stadtgruendung
+scope:
+  de: |
+    Stadtgründungen: Viele Städte entstanden seit dem 11. Jahrhundert, oft aus Siedlungen bei Burgen und Klöstern, wo Handwerker und Händler Kunden und Schutz fanden. Ein Stadtherr (König, Fürst oder Bischof) machte einen Ort durch das Stadtrecht zur Stadt, auch zu seinem Vorteil, weil er bei viel Handel Zölle und Abgaben einnehmen konnte. Vom Dorf unterschieden die Stadt vor allem Markt, Mauer und Stadtrecht; eine Kirche hatte auch manches Dorf. Das Stadtrecht war mehrere Rechte zusammen: meist zuerst das Marktrecht, dazu ein eigenes Gericht und das Recht zum Mauerbau. Bildquelle: die Ansicht Augsburgs in der Schedelschen Weltchronik von 1493, viel später als die ersten Gründungen entstanden, eine Tradition.
+  en: |
+    Founding of towns: many towns arose from the 11th century, often from settlements near castles and monasteries, where craftspeople and traders found customers and protection. A town lord (king, prince or bishop) made a place a town by giving it a town charter, also for his own advantage, because much trade let him collect tolls and dues. What set a town apart from a village was above all market, wall and town charter; many a village had a church too. The town charter was several rights together: usually the market right first, then a court of its own and the right to build a wall. Picture source: the view of Augsburg in the Schedel World Chronicle of 1493, made much later than the first foundings, a message.
 blocks:
   - type: section
     id: einstieg
@@ -34,9 +39,12 @@ blocks:
                 en: Frankish Empire
               jahr: 500
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: long timeline"
+              de: Nicht maßstabsgetreu
+              en: Not to scale
             kaestchen:
               de: Ein Kästchen ist ein Jahr.
               en: One box is one year.
@@ -71,52 +79,56 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Das kennst du schon:"
+              en: "You already know:"
         nojs:
-          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
-          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
+          de: "Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
+          en: "Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
       - type: text
         text:
           de: |
             **Leitfrage: Warum zogen Menschen in die Stadt, und wer bestimmte dort?**
 
-            Jost hat vom Fronhof aus einen Wall und Türme am Horizont gesehen. Dort liegt eine Stadt, und sie ist neu. Er fragt sich: Warum entstand sie? Was ist hier anders als in meinem Dorf? Nach dieser Seite kannst du erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von einem Dorf unterschied. Du kennst schon die Grundherrschaft: Die Bauern waren an ihren Herrn gebunden.
+            Jost lebt auf dem Land, in der Grundherrschaft: Die Bauern sind an ihren Herrn gebunden. Vom Fronhof aus, dem Hof des Herrn, sieht Jost am Horizont einen Wall und Türme. Dort liegt eine neue Stadt. Jost fragt sich: Warum ist sie entstanden? Und was ist dort anders als in meinem Dorf?
+
+            Nach dieser Seite kannst du erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von einem Dorf unterschied. Das Bild zeigt dir zuerst, wo die neue Stadt liegt und woran du sie erkennst.
           en: |
             **Key question: Why did people move to the town, and who decided there?**
 
-            From the manor farm Jost has seen a wall and towers on the horizon. There lies a town, and it is new. He wonders: Why did it come into being? What is different here from my village? After this page you can explain why towns were founded in the Middle Ages and what set a town apart from a village. You already know manorialism: the peasants were tied to their lord.
+            Jost lives in the countryside, under manorialism: the peasants are tied to their lord. From the manor farm, the lord's farm, Jost sees a wall and towers on the horizon. A new town lies there. Jost wonders: Why did it come into being? And what is different there from my village?
+
+            After this page you can explain why towns were founded in the Middle Ages and what set a town apart from a village. The picture first shows you where the new town lies and how you can recognise it.
       - type: labelled-figure
         image: images/wimmelbild-3.svg
         alt:
           de: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Ein Haus mit Turm ist das Rathaus. 3 Zwischen den Häusern liegt der Markt, 4 davor steht ein Kaufmann. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster.
           en: Drawing of a landscape. At the bottom right lies a town with a wall. 1 The town wall has battlements. 2 A house with a tower is the town hall. 3 Between the houses lies the market, 4 in front of it stands a merchant. To the left of it lie village, fields, manor farm, castle and monastery.
         caption:
-          de: "Das Wimmelbild wächst: Jetzt gibt es eine Stadt. Darstellung (eigene Zeichnung, erfundene Figuren)."
-          en: "The busy scene grows: now there is a town. Representation (own drawing, invented figures)."
+          de: "Das Wimmelbild wächst: Jetzt gehört eine Stadt dazu. Eigene Zeichnung, erfundene Figuren."
+          en: "The busy scene grows: now a town is part of it. Own drawing, invented figures."
         legend: true
         labels:
           - marker: "1"
-            x: 82
-            y: 58
+            x: 77
+            y: 57
             text:
               de: Stadtmauer
               en: Town wall
           - marker: "2"
             x: 95
-            y: 65
+            y: 48
             text:
               de: Rathaus mit Turm
               en: Town hall with tower
           - marker: "3"
-            x: 89
-            y: 70
+            x: 94
+            y: 75
             text:
               de: Markt
               en: Market
           - marker: "4"
-            x: 79
-            y: 81
+            x: 75
+            y: 77
             text:
               de: Kaufmann
               en: Merchant
@@ -134,20 +146,28 @@ blocks:
       - type: text
         text:
           de: |
-            Städte entstanden vor allem seit dem 11. Jahrhundert. Oft wuchsen sie aus Siedlungen bei Burgen und Klöstern. Dort trafen sich Handwerker und Händler. Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, erhob einen Ort zur Stadt. Er verlieh ihm das **Stadtrecht**. Er hoffte auf Handel und Gewinn.
+            **Wie Städte entstanden.** Viele Städte entstanden seit dem 11. Jahrhundert. Oft wuchsen sie aus Siedlungen bei Burgen und Klöstern. Dort ließen sich Handwerker und Händler nieder, weil sie Kunden und Schutz fanden.
 
-            Eine Stadt unterschied sich vom Dorf durch drei Dinge: den **Markt**, an dem man handelte, die **Mauer**, die schützte, und das **Stadtrecht**. Im Kern war es ein Marktrecht, ergänzt durch ein eigenes Gericht und das Recht, die Stadt zu befestigen. Ein Stadtrecht war aber kein einziges Gesetz, sondern bestand aus mehreren Rechten.
+            **Wer eine Stadt gründete.** Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, konnte einen solchen Ort zur Stadt machen. Dazu gab er ihm das **Stadtrecht**. Das tat er auch zu seinem eigenen Vorteil: Wo viel gehandelt wurde, konnte er Zölle und Abgaben einnehmen.
+
+            **Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**.
+
+            **Was das Stadtrecht war.** Es war kein einzelnes Gesetz, sondern mehrere Rechte zusammen. Am Anfang stand meist das Marktrecht. Dazu kamen ein eigenes Gericht und das Recht, eine Mauer zu bauen.
           en: |
-            Towns arose mostly from the 11th century. Often they grew out of settlements near castles and monasteries. There craftspeople and traders met. A **town lord**, for example a king, prince or bishop, raised a place to a town. He gave it the **town charter**. He hoped for trade and profit.
+            **How towns came into being.** Many towns arose from the 11th century. Often they grew out of settlements near castles and monasteries. Craftspeople and traders settled there because they found customers and protection.
 
-            A town differed from a village in three things: the **market**, where people traded, the **wall**, which protected, and the **town charter**. At its core it was a market right, completed by a court of its own and the right to fortify the town. A town charter was not one single law, however, but consisted of several rights.
+            **Who founded a town.** A **town lord**, for example a king, prince or bishop, could turn such a place into a town. To do so he gave it the **town charter**. He did this for his own advantage too: where there was much trade, he could collect tolls and dues.
+
+            **What set the town apart from the village.** A town had above all three things: a **market**, where people traded, a **wall**, which protected, and the **town charter**.
+
+            **What the town charter was.** It was not one single law but several rights together. Usually the market right came first. A court of its own and the right to build a wall were added.
       - type: definition
         term:
           de: Stadtrecht
           en: Town charter
         explanation:
-          de: Die Rechte, mit denen ein Stadtherr einen Ort zur Stadt machte, zum Beispiel Marktrecht, eigenes Gericht und das Recht zur Befestigung.
-          en: The rights with which a town lord made a place a town, for example market right, a court of its own and the right to fortify.
+          de: Die Rechte, mit denen ein Stadtherr einen Ort zur Stadt machte, zum Beispiel Marktrecht, eigenes Gericht und das Recht, eine Mauer zu bauen.
+          en: The rights with which a town lord made a place a town, for example the market right, a court of its own and the right to build a wall.
       - type: definition
         term:
           de: Stadtherr
@@ -155,14 +175,18 @@ blocks:
         explanation:
           de: Der Herr, der einer Stadt ihr Recht verlieh, zum Beispiel ein König, ein Fürst oder ein Bischof.
           en: The lord who gave a town its charter, for example a king, a prince or a bishop.
+      - type: text
+        text:
+          de: Wie stellten sich Menschen am Ende des Mittelalters eine Stadt vor? Das zeigt ein gedrucktes Bild der Stadt Augsburg.
+          en: How did people at the end of the Middle Ages picture a town? A printed picture of the town of Augsburg shows this.
       - type: figure
         image: images/schedel-augsburg-1493.jpg
         alt:
           de: Kolorierter Holzschnitt einer Stadtansicht mit einer Mauer mit Rundtürmen, vielen Häusern mit roten und blauen Dächern und hohen Kirchtürmen. Über der Stadt steht der Name AVGVSTA.
           en: Coloured woodcut of a town view with a wall with round towers, many houses with red and blue roofs and tall church towers. The name AVGVSTA stands above the town.
         caption:
-          de: "Bildquelle: Augsburg (lateinisch Augusta), Holzschnitt in der Schedelschen Weltchronik, 1493. Er zeigt eine Stadt mit Mauer und Türmen und ist viel jünger als die frühen Gründungen. Das Bild ist verkleinert."
-          en: "Picture source: Augsburg (Latin Augusta), woodcut in the Schedel World Chronicle, 1493. It shows a town with wall and towers and is much younger than the early foundations. The picture is reduced in size."
+          de: "Bildquelle: Augsburg (lateinisch Augusta), Holzschnitt in der Schedelschen Weltchronik, 1493. Er zeigt eine Stadt mit Mauer und Türmen. Er entstand aber viel später als die ersten Stadtgründungen. Das Bild ist verkleinert."
+          en: "Picture source: Augsburg (Latin Augusta), woodcut in the Schedel World Chronicle, 1493. It shows a town with a wall and towers. But it was made much later than the first towns were founded. The picture is reduced in size."
         source: https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_Augusta_vendilicorum.png
         author:
           de: Michael Wolgemut und Wilhelm Pleydenwurff (Werkstatt), Hartmann Schedel
@@ -170,8 +194,8 @@ blocks:
         licence: Public Domain
       - type: table
         caption:
-          de: Quellenkärtchen zur Stadtansicht von Augsburg
-          en: Source card for the town view of Augsburg
+          de: Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? (Quellenkärtchen)
+          en: Who made the picture of Augsburg, when, for whom and why? (source card)
         header:
           - de: Frage
             en: Question
@@ -197,8 +221,8 @@ blocks:
               en: For readers of the world chronicle
           - - de: Warum?
               en: Why?
-            - de: Die Chronik zeigte Städte als Zeichen von Macht und Reichtum. Das ist eine Vermutung.
-              en: The chronicle showed towns as signs of power and wealth. That is an assumption.
+            - de: Wir vermuten, dass die Chronik mit solchen Bildern die Macht und den Reichtum der Städte zeigen wollte.
+              en: We assume that the chronicle wanted to show the power and wealth of the towns with such pictures.
           - - de: Überrest oder Tradition?
               en: Trace or message?
             - de: "Tradition: absichtlich gemacht, um eine Stadt zu zeigen"
@@ -212,30 +236,30 @@ blocks:
       - type: matching
         id: stadtgruendung-merkmale
         text:
-          de: "Jost fragt: Wozu dient das? Ordne jedem Merkmal einer Stadt seine Aufgabe zu."
-          en: "Jost asks: What is this for? Match each feature of a town to its task."
+          de: "Jost fragt: Warum? Ordne jedem Vorgang seinen Grund zu."
+          en: "Jost asks: Why? Match each event to its reason."
         pairs:
           - left:
-              de: Markt
-              en: Market
+              de: Handwerker und Händler siedeln sich bei einer Burg an
+              en: Craftspeople and traders settle near a castle
             right:
-              de: Hier handeln Händler und Handwerker
-              en: Traders and craftspeople trade here
+              de: Dort finden sie Kunden und Schutz
+              en: They find customers and protection there
           - left:
-              de: Stadtmauer
-              en: Town wall
+              de: Ein Stadtherr macht den Ort zur Stadt
+              en: A town lord turns the place into a town
             right:
-              de: Sie schützt die Stadt
-              en: It protects the town
+              de: Er will Zölle und Abgaben einnehmen
+              en: He wants to collect tolls and dues
           - left:
-              de: Stadtrecht
-              en: Town charter
+              de: Die Bewohner dürfen nun eine Mauer bauen
+              en: The residents are now allowed to build a wall
             right:
-              de: Der Stadtherr verleiht damit besondere Rechte
-              en: The town lord gives special rights with it
+              de: Das Stadtrecht erlaubt es ihnen
+              en: The town charter allows them to
         explanation:
-          de: Markt, Mauer und Stadtrecht unterscheiden die Stadt vom Dorf.
-          en: Market, wall and town charter set a town apart from a village.
+          de: Menschen kamen wegen Kunden und Schutz. Der Stadtherr verdiente am Handel, und das Stadtrecht erlaubte unter anderem die Mauer.
+          en: People came for customers and protection. The town lord earned from trade, and the town charter allowed the wall, among other things.
       - type: single-choice
         id: stadtgruendung-unterschied
         text:
@@ -247,15 +271,15 @@ blocks:
               en: A church with its own priest
             correct: false
             info:
-              de: Auch ein Dorf konnte eine Kirche haben.
-              en: A village could also have a church.
+              de: Eine Kirche hatte auch manches Dorf.
+              en: Many a village had a church too.
           - text:
               de: Ein Fronhof mit Abgaben und Frondienst
               en: A manor farm with dues and forced labour
             correct: false
             info:
-              de: Das gehört zur Grundherrschaft auf dem Land.
-              en: That belongs to manorialism in the countryside.
+              de: So lebten die Bauern in der Grundherrschaft auf dem Land.
+              en: That is how peasants lived under manorialism in the countryside.
           - text:
               de: Ein Stadtrecht mit Markt und Mauer
               en: A town charter with market and wall
@@ -264,8 +288,8 @@ blocks:
               de: Das Stadtrecht machte aus einem Ort eine Stadt.
               en: The town charter turned a place into a town.
         explanation:
-          de: Erst das Stadtrecht machte einen Ort zur Stadt.
-          en: Only the town charter made a place a town.
+          de: Erst mit dem Stadtrecht wurde ein Ort zur Stadt. Markt und Mauer gehörten dazu.
+          en: Only with the town charter did a place become a town. Market and wall were part of it.
       - type: ordering
         id: stadtgruendung-weg
         text:
@@ -276,11 +300,11 @@ blocks:
             en: Craftspeople and traders settle near a castle
           - de: Der Stadtherr verleiht dem Ort das Marktrecht
             en: The town lord gives the place the market right
-          - de: Der Ort bekommt weitere Rechte und eine Mauer
-            en: The place gets more rights and a wall
+          - de: Der Ort bekommt weitere Rechte und baut eine Mauer
+            en: The place gets more rights and builds a wall
         explanation:
-          de: Das Marktrecht ist meist das älteste Stadtrecht. Weitere Rechte wie ein eigenes Gericht und die Befestigung kamen dazu.
-          en: The market right is mostly the oldest part of a town charter. More rights such as a court of its own and fortification were added.
+          de: Zuerst siedelten sich Menschen an. Das Marktrecht war dann meist das erste Recht. Später kamen weitere Rechte dazu, zum Beispiel ein eigenes Gericht und das Recht, eine Mauer zu bauen.
+          en: First people settled there. The market right was then usually the first right. Later more rights were added, for example a court of its own and the right to build a wall.
       - type: true-false
         id: stadtgruendung-gesetz
         text:
@@ -288,5 +312,5 @@ blocks:
           en: The market right was mostly the oldest part of a town charter.
         answer: true
         explanation:
-          de: Richtig. Ein Stadtrecht bestand aus mehreren Rechten. Das Marktrecht war meist das älteste, dazu kamen Gericht und Befestigung.
-          en: Right. A town charter consisted of several rights. The market right was mostly the oldest, with court and fortification added.
+          de: Das stimmt. Ein Stadtrecht bestand aus mehreren Rechten. Das Marktrecht war meist das älteste. Später kamen zum Beispiel ein Gericht und das Recht zum Mauerbau dazu.
+          en: That is right. A town charter consisted of several rights. The market right was usually the oldest. Later, for example, a court and the right to build a wall were added.

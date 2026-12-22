@@ -3,14 +3,27 @@ title:
   de: Das brauchst du hier
   en: What you need here
 recap: geschichte/karl-der-grosse
+recapTitles:
+  geschichte/karl-der-grosse:
+    de: Seite über Karl den Großen
+    en: Page about Charlemagne
+scope:
+  de: |
+    Wiederholung: Karl der Große war König der Franken und regierte ein riesiges Reich. Weil er nicht überall zugleich sein konnte, reiste er von Pfalz zu Pfalz (Königshöfe) und setzte Grafen ein, die für ihn herrschten. Um zu prüfen, ob die Grafen ihre Aufgaben erfüllten, schickte er Königsboten.
+  en: |
+    Recap: Charlemagne was king of the Franks and ruled a huge empire. Because he could not be everywhere at once, he travelled from palace to palace (royal courts) and appointed counts who ruled for him. To check whether the counts did their tasks, he sent royal envoys.
 blocks:
   - type: text
     text:
       de: |
         Kannst du das schon? **Ich kann erklären, wie Karl der Große sein Reich regierte und verwaltete, zum Beispiel mit Pfalzen, Grafen und Königsboten.**
 
-        Karl der Große war König der Franken und regierte ein riesiges Reich. Er reiste von Pfalz zu Pfalz. Das waren seine Königshöfe. Er setzte Grafen ein, die für ihn in ihrem Gebiet herrschten. Königsboten sahen nach, ob die Grafen ihre Aufgaben erfüllten. Weißt du das noch nicht genau? Dann lies es auf der Seite zu Karl dem Großen nach.
+        Karl der Große war König der Franken und regierte ein riesiges Reich. Er konnte nicht überall zugleich sein. Deshalb reiste er von Pfalz zu Pfalz, so hießen seine Königshöfe. In den Gebieten setzte er Grafen ein, die dort für ihn herrschten. Er wollte aber wissen, ob die Grafen ihre Aufgaben erfüllten. Deshalb schickte er Königsboten, die nachsahen.
+
+        Weißt du das noch nicht genau? Dann lies es auf der Seite zu Karl dem Großen nach.
       en: |
         Can you do this already? **I can explain how Charlemagne ruled and managed his empire, for example with palaces, counts and royal envoys.**
 
-        Charlemagne was king of the Franks and ruled a huge empire. He travelled from palace to palace. These were his royal courts. He appointed counts who ruled for him in their areas. Royal envoys checked whether the counts did their tasks. Not sure yet? Then read it again on the page about Charlemagne.
+        Charlemagne was king of the Franks and ruled a huge empire. He could not be everywhere at once. That is why he travelled from palace to palace, as his royal courts were called. In the different areas he appointed counts who ruled there for him. But he wanted to know whether the counts did their tasks. So he sent royal envoys to check.
+
+        Not sure yet? Then read it again on the page about Charlemagne.

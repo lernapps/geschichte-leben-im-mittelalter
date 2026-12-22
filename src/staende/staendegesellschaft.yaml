@@ -7,12 +7,17 @@ description:
   en: Describe medieval society with its clergy, nobles and peasants.
 competencies:
   - staendegesellschaft
+scope:
+  de: |
+    Ständegesellschaft im Mittelalter: Jeder gehörte zu einem Stand mit eigenen Aufgaben und Rechten, in der Regel durch Geburt. Die Geistlichen beten (viele glaubten, Gebete helfen, nach dem Tod zu Gott zu kommen), die Adligen kämpfen und schützen (mit teuren Pferden und Rüstungen), die Bauern arbeiten und ernähren alle, auch Handwerker auf dem Land zählten zu ihnen. Die meisten waren Bauern; sie brauchten Schutz, gaben ihrem Herrn dafür Teile der Ernte, und viele durften nicht wegziehen. Weder Geld noch Besitz änderten den Stand; für Händler gab es keinen vierten Stand. Quelle: Bischof Adalbero von Laon schrieb um 1025 an König Robert, die Ordnung aus Betenden, Kämpfenden und Arbeitenden sei von Gott gewollt, jede Gruppe brauche die anderen (nacherzählt, eine Tradition aus seiner Sicht). Eine Buchmalerei vom Ende des 13. Jahrhunderts zeigt dieselbe Dreiteilung. Ein Überrest ist nicht zum Erzählen gemacht, eine Tradition absichtlich für später.
+  en: |
+    Society of estates in the Middle Ages: everyone belonged to an estate with its own tasks and rights, as a rule by birth. The clergy pray (many believed prayers helped them to come to God after death), the nobles fight and protect (with expensive horses and armour), the peasants work and feed everyone, and craftspeople in the countryside counted among them. Most people were peasants; they needed protection, gave their lord part of the harvest in return, and many were not allowed to move away. Neither money nor property changed one's estate; there was no fourth estate for traders. Source: Bishop Adalbero of Laon wrote to King Robert about 1025 that the order of those who pray, fight and work was wanted by God and that each group needs the others (retold, a message from his point of view). A manuscript illumination from the end of the 13th century shows the same three-part division. A trace was not made to tell a story, a message was made on purpose for later.
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Jost fragt jede Figur
-      en: Jost asks every figure
+      de: Jost fragt jede Person
+      en: Jost asks every person
     blocks:
       - type: vue-component
         component: ZeitstrahlAnzeige
@@ -35,8 +40,8 @@ blocks:
               jahr: 500
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: long timeline"
+              de: Nicht maßstabsgetreu
+              en: Not to scale
             kaestchen:
               de: Ein Kästchen ist ein Jahr.
               en: One box is one year.
@@ -71,52 +76,59 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Das kennst du schon:"
+              en: "You already know this:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
-          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
-          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
+          de: "Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
+          en: "Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
       - type: text
         text:
           de: |
             **Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?**
 
-            **Jost** ist ein erfundener Junge, 13 Jahre alt, Sohn eines Bauern. Er geht durch sein Dorf und fragt jeden: Wem gehorchst du? Wofür arbeitest du? Was darfst du? Nach dieser Seite kannst du die drei Stände des Mittelalters beschreiben.
+            **Jost** ist ein erfundener Junge. Er ist 13 Jahre alt, und sein Vater ist Bauer. Jost will verstehen, wie die Menschen zusammenleben. Deshalb fragt Jost jede Person im Dorf: Wem gehorchst du? Wofür arbeitest du? Was darfst du?
+
+            Nach dieser Seite kannst du die drei **Stände** des Mittelalters beschreiben. Wen Jost trifft, zeigt das Bild.
           en: |
             **Key question: Who did people obey in the Middle Ages, and what did they work for?**
 
-            **Jost** is an invented boy, 13 years old, the son of a farmer. He walks through his village and asks everybody: Who do you obey? What do you work for? What are you allowed to do? After this page you can describe the three estates of the Middle Ages.
+            **Jost** is an invented boy. He is 13 years old, and his father is a peasant. Jost wants to understand how people live together. So Jost asks every person in the village: Who do you obey? What do you work for? What are you allowed to do?
+
+            After this page you can describe the three **estates** of the Middle Ages. The picture shows whom Jost meets.
       - type: labelled-figure
         image: images/wimmelbild-1.svg
         alt:
           de: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf. Links auf einem Hügel steht 4 eine Burg, an ihrem Weg 3 ein Ritter. Rechts vom Dorf liegen drei Felder, unten fließt ein Fluss.
-          en: Drawing of a landscape. In the middle lies a village with a church. 1 The farming family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands 4 a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river.
+          en: Drawing of a landscape. In the middle lies a village with a church. 1 The peasant family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands 4 a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river.
         caption:
-          de: Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Darstellung (eigene Zeichnung, erfundene Figuren).
-          en: The busy scene of Jost's home. It grows with every chapter. Representation (own drawing, invented figures).
+          de: Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Eigene Zeichnung mit erfundenen Personen.
+          en: The busy scene of Jost's home. It grows with every chapter. Own drawing with invented people.
         legend: true
         labels:
           - marker: "1"
             x: 49
-            y: 77
+            y: 85
             text:
               de: Bauernfamilie mit Jost
-              en: Farming family with Jost
+              en: Peasant family with Jost
           - marker: "2"
-            x: 61
-            y: 74
+            x: 68
+            y: 78
             text:
               de: Priester
               en: Priest
           - marker: "3"
-            x: 26
+            x: 33
             y: 43
             text:
               de: Ritter
               en: Knight
           - marker: "4"
             x: 17.5
-            y: 28
+            y: 12
             text:
               de: Burg
               en: Castle
@@ -134,25 +146,25 @@ blocks:
       - type: text
         text:
           de: |
-            Im Mittelalter lebten die Menschen in einer **Ständegesellschaft**. Ein **Stand** ist eine Gruppe von Menschen mit eigenen Aufgaben und Rechten. In einen Stand wurde man in der Regel hineingeboren.
+            Im Mittelalter lebten die Menschen in einer **Ständegesellschaft**. Jeder gehörte zu einem **Stand**. In seinen Stand wurde man in der Regel hineingeboren. Deshalb blieb ein Bauernsohn meist Bauer.
 
-            Man unterschied drei Stände:
+            Wer tat was?
 
-            - Die **Geistlichen** beten, zum Beispiel Priester, Mönche und Nonnen.
-            - Die **Adligen** kämpfen und schützen das Land, zum Beispiel Ritter und Fürsten.
+            - Die **Geistlichen** beten, zum Beispiel Priester, Mönche und Nonnen. Viele Menschen glaubten, dass Gebete ihnen helfen, nach dem Tod zu Gott zu kommen.
+            - Die **Adligen** kämpfen und schützen das Land, zum Beispiel Fürsten und Ritter. Dafür brauchen sie teure Pferde und Rüstungen.
             - Die **Bauern** arbeiten auf dem Feld und ernähren alle anderen. Zu ihnen zählten auch Handwerker auf dem Land.
 
-            Die Bauern waren die meisten Menschen. Jost gehört zu ihnen.
+            Die meisten waren Bauern, auch Josts Familie. Sie waren keine Krieger und brauchten deshalb Schutz. Dafür gaben sie ihrem Herrn einen Teil der Ernte. Viele durften auch nicht einfach wegziehen.
           en: |
-            In the Middle Ages people lived in a **society of estates**. An **estate** is a group of people with their own tasks and rights. As a rule you were born into your estate.
+            In the Middle Ages people lived in a **society of estates**. Everyone belonged to an **estate**. As a rule you were born into your estate. That is why a peasant's son usually stayed a peasant.
 
-            People distinguished three estates:
+            Who did what?
 
-            - The **clergy** pray, for example priests, monks and nuns.
-            - The **nobles** fight and protect the land, for example knights and princes.
+            - The **clergy** pray, for example priests, monks and nuns. Many people believed that prayers helped them to come to God after death.
+            - The **nobles** fight and protect the land, for example princes and knights. For this they need expensive horses and armour.
             - The **peasants** work in the fields and feed everybody else. Craftspeople in the countryside belonged to them too.
 
-            The peasants were most of the people. Jost is one of them.
+            Most were peasants, Jost's family too. They were not warriors and therefore needed protection. In return they gave their lord a part of the harvest. Many were also not simply allowed to move away.
       - type: definition
         term:
           de: Ständegesellschaft
@@ -170,9 +182,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero, Bischof (ein hoher Geistlicher) von Laon in Frankreich, ein Gedicht an König Robert. Darin teilt er die Menschen in drei Gruppen: Die einen beten, die anderen kämpfen, die dritten arbeiten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
+            **Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero ein Gedicht an König Robert. Adalbero war Bischof, also ein hoher Geistlicher, in Laon in Frankreich. In dem Gedicht teilt er die Menschen in drei Gruppen: Die einen beten, die anderen kämpfen, die dritten arbeiten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
+
+            Wer schrieb das, für wen und warum? Darauf antwortet das Quellenkärtchen. Hier heißt „Tradition“: absichtlich für andere gemacht.
           en: |
-            **Source: a bishop explains the order.** About 1025 Adalbero, bishop (a high churchman) of Laon in France, wrote a poem to King Robert. In it he divides people into three groups: some pray, some fight, some work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
+            **Source: a bishop explains the order.** About 1025 Adalbero wrote a poem to King Robert. Adalbero was a bishop, that is, a high churchman, in Laon in France. In the poem he divides people into three groups: some pray, some fight, some work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
+
+            Who wrote this, for whom and why? The source card gives the answers. Here “message” means: made on purpose for others.
       - type: table
         caption:
           de: Quellenkärtchen zu Adalberos Gedicht
@@ -202,8 +218,8 @@ blocks:
               en: For King Robert
           - - de: Warum?
               en: Why?
-            - de: Der Bischof wollte zeigen, dass die Ordnung mit drei Gruppen richtig ist. Das Beten stellte er an die erste Stelle.
-              en: The bishop wanted to show that the order with three groups is right. He put praying in first place.
+            - de: Der Bischof wollte zeigen, dass die Ordnung mit drei Gruppen richtig ist. Deshalb berief er sich auf Gott. Das Beten, die Aufgabe seines eigenen Standes, nannte er zuerst.
+              en: The bishop wanted to show that the order with three groups is right. That is why he referred to God. He named praying, the task of his own estate, first.
           - - de: Überrest oder Tradition?
               en: Trace or message?
             - de: "Tradition: absichtlich geschrieben, um zu überzeugen"
@@ -214,8 +230,8 @@ blocks:
           de: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten.
           en: A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade.
         caption:
-          de: "Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library. Das Bild ist verkleinert. Es zeigt die Dreiteilung, die auch Adalbero beschrieb."
-          en: "Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library. The picture is reduced in size. It shows the three-part division that Adalbero also described."
+          de: "Wie zeigte ein Maler die drei Stände? Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library. Das Bild ist verkleinert. Es zeigt dieselbe Dreiteilung, die Adalbero beschrieb."
+          en: "How did a painter show the three estates? Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library. The picture is reduced in size. It shows the same three-part division that Adalbero described."
         source: https://commons.wikimedia.org/wiki/File:Cleric,_Knight,_and_Workman_representing_the_Three_Classes.jpg
         author:
           de: unbekannt
@@ -237,31 +253,31 @@ blocks:
       - type: matching
         id: staendegesellschaft-zuordnen
         text:
-          de: "Jost fragt die drei Menschen im Bild: Was ist deine Aufgabe? Ordne jedem Menschen seinen Stand zu."
-          en: "Jost asks the three people in the picture: What is your task? Match each person to their estate."
+          de: "Jost fragt die drei Menschen im Bild: Was ist deine Aufgabe? Ordne jeder Nummer die Aufgabe und den Stand zu."
+          en: "Jost asks the three people in the picture: What is your task? Match each number to the task and the estate."
         pairsFrom: material
         material:
           - type: labelled-figure
             image: images/wimmelbild-1.svg
             alt:
               de: Zeichnung einer Landschaft mit einem Dorf. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf, 3 ein Ritter steht auf dem Weg zur Burg.
-              en: Drawing of a landscape with a village. 1 The farming family stands between the houses, 2 the priest stands next to the village, 3 a knight stands on the path to the castle.
+              en: Drawing of a landscape with a village. 1 The peasant family stands between the houses, 2 the priest stands next to the village, 3 a knight stands on the path to the castle.
             legend: false
             labels:
               - marker: "1"
                 x: 49
-                y: 77
+                y: 85
                 text:
                   de: Arbeiten (dritter Stand)
                   en: Working (third estate)
               - marker: "2"
-                x: 61
-                y: 74
+                x: 68
+                y: 78
                 text:
                   de: Beten (erster Stand)
                   en: Praying (first estate)
               - marker: "3"
-                x: 26
+                x: 33
                 y: 43
                 text:
                   de: Kämpfen (zweiter Stand)
@@ -275,8 +291,8 @@ blocks:
           - de: Handeln (vierter Stand)
             en: Trading (fourth estate)
         explanation:
-          de: Der Priester gehört zu den Geistlichen, die beten. Der Ritter gehört zum Adel, der kämpft und schützt. Die Bauernfamilie arbeitet und ernährt alle. Einen vierten Stand für Händler gab es in dieser Ordnung nicht.
-          en: The priest belongs to the clergy, who pray. The knight belongs to the nobility, who fight and protect. The farming family works and feeds everybody. This order had no fourth estate for traders.
+          de: Der Priester ist ein Geistlicher, denn seine Aufgabe ist das Beten. Der Ritter gehört zum Adel, weil er kämpft und schützt. Die Bauernfamilie gehört zum dritten Stand, denn sie arbeitet und ernährt alle. Für Händler gab es in dieser Ordnung keinen vierten Stand.
+          en: The priest is a churchman, because his task is praying. The knight belongs to the nobility, because he fights and protects. The peasant family belongs to the third estate, because it works and feeds everybody. This order had no fourth estate for traders.
       - type: single-choice
         id: staendegesellschaft-quelle
         text:
@@ -284,38 +300,38 @@ blocks:
           en: What did Bishop Adalbero want to show the king with his poem?
         options:
           - text:
-              de: Die drei Gruppen sind gleich viel wert und haben dieselben Rechte.
-              en: The three groups are worth the same and have the same rights.
+              de: "Die Bauern tragen die Last, deshalb soll der König ihnen mehr Rechte geben."
+              en: "The peasants carry the burden, so the king should give them more rights."
             correct: false
             info:
-              de: Adalbero stellt das Beten an die erste Stelle. Die Gruppen hatten verschiedene Rechte.
-              en: Adalbero puts praying in first place. The groups had different rights.
+              de: "Mehr Rechte für die Bauern verlangt die Nacherzählung nicht. Adalbero begründet die Ordnung, wie sie ist."
+              en: "The retelling asks for no more rights for peasants. Adalbero justifies the order as it is."
           - text:
-              de: Jeder Mensch kann den Stand wechseln, wenn er fleißig genug arbeitet.
-              en: Every person can change estate if they work hard enough.
+              de: "Die Gruppen brauchen einander, deshalb sollen die Kämpfenden an erster Stelle stehen."
+              en: "The groups need each other, so those who fight should come first."
             correct: false
             info:
-              de: Der Stand hing vor allem von der Geburt ab. Davon spricht das Gedicht nicht.
-              en: Your estate depended mostly on birth. The poem does not speak about that.
+              de: "Adalbero war selbst Geistlicher und nennt das Beten zuerst."
+              en: "Adalbero was a churchman himself and names praying first."
           - text:
-              de: Die Ordnung mit drei Gruppen ist gottgewollt, jede hat ihre Aufgabe.
-              en: The order with three groups is wanted by God, each has its task.
+              de: "Gott hat die Ordnung mit drei Gruppen gewollt, und jede hat ihre Aufgabe."
+              en: "God wanted the order with three groups, and each has its task."
             correct: true
             info:
-              de: Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte die Ordnung begründen.
-              en: That is what the retelling says. Adalbero wrote as a churchman and wanted to justify the order.
+              de: "Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte begründen, warum die Ordnung richtig ist."
+              en: "That is what the retelling says. Adalbero wrote as a churchman and wanted to explain why the order is right."
         explanation:
-          de: "Das Kärtchen zeigt: Ein Bischof schrieb für den König, um die Ordnung zu rechtfertigen. Eine Quelle zeigt immer die Sicht ihres Verfassers."
-          en: "The card shows: a bishop wrote for the king to justify the order. A source always shows the point of view of its author."
+          de: "Das Quellenkärtchen zeigt: Ein Bischof schrieb für den König, weil er die Ordnung rechtfertigen wollte. Eine Quelle zeigt immer die Sicht ihres Verfassers."
+          en: "The source card shows: a bishop wrote for the king because he wanted to justify the order. A source always shows the point of view of its author."
       - type: true-false
         id: staendegesellschaft-geburt
         text:
           de: Ein Bauernsohn wurde Ritter, sobald er genug Geld gespart hatte.
-          en: A farmer's son became a knight as soon as he had saved enough money.
+          en: A peasant's son became a knight as soon as he had saved enough money.
         answer: false
         explanation:
-          de: Falsch. In der Regel wurde man in seinen Stand hineingeboren. Geld allein änderte den Stand nicht.
-          en: False. As a rule you were born into your estate. Money alone did not change it.
+          de: Falsch. In der Regel wurde man in seinen Stand hineingeboren. Deshalb machte Geld allein aus einem Bauernsohn keinen Ritter.
+          en: False. As a rule you were born into your estate. That is why money alone did not turn a peasant's son into a knight.
       - type: multiple-choice
         id: staendegesellschaft-anwenden
         text:
@@ -341,15 +357,15 @@ blocks:
               en: A rich peasant with a big farm and many farmhands
             correct: true
             info:
-              de: Auch viel Besitz machte ihn nicht zum Adligen. Der Stand hing von der Geburt und der Aufgabe ab.
-              en: Even a lot of property did not make him a noble. Estate depended on birth and task.
+              de: Auch viel Besitz machte ihn nicht zum Adligen, denn der Stand hing von Geburt und Aufgabe ab.
+              en: Even a lot of property did not make him a noble, because estate depended on birth and task.
           - text:
               de: Ein Ritter, der nur noch wenig Land besitzt
               en: A knight who owns only little land now
             correct: false
             info:
-              de: Er bleibt Adliger, weil seine Aufgabe das Kämpfen ist, auch wenn er wenig besitzt.
-              en: He stays a noble because his task is fighting, even if he owns little.
+              de: Er besitzt zwar wenig, bleibt aber Adliger, weil seine Aufgabe das Kämpfen ist.
+              en: He owns little, but he stays a noble because his task is fighting.
         explanation:
           de: Der Stand richtete sich nach Geburt und Aufgabe, nicht nach dem Besitz.
           en: Estate followed birth and task, not property.

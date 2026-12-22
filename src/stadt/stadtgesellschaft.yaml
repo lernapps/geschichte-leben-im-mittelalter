@@ -7,6 +7,11 @@ description:
   en: Describe the society of a medieval town, with patricians, craftspeople in guilds and lower classes.
 competencies:
   - stadtgesellschaft
+scope:
+  de: |
+    Stadtgesellschaft: Wer als Bürger in der Stadt lebte, war frei von der Grundherrschaft. In vielen Städten kann man drei große Gruppen unterscheiden. Patrizier sind reiche, alteingesessene Familien, oft Kaufleute, die häufig im Rat saßen und dort zum Nutzen ihres Handels entschieden. Handwerker in Zünften sind Meister mit eigener Werkstatt; die Zunft eines Berufs legte Preise, Löhne und Qualität fest, damit die Meister von ihrer Arbeit leben konnten, und half in Not, etwa Witwen. Weg zum Meister: Lehrling, Geselle, Meister; nicht jeder Geselle wurde Meister. Unterschichten sind Gesellen, Knechte und Tagelöhner mit wenig Besitz und kaum Mitsprache. Auch Minderheiten wie Juden lebten in der Stadt. Die Stadtpyramide vereinfacht. Vergleich: In der Lehnspyramide bestimmten Geburt und Lehen den Platz und man folgte dem Lehnsherrn, in der Stadt zählten Besitz, Beruf und Familie und man folgte Stadtrecht und Zunftregeln; gleich waren die Menschen in keiner der beiden Ordnungen.
+  en: |
+    Town society: whoever lived in the town as a burgher was free from manorialism. In many towns three large groups can be told apart. Patricians are rich, long-established families, often merchants, who often sat on the council and there made decisions that helped their trade. Craftspeople in guilds are masters with a workshop of their own; the guild of a trade fixed prices, wages and quality so that the masters could live from their work, and helped in need, for example widows. Way to becoming a master: apprentice, journeyman, master; not every journeyman became a master. The lower classes are journeymen, farmhands and day labourers with little property and hardly any say. Minorities such as Jews lived in the town too. The town pyramid simplifies. Comparison: in the feudal pyramid birth and fief decided one's place and one obeyed the lord, in the town property, trade and family counted and one obeyed the town charter and guild rules; in neither order were people equal.
 blocks:
   - type: section
     id: einstieg
@@ -17,9 +22,13 @@ blocks:
       - type: text
         text:
           de: |
-            Jost hat einen Schmied gefunden, der ihn als **Lehrling** aufnimmt. Jetzt sieht er, wer in der Stadt wohnt: reiche Familien mit großen Häusern, Handwerker in ihren Werkstätten und Menschen, die kaum etwas haben. Nach dieser Seite kannst du die Gesellschaft einer Stadt beschreiben und sie mit der Lehnspyramide vergleichen. Du weißt schon: In der Stadt war man frei von der Grundherrschaft.
+            Jost hat einen Schmied gefunden, der ihn als **Lehrling** aufnimmt, ihm also das Handwerk beibringt. Nun lernt Jost die Menschen in der Stadt kennen: reiche Familien in großen Häusern, Handwerker in ihren Werkstätten und viele, die kaum etwas besitzen.
+
+            Wer als Bürger in der Stadt lebt, ist frei von der Grundherrschaft. Aber sind deshalb alle gleich? Nach dieser Seite kannst du die Gesellschaft einer Stadt beschreiben und sie mit der Lehnspyramide vergleichen.
           en: |
-            Jost has found a smith who takes him in as an **apprentice**. Now he sees who lives in the town: rich families with big houses, craftspeople in their workshops and people who hardly have anything. After this page you can describe the society of a town and compare it with the feudal pyramid. You already know: in the town you were free from manorialism.
+            Jost has found a smith who takes him in as an **apprentice**, that is, teaches him the craft. Now Jost gets to know the people in the town: rich families in big houses, craftspeople in their workshops and many who own hardly anything.
+
+            Whoever lives in the town as a burgher is free from manorialism. But does that make everyone equal? After this page you can describe the society of a town and compare it with the feudal pyramid.
   - type: section
     id: erklaerung
     title:
@@ -29,29 +38,41 @@ blocks:
       - type: text
         text:
           de: |
-            In vielen Städten bildeten drei Gruppen die Gesellschaft:
+            In vielen Städten kann man drei große Gruppen unterscheiden.
 
-            - **Patrizier**: reiche, alteingesessene Familien, oft Kaufleute. Sie besetzten häufig den Rat der Stadt.
-            - **Handwerker in Zünften**: Meister mit eigener Werkstatt. Man lernte als Lehrling, arbeitete als Geselle und wurde Meister. Eine **Zunft** ist der Zusammenschluss von Handwerkern eines Berufs. Sie legte Preise, Löhne und die Qualität fest und sorgte zum Beispiel auch für Witwen.
-            - **Unterschichten**: Gesellen, Knechte und Tagelöhner. Sie hatten wenig Besitz und kaum Mitsprache.
+            **Patrizier** waren reiche, alteingesessene Familien, oft Kaufleute. Häufig saßen sie im Rat, der die Stadt leitete. Dort konnten sie so entscheiden, dass es ihrem Handel nützte.
 
-            Auch Minderheiten lebten in der Stadt, zum Beispiel Juden. Von ihnen handelt Kapitel 5.
+            **Handwerker in Zünften** waren Meister mit eigener Werkstatt. Eine **Zunft** ist der Zusammenschluss der Handwerker eines Berufs. Die Meister wollten von ihrer Arbeit leben können. Deshalb legte die Zunft Preise, Löhne und die Qualität der Waren fest. Sie half auch, wenn jemand in Not war, zum Beispiel den Witwen.
+
+            **Der Weg zum Meister** begann als Lehrling. Danach arbeitete man als Geselle, also als ausgebildeter Handwerker bei einem Meister. Nicht jeder Geselle wurde selbst Meister.
+
+            **Unterschichten** waren Gesellen, Knechte und Tagelöhner, die nur für einzelne Tage Arbeit bekamen. Sie besaßen wenig und durften kaum mitreden.
+
+            **Minderheiten** lebten ebenfalls in der Stadt, zum Beispiel Juden. Von ihnen handelt das Kapitel „Juden in der Stadt und die Pest“.
+
+            Wer hatte wie viel Macht? Das zeigt die Pyramide.
           en: |
-            In many towns three groups made up society:
+            In many towns you can tell three large groups apart.
 
-            - **Patricians**: rich, long-established families, often merchants. They often filled the council of the town.
-            - **Craftspeople in guilds**: masters with a workshop of their own. You learned as an apprentice, worked as a journeyman and became a master. A **guild** is the union of craftspeople of one trade. It fixed prices, wages and quality and also took care of widows, for example.
-            - **Lower classes**: journeymen, farmhands and day labourers. They had little property and hardly any say.
+            **Patricians** were rich, long-established families, often merchants. They often sat on the council that led the town. There they could make decisions that helped their trade.
 
-            Minorities also lived in the town, for example Jews. Chapter 5 is about them.
+            **Craftspeople in guilds** were masters with a workshop of their own. A **guild** is the union of the craftspeople of one trade. The masters wanted to be able to live from their work. So the guild fixed prices, wages and the quality of goods. It also helped when someone was in need, for example widows.
+
+            **The way to becoming a master** began as an apprentice. After that you worked as a journeyman, that is, a trained craftsperson working for a master. Not every journeyman became a master.
+
+            **The lower classes** were journeymen, farmhands and day labourers, who got work only for single days. They owned little and had hardly any say.
+
+            **Minorities** lived in the town too, for example Jews. The chapter “Jews in the town and the plague” is about them.
+
+            Who had how much power? The pyramid shows this.
       - type: labelled-figure
         image: images/stadtpyramide.svg
         alt:
           de: Eine Pyramide aus drei Stufen. Oben steht 1 die Gruppe der Patrizier, darunter 2 die Handwerker in Zünften. Ganz unten steht 3 die breiteste Stufe mit den Unterschichten. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen.
           en: A pyramid of three layers. At the top is 1 the group of patricians, below it 2 the craftspeople in guilds. At the very bottom is 3 the widest layer with the lower classes. Above the tip is the margin mark for a few people, below the base the margin mark for most people.
         caption:
-          de: Die Stadtpyramide. Sie zeigt grob, wer in der Stadt wie viel Macht hatte. Darstellung (eigene Zeichnung). Wie die Lehnspyramide vereinfacht sie.
-          en: The town pyramid. It shows roughly who had how much power in the town. Representation (own drawing). Like the feudal pyramid it simplifies.
+          de: Die Stadtpyramide zeigt grob, wer in der Stadt wie viel Macht hatte. Sie vereinfacht, wie es auch die Lehnspyramide tut. Eigene Zeichnung.
+          en: The town pyramid shows roughly who had how much power in the town. It simplifies, just as the feudal pyramid does. Own drawing.
         legend: true
         labels:
           - marker: ▲
@@ -89,45 +110,49 @@ blocks:
           en: own drawing
         author: Oliver Jägle
         licence: CC-BY-4.0
+      - type: text
+        text:
+          de: "Du kennst die Lehnspyramide: Wer oben stand, gab Land als Lehen weiter, und wer es bekam, schuldete dafür Treue und Dienste."
+          en: "You know the feudal pyramid: those at the top passed on land as a fief, and whoever received it owed loyalty and service in return."
       - type: table
         caption:
-          de: Zwei Pyramiden im Vergleich
-          en: Two pyramids compared
+          de: Wovon hing der Platz eines Menschen in den beiden Pyramiden ab?
+          en: What did a person's place in the two pyramids depend on?
         header:
-          - de: Merkmal
-            en: Feature
+          - de: Frage
+            en: Question
           - de: Lehnspyramide
             en: Feudal pyramid
           - de: Stadtpyramide
             en: Town pyramid
         rowHeaders: true
         rows:
-          - - de: Was bestimmt den Platz?
-              en: What decides the place?
-            - de: Geburt und Lehen
-              en: Birth and fief
-            - de: Besitz, Beruf und Familie
-              en: Property, trade and family
-          - - de: Wovon abhängig?
-              en: Dependent on what?
-            - de: vom Lehnsherrn
-              en: on the lord
-            - de: von Stadtrecht und Zunft
-              en: on town charter and guild
+          - - de: Wovon hing der Platz ab?
+              en: What did the place depend on?
+            - de: von Geburt und Lehen
+              en: on birth and fief
+            - de: von Besitz, Beruf und Familie
+              en: on property, trade and family
+          - - de: Wem oder was musste man folgen?
+              en: Whom or what did you have to obey?
+            - de: dem Lehnsherrn, der das Land gab
+              en: the lord who gave the land
+            - de: dem Stadtrecht und den Regeln der Zunft
+              en: the town charter and the rules of the guild
       - type: definition
         term:
           de: Zunft
           en: Guild
         explanation:
-          de: Der Zusammenschluss von Handwerkern eines Berufs. Sie regelte Preise, Löhne und die Qualität der Waren.
+          de: Der Zusammenschluss der Handwerker eines Berufs. Er regelte Preise, Löhne und die Qualität der Waren.
           en: The union of craftspeople of one trade. It regulated prices, wages and the quality of goods.
       - type: definition
         term:
           de: Patrizier
           en: Patrician
         explanation:
-          de: Ein Mitglied einer reichen, alteingesessenen Familie in der Stadt, die oft im Rat saß.
-          en: A member of a rich, long-established family in the town that often sat on the council.
+          de: Ein Mitglied einer reichen Familie, die schon lange in der Stadt lebte und oft im Rat saß.
+          en: A member of a rich family that had lived in the town for a long time and often sat on the council.
   - type: section
     id: uebung
     title:
@@ -137,125 +162,127 @@ blocks:
       - type: matching
         id: stadtgesellschaft-pyramide
         text:
-          de: Das Bild zeigt die Stufen der Stadtpyramide. Ordne jeder Stufe die richtige Gruppe zu.
-          en: The picture shows the layers of the town pyramid. Match each layer to the right group.
-        pairsFrom: material
-        material:
-          - type: labelled-figure
-            image: images/stadtpyramide.svg
-            alt:
-              de: Eine Pyramide aus drei Stufen. Von der Spitze bis zur breiten Basis stehen die Marker 1 Patrizier, 2 Handwerker in Zünften und 3 Unterschichten.
-              en: A pyramid of three layers. From the tip to the wide base stand the markers 1 patricians, 2 craftspeople in guilds and 3 lower classes.
-            legend: false
-            labels:
-              - marker: "1"
-                x: 50
-                y: 23.1
-                text:
-                  de: Patrizier
-                  en: Patricians
-              - marker: "2"
-                x: 50
-                y: 51.4
-                text:
-                  de: Handwerker in Zünften
-                  en: Craftspeople in guilds
-              - marker: "3"
-                x: 50
-                y: 79.8
-                text:
-                  de: Unterschichten
-                  en: Lower classes
-            source:
-              de: eigene Zeichnung
-              en: own drawing
-            author: Oliver Jägle
-            licence: CC-BY-4.0
+          de: Jost trifft diese Leute. Zu welcher Gruppe der Stadt gehört jede Person?
+          en: Jost meets these people. Which group of the town does each person belong to?
+        pairs:
+          - left:
+              de: Eine Kaufmannsfamilie, seit Generationen reich, sitzt im Rat
+              en: A merchant family, rich for generations, sits on the council
+            right:
+              de: Patrizier
+              en: Patricians
+          - left:
+              de: Eine Bäckerin führt als Meisterin ihre eigene Werkstatt
+              en: A baker runs her own workshop as a master
+            right:
+              de: Handwerker in Zünften
+              en: Craftspeople in guilds
+          - left:
+              de: Ein Mann trägt heute Säcke, morgen hat er vielleicht keine Arbeit
+              en: A man carries sacks today, tomorrow he may have no work
+            right:
+              de: Unterschichten
+              en: Lower classes
         distractors:
           - de: Ritter
             en: Knights
         explanation:
-          de: Oben stehen wenige reiche Familien, in der Mitte die Handwerker in Zünften, unten die vielen Menschen mit wenig Besitz. Ritter gehörten zur Lehnspyramide.
-          en: At the top stand a few rich families, in the middle the craftspeople in guilds, at the bottom the many people with little property. Knights belonged to the feudal pyramid.
-      - type: ordering
+          de: Die reiche Familie im Rat zählt zu den Patriziern, die Meisterin zu den Handwerkern in Zünften. Wer nur tageweise Arbeit hat, gehört zu den Unterschichten. Ritter gehören in die Lehnspyramide.
+          en: The rich family on the council belongs to the patricians, the master to the craftspeople in guilds. Someone with work only by the day belongs to the lower classes. Knights belong in the feudal pyramid.
+      - type: matching
         id: stadtgesellschaft-weg
         text:
-          de: "Josts Weg im Handwerk: Bringe die Stufen in die richtige Reihenfolge."
-          en: "Jost's way in the craft: put the stages in the right order."
-        items:
-          - de: Er lernt als Lehrling beim Schmied
-            en: He learns as an apprentice with the smith
-          - de: Er arbeitet als Geselle in einer Werkstatt
-            en: He works as a journeyman in a workshop
-          - de: Er wird Meister mit eigener Werkstatt
-            en: He becomes a master with a workshop of his own
+          de: Jost wundert sich über manches in der Stadt. Ordne jeder Beobachtung ihren Grund zu.
+          en: Some things in the town puzzle Jost. Match each observation to its reason.
+        pairs:
+          - left:
+              de: Die reichen Familien wollen unbedingt im Rat sitzen
+              en: The rich families are keen to sit on the council
+            right:
+              de: Dort können sie so entscheiden, dass es ihrem Handel nützt
+              en: There they can make decisions that help their trade
+          - left:
+              de: In allen Bäckereien gelten dieselben Preise
+              en: All bakeries charge the same prices
+            right:
+              de: Die Zunft legt sie fest, damit die Meister davon leben können
+              en: The guild fixes them so that the masters can make a living
+          - left:
+              de: Ein ausgebildeter Schmied darf kaum mitreden
+              en: A trained smith has hardly any say
+            right:
+              de: Er ist Geselle und hat keine eigene Werkstatt
+              en: He is a journeyman and has no workshop of his own
+        distractors:
+          - de: Er schuldet einem Grundherrn noch Frondienst
+            en: He still owes forced labour to a lord of the manor
         explanation:
-          de: Auf den Lehrling folgt der Geselle, auf den Gesellen der Meister. Nur Meister waren Vollmitglieder der Zunft.
-          en: After the apprentice comes the journeyman, after the journeyman the master. Only masters were full members of the guild.
+          de: In der Stadt zählten Besitz und Beruf. Reiche Familien saßen oft im Rat, Meister ordneten ihr Handwerk in der Zunft, Gesellen hatten wenig zu sagen.
+          en: In the town property and trade counted. Rich families often sat on the council, masters ran their craft through the guild, journeymen had little say.
       - type: multiple-choice
         id: stadtgesellschaft-zunft
         text:
-          de: Was regelte eine Zunft? Wähle alle richtigen Aufgaben.
-          en: What did a guild regulate? Choose all the right tasks.
+          de: Welche Aufgaben hatte eine Zunft? Wähle alle richtigen aus.
+          en: What tasks did a guild have? Choose all the right ones.
         options:
           - text:
               de: Die Qualität der Waren
               en: The quality of the goods
             correct: true
             info:
-              de: Die Zunft schrieb Methoden vor, um die Qualität zu sichern.
-              en: The guild prescribed methods to secure quality.
+              de: Die Zunft schrieb vor, wie gearbeitet wurde, damit die Waren gut waren.
+              en: The guild laid down how work was done so that the goods were good.
           - text:
               de: Preise und Löhne
               en: Prices and wages
             correct: true
             info:
-              de: Die Zunft verhinderte Preiskämpfe.
-              en: The guild prevented price wars.
+              de: Die Zunft legte Preise und Löhne fest, damit kein Meister den anderen unterbot.
+              en: The guild fixed prices and wages so that no master undercut another.
           - text:
-              de: Das Recht, eine Stadt zu gründen
-              en: The right to found a town
+              de: Das Stadtgericht und die Bauten der Stadt
+              en: The town court and the town's buildings
             correct: false
             info:
-              de: Das verlieh der Stadtherr.
-              en: The town lord gave that.
+              de: Darum kümmerte sich der Rat, der die ganze Stadt leitete.
+              en: That was the business of the council, which led the whole town.
           - text:
               de: Hilfe für Witwen von Handwerkern
               en: Help for widows of craftspeople
             correct: true
             info:
-              de: Die Zunft sorgte auch sozial für ihre Mitglieder.
-              en: The guild also cared socially for its members.
+              de: Die Zunft half ihren Mitgliedern und deren Familien in der Not.
+              en: The guild helped its members and their families in times of need.
         explanation:
-          de: Die Zunft ordnete Arbeit, Einkommen und Hilfe in der Not für ihre Mitglieder.
-          en: The guild ordered work, income and help in need for its members.
+          de: Die Zunft regelte für ihre Mitglieder die Arbeit und das Einkommen und half in der Not.
+          en: The guild regulated work and income for its members and helped in times of need.
       - type: single-choice
         id: stadtgesellschaft-vergleich
         text:
-          de: Jost vergleicht Lehnspyramide und Stadtpyramide. Was stimmt?
+          de: Jost vergleicht die Lehnspyramide mit der Stadtpyramide. Was stimmt?
           en: Jost compares the feudal pyramid and the town pyramid. What is right?
         options:
           - text:
-              de: In der Stadt waren alle Menschen gleich viel wert und hatten dieselben Rechte.
-              en: In the town all people were worth the same and had the same rights.
+              de: In der Stadt entschied wie auf dem Land allein die Geburt über den Platz.
+              en: In the town, as in the countryside, birth alone decided a person's place.
             correct: false
             info:
-              de: Auch die Stadtpyramide hat Stufen mit verschiedener Macht.
-              en: The town pyramid also has layers with different power.
+              de: In der Stadt zählten auch Besitz und Beruf.
+              en: In the town property and trade counted too.
           - text:
-              de: In der Stadt gab es keine Reichen, nur Handwerker.
-              en: In the town there were no rich people, only craftspeople.
+              de: In der Stadt hatten die Handwerker genauso viel Macht wie die Patrizier.
+              en: In the town the craftspeople had just as much power as the patricians.
             correct: false
             info:
-              de: Die Patrizier waren reiche Familien.
-              en: The patricians were rich families.
+              de: Ganz oben standen die Patrizier. Sie hatten meist mehr Macht als die Handwerker.
+              en: The patricians stood at the very top. They usually had more power than the craftspeople.
           - text:
-              de: In der Stadt hing der Platz stärker von Beruf und Besitz ab, nicht von einem Lehnsherrn.
-              en: In the town the place depended more on trade and property, not on a lord.
+              de: In der Stadt zählten vor allem Besitz und Beruf, nicht ein Lehen vom Herrn.
+              en: In the town what counted was mainly property and trade, not a fief from a lord.
             correct: true
             info:
-              de: Darum konnte ein Handwerker Meister werden, auch ohne Lehen.
-              en: That is why a craftsman could become a master, even without a fief.
+              de: Ein Handwerker brauchte kein Lehen, um Meister zu werden und eine Werkstatt zu führen.
+              en: A craftsperson needed no fief to become a master and run a workshop.
         explanation:
-          de: "Beide Pyramiden zeigen Ungleichheit. Die Grundlage ist verschieden: dort Lehen, hier Besitz und Beruf."
-          en: "Both pyramids show inequality. The basis differs: there fief, here property and trade."
+          de: "Beide Pyramiden zeigen, dass die Menschen nicht gleich waren. Verschieden ist, worauf die Ordnung beruhte: auf dem Land auf dem Lehen, in der Stadt auf Besitz und Beruf."
+          en: "Both pyramids show that people were not equal. What differs is the basis of the order: in the countryside the fief, in the town property and trade."

@@ -7,7 +7,7 @@ Jede Fassung enthält die vorige und fügt hinzu:
 3 + Stadt mit Mauer, Markt und Rathaus
 (4 + Hafen mit Schiff am Fluss: Teil von 5, keine eigene Datei)
 5 + Judengasse in der Stadt
-Standorte (x, y in Prozent des Bildes) für die Beschriftungen stehen in LABELS.
+Marken (x, y in Prozent des Bildes) je Fassung stehen in LABELS.
 Aufruf: python3 .vibe/sketches/wimmelbild.py
 """
 import pathlib
@@ -15,12 +15,13 @@ import pathlib
 W, H = 400, 260
 OUT = pathlib.Path(__file__).resolve().parents[2] / "src" / "images"
 
-# Standorte der Beschriftungen (Prozent), gleich in allen Fassungen
+# Standorte der Marken (Prozent), wie in den Seiten: neben den Figuren, damit sie nichts verdecken.
+# Die Seiten sind maßgeblich; unten rechts liegt die Lizenzangabe über dem Bild.
 LABELS = {
-    "burg": (17.5, 28), "dorf": (50, 66), "pfarrer": (61, 73), "kirche": (56, 46), "felder": (80, 62), "fluss": (50, 92),
-    "bauern": (47, 74), "ritter": (28, 45), "fronhof": (30, 70), "kloster": (82, 42),
-    "nonne": (81, 51), "stadt": (86, 70), "markt": (84, 80), "rathaus": (92, 63),
-    "hafen": (63, 88), "schiff": (66, 92), "kaufmann": (80, 84), "judengasse": (92, 78),
+    1: {"bauern": (49, 85), "pfarrer": (68, 78), "ritter": (33, 43), "burg": (17.5, 12)},
+    2: {"fronhof": (32, 46), "bauern": (49, 85), "felder": (85, 66), "kloster": (92, 40)},
+    3: {"stadtmauer": (77, 57), "rathaus": (95, 48), "markt": (94, 75), "kaufmann": (75, 77)},
+    5: {"judengasse": (87, 76)},
 }
 
 

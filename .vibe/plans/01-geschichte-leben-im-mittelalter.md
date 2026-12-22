@@ -29,7 +29,7 @@ Lernende (Mittelstufe, beide Sprachen) erklären die Ordnung des Mittelalters in
 - Eigene Komponente nur `ZeitstrahlAnzeige` (G-01, kopiert aus app-templates `konzepte/geschichte`, `docs/konzepte/komponenten/G-01/`). Wimmelbild, Pyramiden und Handelskarte sind `labelled-figure` mit eigenem SVG ohne Text.
 - Bilder: keine Downloads von Wikimedia (Rate-Limit am Proxy). Eigene Zeichnungen (SVG) als Darstellung; alte Quellentexte (gemeinfrei) in eigener Übersetzung. (guess)
 - Zeitstrahl auf der ersten Lernseite jedes Kapitels, nicht auf der Wiederholung (Regel `recap-no-setting`). (guess)
-- Kein `scope`: keine `open-task`, kein Material des Erstellers.
+- Kein `scope`: keine `open-task`, kein Material des Erstellers. Überholt seit dem 2026-12-22 (Nachtrag 6): Die App hat jetzt `open-task` und deshalb `scope` in `src/app.yaml` und auf jeder Seite.
 - Lehnspyramide und Stadtpyramide zuerst nach eigener Vorlage, später an die #501-Vorlage angleichen. (guess)
 
 ## Notes

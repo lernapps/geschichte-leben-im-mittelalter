@@ -3,14 +3,27 @@ title:
   de: Das brauchst du hier
   en: What you need here
 recap: geschichte/drei-religionen
+recapTitles:
+  geschichte/drei-religionen:
+    de: Seite über die drei Religionen
+    en: page about the three religions
 blocks:
   - type: text
     text:
       de: |
         Kannst du das schon? **Ich kann gemeinsame Wurzeln und Unterschiede von Judentum, Christentum und Islam beschreiben.**
 
-        Judentum, Christentum und Islam glauben an einen Gott und haben gemeinsame Wurzeln. Sie haben aber verschiedene heilige Schriften, Gebetshäuser und Feste. Juden beten in der Synagoge, Christen in der Kirche, Muslime in der Moschee. In dieser Zeit lebten Juden und Christen in europäischen Städten als Nachbarn, aber mit verschiedenen Rechten. Weißt du das noch nicht genau? Dann lies es auf der Seite zu den drei Religionen nach.
+        Judentum, Christentum und Islam haben gemeinsame Wurzeln, denn alle drei glauben an einen Gott. Trotzdem unterscheiden sie sich: Sie haben verschiedene heilige Schriften, Gebetshäuser und Feste. Juden beten in der Synagoge, Christen in der Kirche, Muslime in der Moschee.
+
+        Im Mittelalter lebten Juden und Christen in europäischen Städten als Nachbarn. Sie hatten aber nicht dieselben Rechte. Weißt du das noch nicht genau? Dann lies auf der Seite zu den drei Religionen nach.
       en: |
         Can you do this already? **I can describe common roots and differences of Judaism, Christianity and Islam.**
 
-        Judaism, Christianity and Islam believe in one God and have common roots. But they have different holy scriptures, houses of prayer and festivals. Jews pray in the synagogue, Christians in the church, Muslims in the mosque. In this time Jews and Christians lived in European towns as neighbours, but with different rights. Not sure yet? Then read it again on the page about the three religions.
+        Judaism, Christianity and Islam have common roots, because all three believe in one God. Still, they differ: they have different holy scriptures, houses of prayer and festivals. Jews pray in the synagogue, Christians in the church, Muslims in the mosque.
+
+        In the Middle Ages Jews and Christians lived in European towns as neighbours. But they did not have the same rights. Not sure yet? Then read the page about the three religions.
+scope:
+  de: |
+    Wiederholung: Judentum, Christentum und Islam glauben an einen Gott und haben gemeinsame Wurzeln, aber verschiedene heilige Schriften, Gebetshäuser (Synagoge, Kirche, Moschee) und Feste. Im Mittelalter lebten Juden und Christen in europäischen Städten als Nachbarn mit verschiedenen Rechten.
+  en: |
+    Recap: Judaism, Christianity and Islam believe in one God and have common roots, but different holy scriptures, houses of prayer (synagogue, church, mosque) and festivals. In the Middle Ages Jews and Christians lived in European towns as neighbours with different rights.

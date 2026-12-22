@@ -5,6 +5,11 @@ title:
 summary:
   de: "Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?"
   en: "Key question: Who did people obey in the Middle Ages, and what did they work for?"
+scope: >-
+  Das Kapitel erklärt, wem die Menschen im Mittelalter gehorchten und wofür sie arbeiteten: die drei Stände der
+  Geistlichen, Adligen und Bauern mit ihren Aufgaben und ihrer Lage, die Bedeutung der Geburt, die Begründung der
+  Ordnung mit Gottes Willen durch Bischof Adalbero, das Lehnswesen (Land gegen Treue und Kriegsdienst) und das
+  Leben von Rittern auf der Burg mit Ausbildung und höfischer Kultur.
 pages: [wiederholung, staendegesellschaft, lehnswesen, ritter-und-burg]
 selfAssessment:
   pages:
@@ -12,8 +17,8 @@ selfAssessment:
         - /staende/staendegesellschaft/#staendegesellschaft-zuordnen
         - /staende/staendegesellschaft/#staendegesellschaft-anwenden
     - exercises:
-        - /staende/lehnswesen/#lehnswesen-pyramide
+        - /staende/lehnswesen/#lehnswesen-personen
         - /staende/lehnswesen/#lehnswesen-gegenleistung
     - exercises:
         - /staende/ritter-und-burg/#ritter-ausbildung
-        - /staende/ritter-und-burg/#ritter-dauer
+        - /staende/ritter-und-burg/#ritter-gruende

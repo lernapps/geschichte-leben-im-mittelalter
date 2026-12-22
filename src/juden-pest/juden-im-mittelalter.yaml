@@ -35,8 +35,8 @@ blocks:
               jahr: 500
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: long timeline"
+              de: "Zeitleiste, nicht maßstabsgetreu"
+              en: "Timeline, not to scale"
             kaestchen:
               de: Ein Kästchen ist ein Jahr.
               en: One box is one year.
@@ -71,33 +71,36 @@ blocks:
               de: "Eingetragen:"
               en: "Marked:"
             davor:
-              de: "Davor schon eingetragen:"
-              en: "Already marked before:"
+              de: "Das kennst du schon:"
+              en: "You already know:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
         nojs:
-          de: "Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
-          en: "Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
+          de: "Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
+          en: "Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
       - type: text
         text:
           de: |
-            **Leitfrage: Wie sucht Angst nach Schuldigen, und was geschah mit den Juden in der Pest?**
+            **Leitfrage: Warum suchen Menschen in großer Angst Schuldige, und was geschah den Juden während der Pest?**
 
-            Auf dem Markt trifft Jost **Rachel** aus der Familie Meir. Sie ist eine erfundene Jüdin, zwölf Jahre alt, ihre Familie handelt mit Stoffen. Jost fragt sie: Wem gehorchst du? Was darfst du? Sie antwortet: Unserer Gemeinde und dem Schutzbrief des Königs. Nach dieser Seite kannst du beschreiben, wie Juden in mittelalterlichen Städten lebten und wie sie ausgegrenzt und verfolgt wurden.
+            Auf dem Markt trifft Jost **Rachel** aus der Familie Meir, eine erfundene Jüdin von zwölf Jahren. Jost fragt: Wem gehorchst du? Rachel antwortet: unserer Gemeinde und dem König, denn er schützt uns.
           en: |
-            **Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?**
+            **Key question: Why do people in great fear look for someone to blame, and what happened to the Jews during the plague?**
 
-            At the market Jost meets **Rachel** of the Meir family. She is an invented Jewish girl, twelve years old, her family trades in cloth. Jost asks her: Who do you obey? What are you allowed to do? She answers: Our community and the king's letter of protection. After this page you can describe how Jews lived in medieval towns and how they were excluded and persecuted.
+            At the market Jost meets **Rachel** of the Meir family, an invented Jewish girl of twelve. Jost asks: Who do you obey? Rachel answers: our community and the king, because he protects us.
       - type: labelled-figure
         image: images/wimmelbild-5.svg
         alt:
           de: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 In der Stadt führt eine enge Gasse zu einem Haus mit Spitzdach, das Haus der Familie Meir. Links davon liegen Dorf, Burg, Kloster und Hafen am Fluss.
           en: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river.
         caption:
-          de: "Das Wimmelbild wächst: Jetzt gibt es auch die Gasse der jüdischen Gemeinde. Darstellung (eigene Zeichnung, erfundene Figuren)."
-          en: "The busy scene grows: now there is also the lane of the Jewish community. Representation (own drawing, invented figures)."
+          de: "Wo wohnt Rachel? Das Wimmelbild wächst: Jetzt zeigt es auch die Gasse der jüdischen Gemeinde (eigene Zeichnung, erfundene Figuren)."
+          en: "Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community (own drawing, invented figures)."
         legend: true
         labels:
           - marker: "1"
-            x: 93
+            x: 87
             y: 76
             text:
               de: Gasse und Haus der Familie Meir
@@ -116,17 +119,29 @@ blocks:
       - type: text
         text:
           de: |
-            Juden lebten im Mittelalter in vielen Städten, oft in einer eigenen **Gemeinde** mit einer Synagoge. Es gab jüdische Kaufleute, Handwerker und Bauern. Manche gaben Kredit, denn Christen durften keine Zinsen nehmen. Handwerker kamen nicht in die christlichen Zünfte. Für sich selbst durften sie eigene Streitfälle regeln.
+            Juden lebten in vielen Städten, meist als eigene **Gemeinde** mit einer Synagoge. Sie durfte Streit unter Mitgliedern selbst regeln.
 
-            Der König stellte sie gegen Geld unter seinen **Schutz**. Aber ein Schutzbrief konnte jederzeit zurückgenommen werden. Seit dem 12. Jahrhundert wurden die Rechte der Juden kleiner. 1236 erklärte der Kaiser sie zu seinen Kammerknechten. Das hieß: Schutz für Leben und Eigentum, aber weniger Freiheit und Sondersteuern.
+            Manche waren Bauern, Kaufleute oder Handwerker. Weil die Zünfte, Vereinigungen christlicher Handwerker, sie nicht aufnahmen, blieben Juden viele Berufe verschlossen. Manche verliehen deshalb Geld gegen **Zinsen**: Wer lieh, zahlte mehr zurück. Den Christen verbot die Kirche das, doch Kredite brauchten auch sie.
 
-            Immer wieder gab es **Pogrome**: 1096 am Rhein, 1298 und 1336 bis 1339. Seit 1356 lag der Schutz bei den Kurfürsten und bald bei anderen Fürsten. Man warf Juden erfundene Taten vor: Sie würden Kinder töten oder die geweihte Hostie schänden. Das war frei erfunden. Kaiser Friedrich II. trat diesen Legenden entgegen. Viele Menschen wurden getötet oder vertrieben. Die Täter trugen die Schuld, nicht die Opfer.
+            Als kleine Gruppe mit anderem Glauben brauchten Juden **Schutz**. Schon die Karolinger, die Familie Karls des Großen, gaben ihn gegen Geld. Sicher waren Juden trotzdem nicht, denn der König konnte ihn zurücknehmen.
+
+            Seit dem 12. Jahrhundert verloren Juden immer mehr Rechte. 1236 erklärte der Kaiser sie zu seinen **Kammerknechten** (Kammer: seine Kasse): Er schützte ihr Leben und Eigentum, dafür hatten sie weniger Freiheit und zahlten Sondersteuern. Weil dieser Schutz Geld brachte, wollten auch Fürsten daran verdienen. Seit 1356 durften die Kurfürsten, die den König wählten, die Juden in ihrem Gebiet schützen und dafür Geld verlangen, bald auch andere Fürsten.
+
+            Immer wieder gab es **Pogrome**. 1096 zogen Kreuzfahrer, christliche Kämpfer, los, um Jerusalem zu erobern. Unterwegs überfielen viele jüdische Gemeinden am Rhein. Weitere Pogrome folgten 1298 und von 1336 bis 1339. Die Täter trieb oft Hass auf den fremden Glauben und Gier.
+
+            Christen warfen Juden erfundene Taten vor: Sie würden Kinder töten (**Ritualmord**) oder die Hostie schänden, das geweihte Brot der Messe. Kaiser Friedrich II. widersprach solchen Vorwürfen. Trotzdem wurden viele Juden getötet oder vertrieben. Schuld waren die Täter.
           en: |
-            In the Middle Ages Jews lived in many towns, often in a **community** of their own with a synagogue. There were Jewish merchants, craftspeople and farmers. Some gave credit, because Christians were not allowed to take interest. Craftspeople did not get into the Christian guilds. For themselves they could settle their own disputes.
+            Jews lived in many towns, usually as a **community** of their own with a synagogue. It was allowed to settle disputes among members.
 
-            The king put them under his **protection** for money. But a letter of protection could be withdrawn at any time. From the 12th century on the rights of the Jews became smaller. In 1236 the emperor declared them his servants of the chamber. That meant: protection of life and property, but less freedom and special taxes.
+            Some were farmers, merchants or craftspeople. Because the guilds, associations of Christian craftspeople, did not admit them, many occupations were closed to Jews. So some lent money for **interest**: borrowers paid back more. The Church forbade Christians to do that, but they needed credit too.
 
-            Again and again there were **pogroms**: in 1096 on the Rhine, in 1298 and from 1336 to 1339. From 1356 the protection lay with the prince-electors and soon with other princes. Jews were accused of invented deeds: that they killed children or desecrated the consecrated host. That was entirely invented. Emperor Frederick II opposed these legends. Many people were killed or driven out. The perpetrators were to blame, not the victims.
+            As a small group with a different faith, Jews needed **protection**. Already the Carolingians, the family of Charlemagne, gave it for money. Still Jews were not safe, because the king could withdraw it.
+
+            From the 12th century on Jews lost more and more rights. In 1236 the emperor declared them his **servants of the chamber** (chamber: his treasury): he protected their lives and property, but in return they had less freedom and paid special taxes. Because this protection brought money, princes wanted to earn from it too. From 1356 the prince-electors, who elected the king, were allowed to protect the Jews in their area and charge money for it, and soon other princes as well.
+
+            Again and again there were **pogroms**. In 1096 crusaders, Christian fighters, set out to conquer Jerusalem. On the way many of them attacked Jewish communities on the Rhine. More pogroms followed in 1298 and from 1336 to 1339. The perpetrators were often driven by hatred of the other faith and by greed.
+
+            Christians accused Jews of invented deeds: that they killed children (**ritual murder**) or desecrated the host, the consecrated bread of the Mass. Emperor Frederick II opposed such accusations. Still many Jews were killed or driven out. The perpetrators were to blame.
       - type: definition
         term:
           de: Pogrom
@@ -139,18 +154,18 @@ blocks:
           de: Schutzbrief
           en: Letter of protection
         explanation:
-          de: Eine Urkunde, mit der ein Herrscher Menschen gegen Zahlung schützte. Er konnte sie wieder zurücknehmen.
-          en: A document with which a ruler protected people in return for payment. He could withdraw it again.
+          de: Eine Urkunde, in der ein Herrscher gegen Geld Schutz versprach. Er konnte sie zurücknehmen.
+          en: A document in which a ruler promised protection for money. He could withdraw it.
       - type: text
         text:
           de: |
-            **Quelle: Ein Schutzprivileg von 1090.** Im Privileg von Worms erneuerten die salischen Könige (Heinrich IV.) 1090 den Schutz der Juden und stellten sie unter die königliche Kammer. **Nacherzählung** (eigener Text, nicht der Wortlaut).
+            **Quelle: Ein Schutzbrief von 1090.** Kaiser Heinrich IV. erneuerte damit den Schutz der Juden in Worms. Er stellte sie unter seine Kammer, also unter seine Kasse und Verwaltung. **Nacherzählung** (eigener Text, nicht der Wortlaut).
           en: |
-            **Source: a privilege of protection from 1090.** In the privilege of Worms the Salian kings (Henry IV) renewed the protection of the Jews in 1090 and put them under the royal chamber. **Retelling** (own text, not the original wording).
+            **Source: a letter of protection from 1090.** With it, Emperor Henry IV renewed the protection of the Jews in Worms. He put them under his chamber, that is, his treasury and administration. **Retelling** (own text, not the original wording).
       - type: table
         caption:
-          de: Quellenkärtchen zum Wormser Privileg von 1090
-          en: Source card for the privilege of Worms of 1090
+          de: "Wer gab diese Urkunde, und warum? Quellenkärtchen zum Wormser Schutzbrief von 1090"
+          en: "Who gave this letter, and why? Source card for the letter of protection of Worms of 1090"
         header:
           - de: Frage
             en: Question
@@ -160,28 +175,28 @@ blocks:
         rows:
           - - de: Was?
               en: What?
-            - de: Eine Schutzurkunde für Juden
-              en: A charter of protection for Jews
+            - de: Ein Schutzbrief für Juden
+              en: A letter of protection for Jews
           - - de: Wer?
               en: Who?
-            - de: Ein salischer König, Heinrich IV.
-              en: A Salian king, Henry IV
+            - de: "Kaiser Heinrich IV. aus der Familie der Salier"
+              en: "Emperor Henry IV of the Salian family"
           - - de: Wann?
               en: When?
             - de: "1090"
               en: "1090"
           - - de: Für wen?
               en: For whom?
-            - de: Für Juden im Reich
-              en: For Jews in the Empire
+            - de: Für die Juden in Worms
+              en: For the Jews in Worms
           - - de: Warum?
               en: Why?
-            - de: Der König wollte Schutz geben. Er verdiente auch daran, denn der Schutz kostete Geld.
-              en: The king wanted to give protection. He also earned from it, because protection cost money.
+            - de: Der Kaiser wollte die Juden schützen. Zugleich verdiente er daran, denn sie zahlten für den Schutz.
+              en: The emperor wanted to protect the Jews. At the same time he earned from it, because they paid for the protection.
           - - de: Überrest oder Tradition?
               en: Trace or message?
-            - de: "Überrest: eine Rechtsurkunde, nicht zum Erzählen geschrieben"
-              en: "Trace: a legal charter, not written to tell a story"
+            - de: "Überrest: eine Rechtsurkunde, die nichts erzählen, sondern etwas regeln sollte"
+              en: "Trace: a legal charter, written to settle something, not to tell a story"
   - type: section
     id: uebung
     title:
@@ -191,15 +206,15 @@ blocks:
       - type: matching
         id: juden-begriffe
         text:
-          de: Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu.
-          en: Jost hears new words. Match each word to its meaning.
+          de: Jost hört neue Wörter. Was bedeuten sie? Ordne jedem Wort seine Bedeutung zu.
+          en: Jost hears new words. What do they mean? Match each word to its meaning.
         pairs:
           - left:
               de: Schutzbrief
               en: Letter of protection
             right:
-              de: Urkunde, die gegen Geld schützte und zurückgenommen werden konnte
-              en: Document that protected for money and could be withdrawn
+              de: Urkunde, die für Geld Schutz versprach und zurückgenommen werden konnte
+              en: Document that promised protection for money and could be withdrawn
           - left:
               de: Pogrom
               en: Pogrom
@@ -213,52 +228,52 @@ blocks:
               de: Schutz durch den Kaiser mit weniger Freiheit und Sondersteuern
               en: Protection by the emperor with less freedom and special taxes
         explanation:
-          de: Schutz kostete Geld und nahm Freiheit. Gegen Pogrome half er nicht immer.
-          en: Protection cost money and took freedom. It did not always help against pogroms.
+          de: Der Schutz kostete Geld, und die Kammerknechtschaft nahm Freiheit. Trotzdem half der Schutz nicht immer gegen Pogrome.
+          en: Protection cost money, and the servitude of the chamber took away freedom. Still, protection did not always help against pogroms.
       - type: ordering
         id: juden-schutz
         text:
-          de: Wie veränderte sich die Lage der Juden im Reich? Bringe die Schritte in die richtige Reihenfolge.
-          en: How did the situation of the Jews in the Empire change? Put the steps in the right order.
+          de: Wie veränderte sich die Lage der Juden im Reich, zu dem auch Deutschland gehörte? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did the situation of the Jews change in the Empire, which included Germany? Put the steps in the right order.
         items:
-          - de: Könige stellen Juden gegen Schutzgeld unter ihren Schutz
-            en: Kings put Jews under their protection for protection money
-          - de: Kreuzzugspogrome treffen jüdische Gemeinden am Rhein
-            en: Crusade pogroms hit Jewish communities on the Rhine
+          - de: Könige schützen Juden, die dafür Geld zahlen
+            en: Kings protect Jews who pay money for it
+          - de: Kreuzfahrer überfallen jüdische Gemeinden am Rhein
+            en: Crusaders attack Jewish communities on the Rhine
           - de: Der Kaiser erklärt die Juden zu Kammerknechten
             en: The emperor declares the Jews servants of the chamber
-          - de: Die Herrscher geben den Judenschutz an Fürsten ab
-            en: The rulers hand the protection of Jews to princes
+          - de: Kurfürsten dürfen Juden gegen Geld schützen
+            en: Prince-electors may protect Jews for money
         explanation:
-          de: Zuerst gab es Schutz gegen Geld (Karolingerzeit). Dann kamen die Pogrome 1096, die Kammerknechtschaft 1236 und die Übergabe des Schutzes an die Fürsten in der Goldenen Bulle 1356.
-          en: First there was protection for money (Carolingian age). Then came the pogroms of 1096, the servitude of the chamber in 1236 and the handing over of protection to the princes in the Golden Bull of 1356.
+          de: Schutz gegen Geld gab es schon unter den Karolingern, der Familie Karls des Großen. 1096 folgten die Pogrome am Rhein, 1236 die Kammerknechtschaft. Seit 1356 durften laut der Goldenen Bulle, einem Gesetz des Kaisers, die Kurfürsten Juden gegen Geld schützen.
+          en: Protection for money already existed under the Carolingians, the family of Charlemagne. The pogroms on the Rhine followed in 1096, the servitude of the chamber in 1236. From 1356 the Golden Bull, a law of the emperor, allowed the prince-electors to protect Jews for money.
       - type: single-choice
         id: juden-vorwurf
         text:
-          de: Eine Chronik berichtet, Juden hätten einen Ritualmord begangen. Wie ordnest du das ein?
-          en: A chronicle reports that Jews committed a ritual murder. How do you classify that?
+          de: Eine Chronik, ein Bericht über Ereignisse, behauptet, Juden hätten einen Ritualmord begangen. Wie ordnest du das ein?
+          en: A chronicle, a report of events, claims that Jews committed a ritual murder. How do you judge that?
         options:
           - text:
-              de: Eine erfundene Beschuldigung, die Kaiser Friedrich II. bekämpfte
-              en: An invented accusation that Emperor Frederick II fought against
-            correct: true
-            info:
-              de: In Deutschland tauchten Ritualmordvorwürfe erstmals 1234/35 auf, zum Beispiel in Fulda. Es waren Legenden.
-              en: In Germany ritual murder accusations first appeared in 1234/35, for example in Fulda. They were legends.
-          - text:
-              de: Ein Verbrechen, das die jüdischen Gemeinden vor Gericht verantworten mussten
-              en: A crime that the Jewish communities had to answer for in court
+              de: Ein Verbrechen, das die jüdische Gemeinde vor Gericht verantworten musste
+              en: A crime that the Jewish community had to answer for in court
             correct: false
             info:
-              de: Es gab keine solche Tat. Die Beschuldigung war der Anlass für Gewalt.
+              de: Eine solche Tat gab es nicht. Die Beschuldigung diente als Anlass für Gewalt.
               en: There was no such deed. The accusation was the occasion for violence.
           - text:
-              de: Wahrscheinlich eine echte Tat, denn ein Geistlicher schrieb den Bericht
+              de: Wahrscheinlich eine echte Tat, weil ein Geistlicher den Bericht schrieb
               en: Probably a real deed, because a churchman wrote the report
             correct: false
             info:
               de: Auch ein Geistlicher schreibt aus seiner Sicht und gibt Gerüchte weiter.
               en: A churchman too writes from his point of view and passes on rumours.
+          - text:
+              de: Eine erfundene Beschuldigung, gegen die sich Kaiser Friedrich II. wandte
+              en: An invented accusation that Emperor Frederick II spoke out against
+            correct: true
+            info:
+              de: In Deutschland kamen Ritualmordvorwürfe erstmals 1234/35 auf, zum Beispiel in Fulda. Sie waren erfunden.
+              en: In Germany ritual murder accusations first appeared in 1234/35, for example in Fulda. They were invented.
         explanation:
           de: Solche Vorwürfe waren erfunden. Sie dienten als Anlass für Gewalt.
           en: Such accusations were invented. They served as an occasion for violence.
@@ -269,5 +284,10 @@ blocks:
           en: A letter of protection for Jews could be withdrawn by the ruler at any time.
         answer: true
         explanation:
-          de: Richtig. Der Schutz kostete Geld und war nicht sicher.
-          en: Right. Protection cost money and was not secure.
+          de: Der Satz ist wahr. Deshalb war der Schutz nicht sicher, obwohl die Juden für ihn zahlten.
+          en: The statement is true. So the protection was not secure, although the Jews paid for it.
+scope:
+  de: |
+    Juden lebten im Mittelalter in vielen Städten, meist in einer eigenen Gemeinde mit Synagoge, die Streit unter Mitgliedern selbst regeln durfte. Sie arbeiteten zum Beispiel als Bauern, Kaufleute oder Handwerker, kamen nicht in die christlichen Zünfte, deshalb blieben ihnen viele Berufe verschlossen, manche verliehen Geld gegen Zinsen, was die Kirche Christen verbot. Der König schützte sie gegen Geld; der Schutz konnte zurückgenommen werden (schon zur Zeit der Karolinger; 1090 Schutzbrief Kaiser Heinrichs IV. für die Juden in Worms). 1236 wurden sie Kammerknechte des Kaisers: Schutz, aber weniger Freiheit und Sondersteuern. Seit 1356 durften die Kurfürsten, bald auch andere Fürsten, die Juden in ihrem Gebiet gegen Geld schützen. Pogrome gab es 1096 am Rhein (Kreuzfahrer auf dem Weg nach Jerusalem), 1298 und 1336 bis 1339; Gründe waren Hass auf den fremden Glauben und Gier. Vorwürfe wie Ritualmord und Hostienschändung waren erfunden, Kaiser Friedrich II. widersprach ihnen. Schuld trugen die Täter.
+  en: |
+    In the Middle Ages Jews lived in many towns, usually in their own community with a synagogue, which could settle disputes among its members. They worked for example as farmers, merchants or craftspeople, were not admitted to the Christian guilds, so many occupations were closed to them, and some lent money for interest, which the Church forbade Christians. The king protected them for money; the protection could be withdrawn (already under the Carolingians; 1090 letter of protection of Emperor Henry IV for the Jews in Worms). In 1236 they became the emperor's servants of the chamber: protection, but less freedom and special taxes. From 1356 the prince-electors, soon also other princes, could protect the Jews in their area for money. There were pogroms in 1096 on the Rhine (crusaders on the way to Jerusalem), 1298 and 1336 to 1339; reasons were hatred of the other faith and greed. Accusations such as ritual murder and host desecration were invented, Emperor Frederick II opposed them. The perpetrators were to blame.

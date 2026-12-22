@@ -11,7 +11,17 @@ Explainer "Leben im Mittelalter: Land, Burg, Kloster und Stadt", strand `geschic
 
 - No Land, no class level in any text. Internally the band is 7-8 of the learning map `geschichte` (https://lernapps.net/apps/map/geschichte.json).
 - Orientation only (the map gives the order, no Lehrplan needed): HE LP 8.1 and 8.2, BY G7 LB2 and LB4, NW IF3a and IF3b, as listed in the map comments.
-- Rules of the epic (`regeln.md`, branch `konzepte/geschichte` of lernapps/app-templates) come first: German in plain language with "du", English in plain English with "you"; no class level; `ordering` options hold no number; every page except a recap has a required exercise; each exercise needs the page's topic (no solving by language feel, signal words, the only long option or absurd distractors).
+- Rules of the epic (`regeln.md`, branch `konzepte/geschichte` of lernapps/app-templates) (Nachträge 1 to 6) come first: German in plain language with "du", English in plain English with "you"; no class level; `ordering` options hold no number; every page except a recap has a required exercise; each exercise needs the page's topic (no solving by language feel, signal words, the only long option or absurd distractors).
+
+## Language rules (Nachtrag 6, for every new or changed text)
+
+- Measure: good German after Wolf Schneider; the English follows the same rules. Short sentences, strong verbs, concrete words, no filler. A child understands the text without prior knowledge, and the same thing has the same name on all pages. Plain does not mean terse: two clear sentences are better than one dense one.
+- Connections, not data: few numbers and names. Where two statements stand side by side, say how they are linked (because, therefore, still, yet).
+- Show motives: where several parties take part in an event, say for each how they were placed, what they wanted and what drove them.
+- One idea per paragraph, opened with what it is about. Key sentences and highlights sum up what was explained; nothing new and no hints.
+- Every table, diagram and map gets one sentence of context: which question does it answer (in the caption or the text before it)?
+- "Darstellung:" only next to a source (the text that sets a modern account apart from a source), never before explanations, tables or overviews. An overview says what it is ("In diesem Kapitel geht es um …").
+- Where several parties act, the chapter ends with an open task: describe in your own words what the situation was and what made people act as they did; the sample answer gives the reasons from the chapter.
 
 ## Competencies
 
@@ -45,11 +55,12 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 ## Content structure
 
 - Folder `src/<chapter>/`, file `<page>.yaml`, listed in `chapter.yaml`; chapters listed in `src/app.yaml`.
-- Section ids on every page: `einstieg` (Leitfrage as first text of the chapter's first page, figure or source), `erklaerung`, `uebung`. The last page of a chapter adds `urteil` ("Zurück zur Leitfrage": `multiple-choice` for evidence, `single-choice` for the kind of judgement). The last page of the explainer adds `heute` (link to the present).
+- Section ids on every page: `einstieg` (Leitfrage as first text of the chapter's first page, figure or source), `erklaerung`, `uebung`. The last page of a chapter adds `urteil` ("Zurück zur Leitfrage": `multiple-choice` for evidence, `single-choice` for the kind of judgement) and ends with an `open-task` on the situation and motives (`urteil-staende-lage`, `kloster-lage`, `urteil-stadt-beschreiben`, `handel-lage-motive`, `pest-lage`). `heute` (link to the present) stands on `selbstverwaltung-der-stadt` and on `pest`, the last page of the explainer.
+- Tutor scope: `src/app.yaml` has `scope` (`text`, `out`), so every page has `scope` too (all or none); a chapter `scope` is optional (only `staende` and `stadt` have one). Change a page's `scope` with its content.
 - The first learning page of each chapter starts with `ZeitstrahlAnzeige`, then the Leitfrage. A recap page has no setting and no timeline (`recap-no-setting`).
 - Page limits of the check: at most 350 words to read, at most 4 text blocks in a row, a figure, table or exercise within the first 4 blocks, at least four exercises (not all one kind).
-- Story: Jost, a farmer's son, moves through the places of the Wimmelbild; each page ends with the next step. Characters are invented and carry the mark "erfunden".
-- Sources are `quote` blocks with `origin`, `source`, `licence`, followed by a source card (`table`, rows Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?). A modern account is marked "Darstellung:" in the text.
+- Story: Jost, a farmer's son (in English texts "peasant's son"), moves through the places of the Wimmelbild; each page ends with the next step. Characters are invented and carry the mark "erfunden".
+- Sources are retellings in a `text` block ("Nacherzählung") or original pictures as `figure`, with a source card (`table`, rows Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?). There is no `quote` block yet: use one (`origin`, `source`, `licence`) only for wording taken from an opened original. A modern account next to a source is marked "Darstellung:".
 
 ## Terminology
 
@@ -61,10 +72,11 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 
 ## Exercise patterns
 
-- Quelle lesen: `quote` + source card, then `single-choice` on what the source wanted to show. Example: `src/staende/staendegesellschaft.yaml`.
-- Pyramide zuordnen: `matching` with `labelled-figure` material (`legend: false`), step to group. Example: `src/staende/lehnswesen.yaml`.
-- Ordnen: `ordering`; the options contain no number of any kind; numbers go into the explanation.
-- Rechnen: `number` (only `grundherrschaft`: share of the fields lying fallow).
+- Quelle lesen: retelling or picture + source card, then `single-choice` on what the source wanted to show. Example: `staendegesellschaft-quelle`.
+- Bild zuordnen: `matching` with `pairsFrom: material` and a `labelled-figure` (`legend: false`), marker to task and estate. Example: `staendegesellschaft-zuordnen`.
+- Personen zuordnen: `matching`, a concrete person to their role or group, with a distractor. Examples: `lehnswesen-personen`, `stadtgesellschaft-pyramide`.
+- Ordnen: `ordering`; the options contain no number of any kind; numbers go into the explanation. Example: `stadtluft-weg`.
+- Rechnen: `number` (`grundherrschaft-brache`, `stadtluft-zeugen`, `pest-zehntel`).
 - Urteil: `multiple-choice` evidence + `single-choice` kind of judgement.
 - Wrong options are typical misconceptions (see the list in the plan, "Wege und Fehlvorstellungen"), of equal length, believable; each `info` says why it does not fit.
 - No data files: each fact stands once in a page.
@@ -72,28 +84,28 @@ Exercise ids: `<seite>-<kurzname>`, for example `staendegesellschaft-quelle`. Th
 ## Figures
 
 - Eigene Zeichnungen (SVG, ohne Text im Bild) liegen in `src/images/` und stehen in einem `labelled-figure` mit `labels` (`{ de, en }`); `source: eigene Zeichnung`, `author: Oliver Jägle`, `licence: CC-BY-4.0`. Erzeugt von Skripten in `.vibe/sketches/`: `wimmelbild.py`, `figuren-kapitel2.py`, `handelskarte.py`.
-- Wimmelbild (gleiche Standorte in allen Fassungen): `wimmelbild-1.svg` Dorf mit Kirche, Felder, Fluss, Burg auf dem Hügel; `wimmelbild-2.svg` + Fronhof und Kloster; `wimmelbild-3.svg` + Stadt mit Mauer, Rathaus, Markt; `wimmelbild-5.svg` + Hafen und Judengasse. Beschriftungsstandorte stehen im Skript (`LABELS`) und in den Seiten.
+- Wimmelbild (gleiche Standorte in allen Fassungen): `wimmelbild-1.svg` Dorf mit Kirche, Felder, Fluss, Burg auf dem Hügel; `wimmelbild-2.svg` + Fronhof und Kloster; `wimmelbild-3.svg` + Stadt mit Mauer, Rathaus, Markt; `wimmelbild-5.svg` + Hafen und Judengasse. Die Marken stehen neben den Figuren, damit sie nichts verdecken; unten rechts liegt die Lizenzangabe über dem Bild. Maßgeblich sind die Seiten, `LABELS` im Skript hält dieselben Werte fest. Nach jeder Änderung bei 360 px im Browser ansehen, auch die Übung `staendegesellschaft-zuordnen`.
 - Pyramiden: `lehnspyramide.svg` (4 Stufen) und `stadtpyramide.svg` (3 Stufen) nach der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/pyramide/`). Marker zählen von oben nach unten; Randmarken ▲ (y 4) und ▼ (y 97) nur in der Erklärung. In einer Übung: `legend: false`, ohne Randmarken, und der `alt` nennt jeden Marker mit seinem Teil.
 - Weitere eigene Schaubilder: `dreifelder.svg` (drei Felder), `klosteranlage.svg` (Schema eines Klosters, ausdrücklich nicht der echte Klosterplan), `handelskarte.svg` (schematisch, nicht maßstabsgetreu; durchgezogen Hanse, gestrichelt Seidenstraße, gepunktet Sahara).
 - Originalbilder (Nachtrag 4): als `figure` mit Nachweis (`source` URL, `author`, `licence`). Sie kommen von der Bilder-Session, Quelle `bilder/geschichte-leben-im-mittelalter/nachweis.yaml` im Branch `vorgaben`: `drei-staende.jpg`, `burg-eltz-postkarte-um-1900.jpg`, `moenche-choralbuch-initiale-1476.jpg`, `schedel-augsburg-1493.jpg`, `rathaus-bremen-obere-halle-ratsgestuehl.jpg`, `hansekaufmann-derick-berck-holbein-1536.jpg`, `katalanischer-atlas-mansa-musa.jpg`, `pest-tournai-1353.jpg`. Jüngere Bilder (Postkarte, Foto) sagen im Bildtext, dass sie keine Quelle aus dem Mittelalter sind.
 - Nicht eingebaut: `monatsbild-juni-psalter-13jh.jpg` (Szenen kaum erkennbar), `hansestadt-danzig-langer-markt-um-1895.jpg`. Für Lehnswesen, Juden im Mittelalter und Handwerker fehlt ein freies Original: dort steht kein Bild.
 - Erfundene Figuren: Jost (Bauernsohn, 13), Gerhard von Eschenbach (Ritter), Schwester Adelheid (Nonne), Berthold (Kaufmann), Rachel (jüdisch, 12, Familie Meir, handelt mit Stoffen). Nie Stereotype, nie Bilder historischer Personen als Zeichnung.
-- Komponente: nur `ZeitstrahlAnzeige` auf der ersten Lernseite jedes Kapitels (`massstab: gross`, `abschnitt` 800 bis 1500, `frueher` Rom und Karl der Große).
+- Komponente: nur `ZeitstrahlAnzeige` (G-01) auf der ersten Lernseite jedes Kapitels (`massstab: gross`, `abschnitt` 800 bis 1500, `frueher` Rom und Karl der Große, `texte.ausschnitt` „Ausschnitt“ / „Close-up“). Die Dateien in `src/components/` sind eine Kopie der Vorlage aus dem Branch `vorgaben` (`konzepte/komponenten/G-01/ZeitstrahlAnzeige.*`): dort neu holen, nicht hier umbauen.
 
 ## Sources
 
-- Lernlandkarte `geschichte`; `.vibe/research-geschichte.md` von lernapps/apps; Regeln des Epics (`regeln.md`, Nachträge 1 bis 4).
-- Geöffnet und für Fakten genutzt (deutsche Wikipedia, 2026-12): Lehnswesen, Grundherrschaft, Dreifelderwirtschaft, Frondienst, Kloster, Regula Benedicti, Benediktiner, St. Galler Klosterplan, Stadtluft macht frei, Stadtrecht, Zunft, Patrizier, Freie und Reichsstädte, Hanse, Ritter, Burg, Transsaharahandel, Mansa Musa, Seidenstraße, Judenregal, Geschichte der Juden in Deutschland (Abschnitt Mittelalter), Judenverfolgungen zur Zeit des Schwarzen Todes, Schwarzer Tod, Adalbero von Laon. Nur Fakten, keine Sätze.
+- Lernlandkarte `geschichte`; `.vibe/research-geschichte.md` von lernapps/apps; Regeln des Epics (`regeln.md`, Nachträge 1 bis 6).
+- Geöffnet und für Fakten genutzt (deutsche Wikipedia, 2026-12): Lehnswesen, Grundherrschaft, Dreifelderwirtschaft, Frondienst, Kloster, Regula Benedicti, Benediktiner, St. Galler Klosterplan, Stadtluft macht frei, Stadtrecht, Zunft, Patrizier, Freie und Reichsstädte, Hanse, Ritter, Burg, Transsaharahandel, Mansa Musa, Seidenstraße, Judenregal, Geschichte der Juden in Deutschland (Abschnitt Mittelalter), Judenverfolgungen zur Zeit des Schwarzen Todes, Schwarzer Tod, Adalbero von Laon, Statutum in favorem principum, Straßenname, Wormser Privileg (Juden). Nur Fakten, keine Sätze.
 - Alte Quellentexte stehen als Nacherzählung (eigener Text, nicht der Wortlaut), nie als Zitat: Adalbero von Laon (um 1025), Urkunde Kaiser Arnulfs (893), Wormser Privileg (1090), Papst Clemens VI. zur Pest. Ein Zitat erst, wenn das Original geöffnet wurde.
 - Ungeprüft: die Wiederholung zu Judentum, Christentum und Islam (Allgemeinwissen, kurz gehalten); Lizenzfelder der Originalbilder (laut Nachweis nicht einzeln geprüft). Wikimedia Commons ist von der Bauumgebung aus nicht erreichbar.
 
 ## Adding a chapter or round
 
 1. Pick the competency in the learning map; take its id and "Ich kann" sentence unchanged.
-2. Create `src/<chapter>/<page>.yaml` after the model page `src/staende/staendegesellschaft.yaml`; list it in `chapter.yaml`, a new chapter in `src/app.yaml`.
+2. Read "Language rules" above. Create `src/<chapter>/<page>.yaml` after the model page `src/staende/staendegesellschaft.yaml`; list it in `chapter.yaml`, a new chapter in `src/app.yaml`.
 3. Write German and English together; every learner text is a map `{ de, en }`; quote texts that contain `: ` or `, `.
 4. Add a figure in `src/images/` (no text inside) and its `labels`.
-5. One definition per term, once in the app.
+5. One definition per term, once in the app. Give the page its `scope`; keep the `urteil` section and its `open-task` on the last page of the chapter.
 6. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Übungen, die ohne die Seite verständlich sind, möglichst keine ratbaren).
 7. Run `npx vp check --fix`, `npx vp build`, then `npx --no -- lernapps check`; commit on `work`.
 
