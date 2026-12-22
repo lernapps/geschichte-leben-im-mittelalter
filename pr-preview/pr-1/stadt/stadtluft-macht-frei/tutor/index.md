@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,20 +45,30 @@ Erklären, warum das Leben in der Stadt für viele Menschen anziehend war.
 
 ### Jost flieht in die Stadt
 
-Jost hält es nicht mehr aus. Die Abgaben und der Frondienst drücken seine Familie. Er läuft nachts in die Stadt, um dort Arbeit zu finden. Aber darf er überhaupt bleiben? Und kann sein Herr ihn zurückholen? Nach dieser Seite kannst du erklären, warum die Stadt für viele Menschen anziehend war. Du weißt schon, was eine Stadt ausmachte: Markt, Mauer und Stadtrecht.
+Jost hält es auf dem Land nicht mehr aus. Seine Familie gehört zur Grundherrschaft: Sie muss dem Herrn Abgaben geben und Frondienst leisten, also ohne Lohn für ihn arbeiten. Das drückt sie schwer. Deshalb läuft Jost nachts in die Stadt und sucht dort Arbeit.
+
+Aber darf er dort bleiben? Oder kann sein Herr ihn zurückholen? Nach dieser Seite kannst du erklären, warum die Stadt für viele Menschen anziehend war. Du weißt schon, was eine Stadt ausmachte: Markt, Mauer und Stadtrecht.
 
 ### Nach Jahr und Tag frei
 
-In den Städten galt ein Rechtsgrundsatz: **„Stadtluft macht frei nach Jahr und Tag.“** Viele Menschen waren unfrei. Sie waren rechtlich an einen Herrn gebunden und durften nicht frei wegziehen. Wer vor seinem Herrn floh und **ein Jahr und einen Tag** in einer Stadt lebte, den konnte der Herr nicht mehr zurückfordern. Er wurde Stadtbewohner. Nur wenn der Herr mit sieben Zeugen bewies, dass der Mann zu ihm gehörte, musste dieser wieder dienen.
+**Unfrei auf dem Land.** Viele Menschen waren unfrei: Sie waren rechtlich an einen Herrn gebunden und durften nicht einfach wegziehen.
 
-Darum war die Stadt anziehend: Man war dort frei von der Grundherrschaft, und es gab Arbeit im Handwerk und im Handel. Später schränkten die Herrscher diese Regel zugunsten der Fürsten ein, im Reich 1231/32.
+**Frei nach Jahr und Tag.** In den Städten galt oft ein Rechtsgrundsatz: **„Stadtluft macht frei nach Jahr und Tag.“** Wer vor seinem Herrn geflohen war und **ein Jahr und einen Tag** in der Stadt gelebt hatte, den konnte der Herr nicht mehr zurückfordern.
 
-Zwei Wege für Jost:
+**Der Herr wehrt sich.** Die Herren wollten geflohene Leute zurückhaben, denn sie brauchten deren Arbeit und Abgaben. Vor Ablauf der Frist konnte ein Herr das erreichen. Dafür musste er mit sieben Zeugen beweisen, dass der Geflohene zu ihm gehörte. Dann musste dieser ihm wieder dienen.
+
+**Warum die Stadt lockte.** In der Stadt konnte man die Grundherrschaft hinter sich lassen. Außerdem gab es Arbeit im Handwerk und im Handel, und die wachsenden Städte brauchten Menschen.
+
+**Die Fürsten bremsen.** Die Fürsten wollten ihre Leute nicht an die Städte verlieren. Deshalb verboten König und Kaiser 1231/32 den königlichen Städten, Unfreie der Fürsten und der Kirche aufzunehmen.
+
+Was änderte sich also für Jost, wenn er in der Stadt blieb? Das zeigt die Tabelle.
+
+Was gilt für Jost im Dorf, und was gilt für ihn in der Stadt?:
 - Wo? | Was gilt für Jost?
-- Im Dorf | Er ist an den Grundherrn gebunden und schuldet Abgaben und Frondienst.
-- In der Stadt | Nach Jahr und Tag kann der Herr ihn nicht mehr zurückfordern.
+- Im Dorf | Er ist an seinen Grundherrn gebunden und schuldet ihm Abgaben und Frondienst.
+- In der Stadt | Nach einem Jahr und einem Tag kann der Herr ihn nicht mehr zurückfordern.
 
-- **Bürger**: Ein Mensch, der in einer Stadt das Bürgerrecht hat. Er ist nicht mehr an einen Grundherrn gebunden.
+- **Bürger**: Ein Mensch, der in einer Stadt das Bürgerrecht hat, also als vollwertiges Mitglied dazugehört. Er ist an keinen Grundherrn gebunden.
 
 - **Unfreier**: Ein Mensch, der rechtlich an seinen Herrn gebunden war und nicht frei wegziehen durfte.
 
@@ -78,20 +90,20 @@ Zwei Wege für Jost:
 
 - Aufgabe: Josts Weg zur Freiheit: Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Jost flieht aus dem Dorf in die Stadt, 2. Er lebt unerkannt in der Stadt, bis die Frist abgelaufen ist, 3. Sein Herr kann ihn nicht mehr zurückfordern
-- Erklärung: Erst nach Jahr und Tag war der Flüchtling frei. Vorher konnte der Herr ihn mit Zeugen zurückholen.
+- Lösung: 1. Jost flieht aus dem Dorf in die Stadt, 2. Er lebt in der Stadt, bis ein Jahr und ein Tag vorbei sind, 3. Sein Herr kann ihn nicht mehr zurückfordern
+- Erklärung: Frei war der Geflohene erst nach einem Jahr und einem Tag. Vorher konnte der Herr ihn mit Zeugen zurückholen.
 - Link: [../?via=tutor#stadtluft-weg](../?via=tutor#stadtluft-weg)
 
 ### Aufgabe stadtluft-fall
 
-- Aufgabe: Jost lebt seit mehr als einem Jahr und einem Tag unentdeckt in der Stadt. Sein Herr findet ihn. Darf er Jost zurückholen?
+- Aufgabe: Jost lebt schon länger als ein Jahr und einen Tag in der Stadt. Erst jetzt findet ihn sein Herr. Darf er Jost zurückholen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, die Frist war abgelaufen, er war nun Stadtbewohner. – Das ist der Grundsatz Stadtluft macht frei.
-  - ✗ Ja, aber nur, wenn der Bürgermeister es erlaubt. – Nach der Frist half dem Herrn auch keine Erlaubnis mehr.
-  - ✗ Ja, ein Bauer blieb für immer an seinen Herrn gebunden. – Für Flüchtlinge in der Stadt galt die Frist von Jahr und Tag.
-- Lösung: Nein, die Frist war abgelaufen, er war nun Stadtbewohner.
-- Erklärung: Die Frist von Jahr und Tag befreite den Flüchtling von seinem Herrn.
+  - ✓ Nein, denn die Frist ist vorbei, und Jost ist nun frei. – Genau das besagt der Grundsatz „Stadtluft macht frei“.
+  - ✗ Ja, aber nur, wenn der Bürgermeister es ihm erlaubt. – Nach Ablauf der Frist konnte der Herr Jost nicht mehr zurückfordern. Eine Erlaubnis änderte daran nichts.
+  - ✗ Ja, denn wer unfrei geboren war, blieb an seinen Herrn gebunden. – Wer in die Stadt floh, konnte dort nach einem Jahr und einem Tag frei werden.
+- Lösung: Nein, denn die Frist ist vorbei, und Jost ist nun frei.
+- Erklärung: Nach einem Jahr und einem Tag war der Geflohene von seinem Herrn befreit.
 - Link: [../?via=tutor#stadtluft-fall](../?via=tutor#stadtluft-fall)
 
 ### Aufgabe stadtluft-gruende
@@ -99,36 +111,36 @@ Zwei Wege für Jost:
 - Aufgabe: Warum zogen viele Menschen in die Stadt? Wähle alle Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie konnten dort nach Jahr und Tag nicht mehr zurückgeholt werden. – Das machte die Stadt für Unfreie attraktiv.
-  - ✗ Dort galten die Regeln des Grundherrn weiter. – In der Stadt galt das Stadtrecht, nicht die Grundherrschaft.
-  - ✓ Es gab dort Arbeit im Handwerk und im Handel. – Handwerk und Handel wuchsen in den Städten.
-  - ✗ Dort gab es keine Zünfte und keine Regeln für Handwerker. – In den Städten gab es Zünfte, die das Handwerk regelten.
-- Lösung: Sie konnten dort nach Jahr und Tag nicht mehr zurückgeholt werden.; Es gab dort Arbeit im Handwerk und im Handel.
-- Erklärung: Freiheit von der Grundherrschaft und Arbeit machten die Stadt anziehend.
+  - ✓ Nach einem Jahr und einem Tag konnte ihr Herr sie nicht zurückholen. – Deshalb war die Stadt für Unfreie anziehend.
+  - ✗ Dort galten für sie weiter die Regeln ihres Grundherrn. – In der Stadt galt das Stadtrecht. Von der Grundherrschaft wollten die Menschen gerade weg.
+  - ✓ Es gab dort Arbeit im Handwerk und im Handel. – In den Städten wuchsen Handwerk und Handel, deshalb wurden Menschen gebraucht.
+  - ✗ Dort durfte jeder Neue sofort eine eigene Werkstatt eröffnen. – Das Handwerk regelten die Zünfte, also Vereinigungen von Handwerkern. Eine Werkstatt führte ein Meister.
+- Lösung: Nach einem Jahr und einem Tag konnte ihr Herr sie nicht zurückholen.; Es gab dort Arbeit im Handwerk und im Handel.
+- Erklärung: Die Stadt zog Menschen an, weil sie dort vom Grundherrn frei werden und Arbeit finden konnten.
 - Link: [../?via=tutor#stadtluft-gruende](../?via=tutor#stadtluft-gruende)
 
 ### Aufgabe stadtluft-begriffe
 
 - Aufgabe: Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Unfreier – Rechtlich an einen Herrn gebunden; Bürger – Stadtbewohner mit Bürgerrecht, frei vom Grundherrn; Jahr und Tag – Die Frist, nach der ein Flüchtling nicht mehr zurückgefordert wurde
-- Erklärung: Unfreier, Bürger und die Frist gehören zum Grundsatz Stadtluft macht frei.
+- Lösung: Unfreier – Rechtlich an einen Herrn gebunden; Bürger – Stadtbewohner mit Bürgerrecht, an keinen Grundherrn gebunden; Jahr und Tag – Die Frist, nach der ein Herr den Geflohenen nicht mehr zurückfordern konnte
+- Erklärung: Die drei Wörter erzählen einen Weg: Ein Unfreier flieht, wartet Jahr und Tag ab und kann dann in der Stadt Bürger werden.
 - Link: [../?via=tutor#stadtluft-begriffe](../?via=tutor#stadtluft-begriffe)
 
 ### Aufgabe stadtluft-zeugen
 
-- Aufgabe: Josts Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen brauchte er nach dem Rechtsgrundsatz?
+- Aufgabe: Jost ist erst seit wenigen Wochen in der Stadt. Sein Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen braucht er dafür?
 - Antwortformat: eine Zahl eintippen (Zeugen)
 - Lösung: 7 Zeugen
 - Erklärung: Der Herr musste mit sieben Zeugen beweisen, dass der Mann zu ihm gehörte. Dann musste dieser ihm wieder dienen.
 - Typische Fehler und was die App sagt:
-  - 1: Ein einzelner Zeuge reichte nicht. Der Beweis brauchte mehrere Zeugen.
+  - 1: Ein einziger Zeuge reichte nicht. Für den Beweis waren mehrere Zeugen nötig.
 - Link: [../?via=tutor#stadtluft-zeugen](../?via=tutor#stadtluft-zeugen)
 
 ### Aufgabe stadtluft-immer
 
-- Aufgabe: Der Grundsatz Stadtluft macht frei blieb im Reich für alle Zeit unverändert.
+- Aufgabe: Auch nach 1231/32 durften die königlichen Städte jeden Unfreien eines Fürsten aufnehmen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Im Reich schränkten die Herrscher die Regel 1231/32 zugunsten der Fürsten ein.
+- Erklärung: Das ist falsch. Die Fürsten wollten ihre Leute nicht verlieren. Deshalb wurde den königlichen Städten 1231/32 verboten, sie aufzunehmen.
 - Link: [../?via=tutor#stadtluft-immer](../?via=tutor#stadtluft-immer)

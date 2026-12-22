@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,28 +45,36 @@ Describe how Europe was linked with Asia and Africa by trade routes on land and 
 
 ### Where does the pepper come from?
 
-In Bruges Berthold has seen spices and fine cloth that come neither from northern Russia nor from western Europe. He asks: Where do these goods come from? After this page you can describe how Europe was linked with Asia and Africa by trade routes in the Middle Ages. You already know the Hanseatic trade in the north.
+You already know the trade of the Hanse in the north. Now in Bruges, Berthold sees pepper and fine silk cloth. Neither northern Russia nor western Europe supplies such goods. They are rare and expensive, so there is a lot to earn from them. Berthold asks: Where do they come from?
 
-Picture: Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse. Caption: Trade routes to Asia and Africa on a schematic map (not to scale). Dashed: Silk Road. Dotted: Sahara route. Representation (own drawing). Labels: 1 Coast of the Mediterranean: goods were shipped from here, 2 Chang'an in China: start of the Silk Road, 3 Sijilmasa: end of the route in the north, 4 Taghaza: salt, 5 Timbuktu: trading town in West Africa
+After this page you can describe how Europe was linked with Asia and Africa by trade routes in the Middle Ages. Which routes were these? The map shows you.
+
+Picture: Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse. Caption: Trade routes to Asia and Africa on a simplified map (not to scale). Dashed: Silk Road. Dotted: route through the Sahara. Own drawing. Labels: 1 Coast of the Mediterranean: goods were shipped from here, 2 Chang'an in China: start of the Silk Road, 3 Sijilmasa: town on the northern edge of the Sahara, 4 Taghaza: salt, 5 Timbuktu: trading town in West Africa
 
 ### Caravans and ships
 
-The **Silk Road** was a network of caravan routes. It joined the Mediterranean with East Asia across Central Asia. Silk, porcelain and spices went west, wool, gold and silver went east. Hardly a merchant travelled the whole way. The goods went from middleman to middleman. At the Mediterranean they were shipped. With the goods ideas travelled too, for example paper.
+The **Silk Road** was a network of routes for caravans (traders who travel in groups with pack animals). It led from the Mediterranean across Central Asia to East Asia. Silk, porcelain and spices went west, wool, gold and silver went east.
 
-A second route led through the Sahara. **Camels** carried salt, for example from Taghaza in the middle of the Sahara, to West Africa. There it was traded for gold. People were also sold as slaves. That was a grave injustice. Mali, a rich empire in West Africa, traded this way. Timbuktu became an important trading centre.
+The whole way was very long and hard. So hardly any merchant travelled from one end to the other. A middleman bought the goods, carried them a part of the way and sold them for more to the next one. At the Mediterranean they were loaded onto ships. Ideas travelled with the goods, for example the knowledge of how to make paper, and sadly diseases too.
 
-- **Silk Road**: An old network of caravan routes that joined the Mediterranean with East Asia.
+Another route led through the Sahara. West Africa had gold but little salt, and every person needs salt. Traders from North Africa wanted the gold. So their **camels** carried salt, for example from Taghaza in the middle of the desert, to the south. There they traded it for gold. The empire of Mali grew rich from this trade, and its town Timbuktu became an important trading centre.
 
-Picture: Detail from an old map. A ruler with a golden crown sits on a throne and holds a golden nugget in one hand and a sceptre in the other. Around him stand small towns and texts in old script. Caption: Picture source: Mansa Musa, king of Mali, with a gold nugget. Detail from the Catalan Atlas, 1375. Mansa Musa ruled in the 14th century, until 1332 or 1337. The map was made later.
+People were also traded on the routes through the Sahara. Traders took them by force from West Africa to the north and sold them as slaves. Those taken lost their freedom. That was a grave injustice.
 
-Source card for the Catalan Atlas:
+- **Silk Road**: An old network of routes for caravans. It joined the Mediterranean with East Asia.
+
+What did people in Europe know about faraway West Africa? An old map gives one answer.
+
+Picture: Detail from an old map. A ruler with a golden crown sits on a throne and holds a golden nugget in one hand and a sceptre in the other. Around him stand small towns and texts in old script. Caption: Picture source: Mansa Musa, king of Mali, with a gold nugget. Detail from the Catalan Atlas (a set of maps), 1375. Mansa Musa ruled in the 14th century, until 1332 or 1337. So the map was only made after his time.
+
+Who drew the map, when and why? Source card for the Catalan Atlas:
 - Question | Answer
 - What? | A map detail with a ruler from West Africa
 - Who? | The workshop of Abraham Cresques
 - When? | 1375
-- For whom? | We do not know this for sure from our sources.
-- Why? | The map shows that people in Europe knew of a gold-rich ruler in Africa. That is an interpretation.
-- Trace or message? | Message: drawn on purpose, to show the world
+- For whom? | We do not know this for sure.
+- Why? | It was probably meant to show what people knew about faraway lands, for example about a ruler with much gold. That is an interpretation.
+- Trace or message? | Message: drawn on purpose, so that others see the world this way
 
 ### Practise
 
@@ -80,38 +90,40 @@ Source card for the Catalan Atlas:
 
 ### Back to the key question
 
-**Key question: How did goods from far away reach the town, and what did trade bring to people?** Berthold has got to know Hanseatic trade and the routes to Asia and Africa. What is your answer, and how do you support it?
+**Key question: How did goods from far away reach the town, and what did trade bring to people?** Berthold now knows the trade of the Hanse and the routes to Asia and Africa. How do you answer the question, and what are your reasons?
 
 - Exercise `urteil-handel-belege` (below)
 
 - Exercise `urteil-handel-art` (below)
 
+- Exercise `handel-lage-motive` (below)
+
 ### Exercise handel-wege
 
-- Task: Berthold hears of three routes. Match which goods were traded on which route.
+- Task: Berthold asks for the reasons. What belongs together? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Silk, porcelain, spices – Silk Road; Salt for gold – Sahara route; Furs, wax, cloth – Hanseatic trade
-- Explanation: Each route had its goods: silk in the east, salt and gold in the Sahara, furs and cloth in the north.
+- Solution: Hardly any merchant travelled the whole Silk Road. – The way was very long and hard.; Traders took salt to West Africa. – It was scarce there, and they got gold for it.; Merchants joined together in the Hanse. – Travelling alone was too dangerous.
+- Explanation: Long routes, scarce goods and dangers explain how merchants acted.
 - Link: [../?via=tutor#handel-wege](../?via=tutor#handel-wege)
 
 ### Exercise handel-seide
 
 - Task: How did silk reach Europe? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The goods begin their journey in East Asia, 2. Middlemen pass them on from station to station, 3. On the Mediterranean coast they are shipped to Europe
-- Explanation: Hardly a merchant travelled the whole way. The goods went in stages via middlemen and were shipped at the Mediterranean.
+- Solution: 1. The silk begins its journey in East Asia, 2. Middlemen sell it on from station to station, 3. On the Mediterranean coast it is loaded onto ships to Europe
+- Explanation: Because the way was so long, the silk changed owners several times.
 - Link: [../?via=tutor#handel-seide](../?via=tutor#handel-seide)
 
 ### Exercise handel-mansa
 
-- Task: What does the Catalan Atlas with Mansa Musa show about Europe in 1375?
+- Task: What does the picture of Mansa Musa tell you about people in Europe around 1375?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Mansa Musa still ruled Mali at the time of the map – He died in 1332 or 1337. The map was made later.
-  - ✗ The map shows how Mali managed its gold mines – The map shows only a ruler with a gold nugget.
-  - ✓ People in Europe knew of a gold-rich ruler in West Africa. – That is the interpretation of the picture with the gold nugget.
-- Solution: People in Europe knew of a gold-rich ruler in West Africa.
-- Explanation: A map shows what its makers knew or wanted to show, not the whole reality.
+  - ✗ Mansa Musa still ruled Mali when the map was made – He ruled only until 1332 or 1337.
+  - ✓ People in Europe knew of a gold-rich ruler in West Africa – Otherwise he would hardly have been drawn on the map with a gold nugget. That is an interpretation.
+  - ✗ People in Europe knew how Mali got its gold from the ground – The map shows no gold mines.
+- Solution: People in Europe knew of a gold-rich ruler in West Africa
+- Explanation: A map only shows what its makers knew or wanted to show.
 - Link: [../?via=tutor#handel-mansa](../?via=tutor#handel-mansa)
 
 ### Exercise handel-sahara
@@ -119,12 +131,12 @@ Source card for the Catalan Atlas:
 - Task: What is true about trade through the Sahara? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Camels carried the goods. – The camel made the journey through the desert easier.
-  - ✗ The Hanse organised this trade. – The Hanse traded in the North and Baltic Seas.
-  - ✓ Timbuktu became an important trading centre. – There traders from the north and south met.
-  - ✓ Salt was traded for gold. – Salt was in great demand in tropical West Africa.
+  - ✓ Camels carried the goods. – Camels can go a long time without water.
+  - ✗ The Hanse organised this trade. – The Hanse traded mainly on the North and Baltic Seas, not in the desert.
+  - ✓ Timbuktu became an important trading centre. – In Timbuktu traders from the north and from the south met.
+  - ✓ Salt was traded for gold. – West Africa had little salt, so people there gave gold for it.
 - Solution: Camels carried the goods.; Timbuktu became an important trading centre.; Salt was traded for gold.
-- Explanation: Camels, salt, gold and Timbuktu belong to trade through the Sahara.
+- Explanation: Trading salt for gold made Timbuktu important.
 - Link: [../?via=tutor#handel-sahara](../?via=tutor#handel-sahara)
 
 ### Exercise handel-ganze-strecke
@@ -132,20 +144,20 @@ Source card for the Catalan Atlas:
 - Task: Most merchants travelled the whole way on the Silk Road from China to the Mediterranean.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: False. Only a few merchants travelled the whole way. The goods went from middleman to middleman.
+- Explanation: False. The way was so long that middlemen passed the goods on.
 - Link: [../?via=tutor#handel-ganze-strecke](../?via=tutor#handel-ganze-strecke)
 
 ### Exercise urteil-handel-belege
 
-- Task: How did goods from far away reach the town? Choose all the proofs that are right.
+- Task: How did goods from far away reach the town? Choose all the evidence that is right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ On the Silk Road goods went from middleman to middleman. – At the Mediterranean they were shipped.
-  - ✓ The Hanse brought furs and wax west and cloth and wine east. – That was trade in the north.
-  - ✗ Europe was cut off from the rest of the world in the Middle Ages. – Trade routes linked Europe with Asia and Africa.
+  - ✓ On the Silk Road goods went from middleman to middleman. – At the Mediterranean they were loaded onto ships.
+  - ✓ The Hanse brought furs and wax west and cloth and wine east. – In the north the Hanse linked the east with the west.
+  - ✗ Chinese traders brought the silk to Lübeck themselves. – The silk passed through many middlemen.
   - ✓ Through the Sahara camels carried salt and gold. – That is how West Africa was linked with the Mediterranean world.
 - Solution: On the Silk Road goods went from middleman to middleman.; The Hanse brought furs and wax west and cloth and wine east.; Through the Sahara camels carried salt and gold.
-- Explanation: Goods came by several routes and many stops.
+- Explanation: Goods reached the town by different routes.
 - Link: [../?via=tutor#urteil-handel-belege](../?via=tutor#urteil-handel-belege)
 
 ### Exercise urteil-handel-art
@@ -153,9 +165,22 @@ Source card for the Catalan Atlas:
 - Task: Berthold says: Long-distance trade brought only gain for everyone. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ That is right, because all people along the trade routes became rich. – Mainly merchants and towns became rich, not all.
-  - ✗ That is wrong, because trade brought only harm. – Trade also brought wealth and new ideas.
-  - ✓ It made people rich but also brought the slave trade and diseases. – Trade had winners and shadows. Slaves were a commodity on the Sahara route.
-- Solution: It made people rich but also brought the slave trade and diseases.
-- Explanation: A good judgement names the gain and the cost of trade.
+  - ✓ That is wrong, because some became rich while others suffered – Merchants gained, enslaved people suffered, and diseases travelled along.
+  - ✗ That is right, because in trading each side gets what it lacks – Traders got what they wanted. But enslaved people were sold themselves.
+  - ✗ That is wrong, because the long routes cost more than they brought in – Despite the long routes, trade brought wealth, wanted goods and new ideas.
+- Solution: That is wrong, because some became rich while others suffered
+- Explanation: A good judgement names who gained and who suffered.
 - Link: [../?via=tutor#urteil-handel-art](../?via=tutor#urteil-handel-art)
+
+### Exercise handel-lage-motive
+
+- Task: Describe in your own words what the situation of long-distance merchants was like and what made people trade goods over such long distances.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Some goods were not found in one's own region. People wanted them, and traders could earn from them. Source: [/handel/handel-mit-asien-und-afrika/#erklaerung](../../../handel/handel-mit-asien-und-afrika/#erklaerung)
+  - P2 (content) Travel was dangerous, so merchants and towns joined together in the Hanse. Source: [/handel/hanse-und-fernhandel/#erklaerung](../../../handel/hanse-und-fernhandel/#erklaerung)
+  - P3 (content) The routes were very long, so goods often went through many middlemen. Source: [/handel/handel-mit-asien-und-afrika/#erklaerung](../../../handel/handel-mit-asien-und-afrika/#erklaerung)
+  - P4 (form) I used “because” or “so” to explain how the reasons led to the actions.
+- Model answer: The routes were long, and robbers threatened travellers. Still, merchants took this on because some goods were not found where they lived and there was money to earn. In the Hanse they protected each other. Traders took salt to West Africa because they got gold for it there.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#handel-lage-motive](../?via=tutor#handel-lage-motive)

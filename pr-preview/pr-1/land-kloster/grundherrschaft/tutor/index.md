@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,44 +45,56 @@ Erklären, wie Bauern in der Grundherrschaft lebten und arbeiteten, mit Abgaben,
 
 ### Jost bringt Abgaben zum Fronhof
 
-Interaktiv: Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
+Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
 
 **Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?**
 
-Jost trägt mit seinem Vater einen Sack Getreide zum **Fronhof**, dem Hof des Herrn. Er fragt sich: Warum müssen wir das abgeben? Was bekommen wir dafür? Nach dieser Seite kannst du erklären, wie Bauern in der **Grundherrschaft** lebten und arbeiteten.
+Jost trägt mit seinem Vater einen Sack Getreide zum **Fronhof**. So heißt der Hof des Herrn, dem das Land gehört. Jost fragt sich: Warum müssen wir etwas abgeben? Und was bekommen wir dafür?
 
-Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Der Fronhof, ein größeres Haus, steht links vom Dorf, 2 die Bauernfamilie zwischen den Häusern. 3 Rechts vom Dorf liegen drei Felder, auf den Hügeln stehen links die Burg und rechts 4 das Kloster. Bildunterschrift: Das Wimmelbild wächst: Jetzt gibt es den Fronhof und das Kloster. Darstellung (eigene Zeichnung, erfundene Figuren). Beschriftungen: 1 Fronhof, 2 Bauernfamilie, 3 Felder, 4 Kloster
+Danach kannst du erklären, wie Bauern in der **Grundherrschaft** lebten und arbeiteten.
 
-### Schutz gegen Gehorsam und Abgaben
+Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Links vom Dorf steht der Fronhof, ein größeres Haus. 2 Zwischen den Häusern steht die Bauernfamilie. 3 Rechts vom Dorf liegen drei Felder. Auf den Hügeln stehen links die Burg und 4 rechts das Kloster. Bildunterschrift: Wo lebt Josts Familie? Neu sind Fronhof und Kloster. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Fronhof, 2 Bauernfamilie, 3 Felder, 4 Kloster
 
-In der **Grundherrschaft** gehörte das Land einem **Grundherrn**, zum Beispiel einem Adligen oder einem Kloster. Die Bauern bewirtschafteten es und waren von ihm abhängig. Sie schuldeten ihm **Abgaben**, meist einen Teil der Ernte. Dazu kamen **Frondienste**: Arbeit ohne Lohn auf dem Land des Herrn. Der Grundherr sollte ihnen dafür **Schutz** geben und bei Not helfen. Sein Grundsatz hieß: Treue und Gehorsam gegen Schutz und Schirm.
+### Abgaben und Dienste gegen Schutz
 
-Was sich Herr und Bauern schuldeten:
+In der **Grundherrschaft** gehörte das Land einem **Grundherrn**, zum Beispiel einem Adligen oder einem Kloster. Die Bauern bebauten es und waren von ihm abhängig.
+
+Deshalb schuldeten sie ihm **Abgaben**, meist einen Teil der Ernte. Außerdem mussten sie **Frondienste** leisten: Sie arbeiteten ohne Lohn auf dem Land des Herrn.
+
+Warum ließen sich die Bauern darauf ein? Sie brauchten Land, um satt zu werden, und in unsicheren Zeiten jemanden, der sie schützte. Viele hatten keine Wahl: Sie wurden schon als Abhängige geboren.
+
+Der Grundherr wiederum lebte von den Abgaben und der Arbeit der Bauern. Dafür sollte er sie **schützen** und ihnen in der Not helfen. Der Grundsatz hieß: Treue und Gehorsam gegen Schutz.
+
+Was schuldeten sich Grundherr und Bauern gegenseitig?:
 - Der Grundherr | Die Bauern
 - gibt Schutz und Hilfe, zum Beispiel bei Missernte | leisten Gehorsam
 - überlässt ihnen Land zum Bewirtschaften | geben Abgaben von der Ernte
-- spricht Recht im Dorf | leisten Frondienst auf dem Land des Herrn
+- richtet im Dorf über Streit | leisten Frondienst auf dem Land des Herrn
 
-- **Grundherrschaft**: Die Ordnung, in der ein Grundherr Land besitzt und die Bauern darauf von ihm abhängig sind. Sie schulden ihm Abgaben und Dienste, er schuldet ihnen Schutz.
+- **Grundherrschaft**: Eine Ordnung, in der das Land einem Grundherrn gehört und die Bauern darauf von ihm abhängig sind. Sie schulden ihm Abgaben und Dienste, er schuldet ihnen Schutz.
 
-- **Frondienst**: Arbeit, die Bauern ohne Lohn für ihren Grundherrn leisteten, zum Beispiel Pflügen auf seinem Land.
+- **Frondienst**: Arbeit, die Bauern ohne Lohn für ihren Grundherrn leisten mussten, zum Beispiel auf seinem Land pflügen.
 
-Auf den Feldern galt die **Dreifelderwirtschaft**. Man teilte das Ackerland in drei Teile. In einem Teil wuchs im Herbst gesätes Wintergetreide, im zweiten Sommergetreide. Der dritte Teil ruhte als **Brache** und diente als Weide. Jedes Jahr wechselten die Aufgaben der Felder. So lag nur ein Drittel des Landes brach, früher war es die Hälfte.
+Die Felder mussten Familie und Grundherrn ernähren. Dabei half die **Dreifelderwirtschaft**: Ein Teil des Ackerlands trug Wintergetreide (im Herbst gesät), einer Sommergetreide (im Frühjahr gesät). Der dritte blieb als **Brache** ohne Saat, damit sich der Boden erholte. Dort weidete Vieh.
 
-Bild: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache. Bildunterschrift: Die drei Felder im Jahreslauf. Ein Idealbild: In Wirklichkeit lagen die Felder nicht so ordentlich beieinander. Darstellung (eigene Zeichnung). Beschriftungen: 1 Wintergetreide, im Herbst gesät, 2 Sommergetreide, im Frühjahr gesät, 3 Brache: ruht und dient als Weide
+Jährlich wechselten die Aufgaben. Früher ruhte oft die Hälfte des Ackers, jetzt nur noch ein Drittel. Deshalb wuchs mehr Getreide.
 
-- **Dreifelderwirtschaft**: Eine Art zu Ackern, bei der das Land in drei Teile geteilt ist. Ein Teil trägt Wintergetreide, einer Sommergetreide, einer ruht als Brache.
+Bild: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache. Bildunterschrift: Was wächst auf den drei Feldern? Vereinfacht: In Wirklichkeit weniger ordentlich. Beschriftungen: 1 Wintergetreide, im Herbst gesät, 2 Sommergetreide, im Frühjahr gesät, 3 Brache: ruht und dient als Weide
 
-**Quelle: Eine Urkunde von 893.** König Arnulf bestimmte in einer Urkunde, dass Bauern, die einem Herrn unterstellt wurden, ihm von nun an dienen sollen. Sie sollen dafür Schutz und Herrschaft von ihm haben. **Nacherzählung** (eigener Text, nicht der Wortlaut).
+- **Dreifelderwirtschaft**: Eine Art des Ackerbaus, bei der das Land in drei Teile geteilt ist. Ein Teil trägt Wintergetreide, einer Sommergetreide, einer ruht als Brache.
 
-Quellenkärtchen zur Urkunde König Arnulfs:
+**Quelle: Eine Urkunde von 893.** Eine Urkunde hält Rechte und Pflichten verbindlich fest. König Arnulf bestimmte darin: Bauern, die unter die Macht eines Herrn kamen, sollten ihm von nun an dienen. Dafür sollte der Herr sie schützen und über sie bestimmen. **Nacherzählung** (nicht der Wortlaut).
+
+Im Kärtchen heißt „Tradition“: absichtlich für andere gemacht.
+
+Wer stellte die Urkunde aus, für wen und warum? (Quellenkärtchen):
 - Frage | Antwort
-- Was? | Eine Urkunde über Bauern, die einem Herrn unterstellt werden
+- Was? | Eine Urkunde über Bauern, die unter die Macht eines Herrn kommen
 - Wer? | König Arnulf
 - Wann? | 893
-- Für wen? | Für den Herrn, dem die Bauern unterstellt wurden
+- Für wen? | Für den Herrn, unter dessen Macht die Bauern kamen
 - Warum? | Die Urkunde sollte die Rechte und Pflichten festhalten.
-- Überrest oder Tradition? | Überrest: eine Rechtsurkunde, nicht zum Erzählen geschrieben
+- Überrest oder Tradition? | Überrest: Sie sollte Recht festlegen, nicht erzählen.
 
 ### Üben
 
@@ -94,21 +108,21 @@ Quellenkärtchen zur Urkunde König Arnulfs:
 
 ### Aufgabe grundherrschaft-brache
 
-- Aufgabe: Ein Dorf bewirtschaftet 90 Hektar Ackerland in der Dreifelderwirtschaft. Wie viele Hektar liegen in einem Jahr brach?
+- Aufgabe: Ein Dorf nutzt 90 Hektar Ackerland in der Dreifelderwirtschaft. Wie viele Hektar liegen in einem Jahr brach?
 - Antwortformat: eine Zahl eintippen (Hektar)
 - Lösung: 30 Hektar
-- Erklärung: Das Land ist in drei gleiche Teile geteilt. Einer ruht als Brache: ein Drittel von 90 Hektar sind 30 Hektar.
+- Erklärung: Das Land ist in drei gleiche Teile geteilt, und einer davon ruht als Brache. Ein Drittel von 90 Hektar sind 30 Hektar.
 - Typische Fehler und was die App sagt:
-  - 45: Das wäre die Hälfte. Mit Dreifelderwirtschaft ruht nur ein Drittel.
-  - 60: Das sind zwei Drittel. Das sind die beiden bestellten Felder, nicht die Brache.
+  - 45: Das wäre die Hälfte. In der Dreifelderwirtschaft ruht aber nur ein Drittel.
+  - 60: Das sind zwei Drittel, also die beiden Teile mit Getreide. Gefragt ist die Brache.
 - Link: [../?via=tutor#grundherrschaft-brache](../?via=tutor#grundherrschaft-brache)
 
 ### Aufgabe grundherrschaft-pflichten
 
-- Aufgabe: Jost hört, was im Dorf geschieht. Ordne zu: Wer schuldet es wem?
+- Aufgabe: Jost beobachtet, was im Dorf geschieht. Wer schuldet hier wem was? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Einen Teil der Ernte zum Fronhof bringen – Abgabe der Bauern; Ohne Lohn auf dem Feld des Herrn pflügen – Frondienst der Bauern; Bei Missernte Hilfe geben – Schutz durch den Herrn
-- Erklärung: Die Bauern schuldeten Abgaben und Frondienst. Der Herr schuldete Schutz und Hilfe.
+- Lösung: Einen Teil der Ernte zum Fronhof bringen – Abgabe der Bauern; Ohne Lohn auf dem Feld des Herrn pflügen – Frondienst der Bauern; Den Bauern nach einer Missernte helfen – Pflicht des Grundherrn
+- Erklärung: Die Bauern schuldeten dem Grundherrn Abgaben und Frondienst. Dafür schuldete er ihnen Schutz und Hilfe.
 - Link: [../?via=tutor#grundherrschaft-pflichten](../?via=tutor#grundherrschaft-pflichten)
 
 ### Aufgabe grundherrschaft-quelle
@@ -116,17 +130,17 @@ Quellenkärtchen zur Urkunde König Arnulfs:
 - Aufgabe: Was zeigt die Urkunde König Arnulfs über die Bauern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie bekamen vom König Lohn für ihre Arbeit auf dem Feld. – Von Lohn steht dort nichts. Frondienst war unbezahlt.
-  - ✓ Sie sollten ihrem Herrn dienen und bekamen dafür Schutz und Herrschaft. – So fasst die Nacherzählung die Urkunde zusammen.
-  - ✗ Sie wurden freie Besitzer ihres Landes und mussten nichts abgeben. – Die Urkunde bindet sie an einen Herrn.
-- Lösung: Sie sollten ihrem Herrn dienen und bekamen dafür Schutz und Herrschaft.
-- Erklärung: Eine Rechtsurkunde zeigt, wie ein Herrscher Pflichten ordnete, aber nicht, wie die Bauern es erlebten.
+  - ✗ Sie bekamen vom König Lohn für ihre Arbeit auf dem Feld. – Von Lohn steht dort nichts. Für den Frondienst gab es auch kein Geld.
+  - ✓ Sie sollten dem Herrn dienen, und er sollte sie schützen und über sie bestimmen. – So fasst die Nacherzählung die Urkunde zusammen.
+  - ✗ Sie wurden durch die Urkunde Besitzer ihres Landes und bestimmten selbst über sich. – Das Gegenteil ist der Fall. Die Urkunde bindet sie an einen Herrn.
+- Lösung: Sie sollten dem Herrn dienen, und er sollte sie schützen und über sie bestimmen.
+- Erklärung: Die Urkunde zeigt, wie ein König Pflichten regelte. Wie die Bauern das erlebten, zeigt sie aber nicht.
 - Link: [../?via=tutor#grundherrschaft-quelle](../?via=tutor#grundherrschaft-quelle)
 
 ### Aufgabe grundherrschaft-sachen
 
-- Aufgabe: In der Grundherrschaft hatten Bauern keinen Anspruch auf Schutz, weil sie dem Herrn wie Sachen gehörten.
+- Aufgabe: In der Grundherrschaft war der Schutz eine freiwillige Gefälligkeit des Grundherrn und keine Pflicht.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Der Herr hatte auch Pflichten: Schutz, Hilfe in Not und Recht im Dorf. Wie stark die Bauern gebunden waren, war verschieden.
+- Erklärung: Falsch. Auch der Grundherr hatte Pflichten: Er sollte die Bauern schützen, ihnen in der Not helfen und im Dorf Recht sprechen. Wie stark die Bauern an ihn gebunden waren, war verschieden.
 - Link: [../?via=tutor#grundherrschaft-sachen](../?via=tutor#grundherrschaft-sachen)

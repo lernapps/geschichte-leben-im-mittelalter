@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,32 +45,38 @@ Erklären, wie Kaufleute im Mittelalter Fernhandel trieben und sich Städte in d
 
 ### Berthold lädt sein Schiff
 
-Interaktiv: Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
+Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
 
 **Leitfrage: Wie kamen Waren aus der Ferne in die Stadt, und was brachte der Handel den Menschen?**
 
-**Berthold** ist ein erfundener Kaufmann. Er verlädt Pelze und Wachs auf sein Schiff und will nach Westen segeln. Allein ist das gefährlich. Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter Fernhandel trieben und wie sich Städte in der **Hanse** verbündeten. Du kennst schon die Stadt: Kaufleute gehörten zu den reichen Familien.
+**Berthold** ist ein erfundener Kaufmann. Wie du schon weißt, gehörten Kaufleute in der Stadt zu den reichen Familien. Berthold lädt Pelze und Wachs auf sein Schiff. Er will damit nach Westen segeln, weil er die Waren dort gut verkaufen kann. Doch allein ist die Fahrt gefährlich: Seeräuber können das Schiff überfallen.
 
-Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite. Bildunterschrift: Der Hansehandel auf einer schematischen Karte (nicht maßstabsgetreu). Die durchgezogene Linie ist der Hanseweg. Darstellung (eigene Zeichnung). Beschriftungen: 1 Nowgorod: Pelze, Wachs, Holz und Getreide, 2 Lübeck: wichtige Hafenstadt an der Ostsee, 3 Brügge und London: Tuche und Wein
+Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt die Karte.
+
+Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite. Bildunterschrift: Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Die durchgezogene Linie zeigt den Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung. Beschriftungen: 1 Nowgorod: Pelze, Wachs, Holz und Getreide, 2 Lübeck: wichtige Hafenstadt an der Ostsee, 3 Brügge und London: Tuche und Wein
 
 ### Zusammen sicher über das Meer
 
-Die **Hanse** entstand im 12. Jahrhundert aus Gemeinschaften von Kaufleuten an Nord- und Ostsee. Sie wollten sicher über das Meer kommen und ihre Interessen im Ausland vertreten. Lübeck, 1143 als erste deutsche Ostseestadt gegründet, war wichtig. Man handelte so: Aus Nordrussland kamen Getreide, Holz, Wachs, Felle und Pelze. Aus Westeuropa kamen fertige Waren wie Tuche und Wein. Die **Kogge**, ein Handelsschiff, wurde zum Symbol der Hanse.
+Auf dem Meer und auf den Landstraßen lauerten Räuber. In fremden Städten hatte ein einzelner Kaufmann außerdem wenig Einfluss. Deshalb schlossen sich Kaufleute an Nord- und Ostsee im 12. Jahrhundert zu Gemeinschaften zusammen. Sie wollten sicher über das Meer kommen und im Ausland gemeinsam für ihre Interessen eintreten. So entstand die **Hanse**.
 
-Später, spätestens Mitte des 14. Jahrhunderts, schlossen sich auch die **Städte** zusammen und trafen sich zu Hansetagen. Zeitweise gehörten bis zu fast 300 Städte dazu, je nach Zählung. Die Hanse war aber kein Staat. Ihre Städte standen weiter unter ihren eigenen Herren.
+Eine wichtige Stadt war Lübeck. Es wurde 1143 als erste deutsche Stadt an der Ostsee gegründet. Aus Nowgorod in Nordrussland kamen Getreide, Holz, Wachs, Felle und Pelze. Aus Westeuropa kamen fertige Waren wie Tuche (Stoffe aus Wolle) und Wein. Ein typisches Schiff für diesen Handel war die **Kogge**. Sie wurde zum Zeichen der Hanse.
 
-- **Hanse**: Ein Bund von Kaufleuten und später von Städten im Norden Europas, der den Handel und die Überfahrt sichern wollte.
+Auch die **Städte** lebten vom Handel. Deshalb schlossen sie sich später ebenfalls zusammen, spätestens Mitte des 14. Jahrhunderts. Ihre Vertreter trafen sich zu **Hansetagen** und sprachen sich ab. Zeitweise gehörten fast 300 Städte dazu, je nachdem, wie man zählt. Trotzdem war die Hanse kein Staat: Jede Stadt blieb unter ihrem eigenen Herrn.
 
-Bild: Porträt eines bärtigen Mannes mit schwarzer Mütze und schwarzem Gewand, der an einem roten Tisch sitzt und einen Brief hält. Links hängt ein grüner Vorhang. Bildunterschrift: Bildquelle: Der Hansekaufmann Derick Berck aus Köln, Gemälde von Hans Holbein dem Jüngeren, 1536. Er lebte im Londoner Stalhof, dem Haus der Hanse in London. Das Bild ist jünger als der Höhepunkt der Hanse.
+- **Hanse**: Ein Bund von Kaufleuten und später von Städten im Norden Europas. Er sollte den Handel und die Fahrt über das Meer sicherer machen.
 
-Quellenkärtchen zum Bildnis von Derick Berck:
+Wie ließ sich ein reicher Kaufmann der Hanse darstellen? Das zeigt das folgende Gemälde.
+
+Bild: Porträt eines bärtigen Mannes mit schwarzer Mütze und schwarzem Gewand, der an einem roten Tisch sitzt und einen Brief hält. Links hängt ein grüner Vorhang. Bildunterschrift: Bildquelle: Der Hansekaufmann Derick Berck aus Köln, Gemälde von Hans Holbein dem Jüngeren, 1536. Berck lebte im Stalhof, der Niederlassung der Hanse in London. Das Bild entstand erst, als die große Zeit der Hanse schon vorbei war.
+
+Wer hat das Bild wann und wozu gemalt? Quellenkärtchen zum Bildnis von Derick Berck:
 - Frage | Antwort
 - Was? | Ein gemaltes Bildnis eines Kaufmanns mit Brief
 - Wer? | Hans Holbein der Jüngere, Maler
 - Wann? | 1536
-- Für wen? | Das wissen wir aus unseren Quellen nicht sicher.
-- Warum? | Das Bild zeigt einen Kaufmann, der Briefe und Geschäfte hat. Das ist eine Deutung.
-- Überrest oder Tradition? | Tradition: absichtlich gemalt, um ihn zu zeigen
+- Für wen? | Das wissen wir nicht sicher.
+- Warum? | Vermutlich sollte es Berck als Kaufmann zeigen, der Briefe bekommt und Geschäfte macht. Das ist eine Deutung.
+- Überrest oder Tradition? | Tradition: absichtlich gemalt, damit andere Berck so sehen
 
 ### Üben
 
@@ -84,10 +92,10 @@ Quellenkärtchen zum Bildnis von Derick Berck:
 
 ### Aufgabe hanse-waren
 
-- Aufgabe: Berthold sortiert seine Ladung. Ordne zu, woher die Waren kamen oder wofür sie standen.
+- Aufgabe: Berthold sortiert seine Ladung und schaut sich sein Schiff an. Was gehört zusammen? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wachs und Pelze – Waren aus Nordrussland; Tuche und Wein – Waren aus Westeuropa; Kogge – Schiff, das zum Symbol der Hanse wurde
-- Erklärung: Aus dem Osten kamen Rohstoffe, aus dem Westen Fertigwaren. Die Kogge verband die Städte.
+- Lösung: Wachs und Pelze – Waren aus Nordrussland; Tuche und Wein – Waren aus Westeuropa; Kogge – Schiff, das zum Zeichen der Hanse wurde
+- Erklärung: Aus dem Osten kamen vor allem Rohstoffe (noch nicht verarbeitete Waren), aus dem Westen fertige Waren. Koggen brachten sie über das Meer.
 - Link: [../?via=tutor#hanse-waren](../?via=tutor#hanse-waren)
 
 ### Aufgabe hanse-was
@@ -95,19 +103,19 @@ Quellenkärtchen zum Bildnis von Derick Berck:
 - Aufgabe: Was war die Hanse?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark – Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war kein Kriegsbund, sondern ein Handelsbund.
-  - ✓ Ein Bund von Kaufleuten und Städten für den Handel – Die Hanse verband Kaufleute und Städte an Nord- und Ostsee. Sie wollten sicher über das Meer handeln.
-  - ✗ Ein Bund von Bischöfen und Klöstern für die Mission im Norden – Die Hanse handelte mit Waren. Bischöfe und Klöster gehörten nicht zu ihren Gründern.
+  - ✗ Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark – Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war vor allem ein Bund für den Handel.
+  - ✗ Ein Bund von Bischöfen und Klöstern für die Mission im Norden – Die Hanse wollte Waren sicher handeln, nicht den Glauben verbreiten. Bischöfe und Klöster hatten sie nicht gegründet.
+  - ✓ Ein Bund von Kaufleuten und Städten für den Handel – Kaufleute und Städte an Nord- und Ostsee schlossen sich zusammen, weil sie sicher handeln wollten.
 - Lösung: Ein Bund von Kaufleuten und Städten für den Handel
-- Erklärung: Die Hanse verband Kaufleute und Städte, ohne ein Staat zu sein.
+- Erklärung: Die Hanse verband Kaufleute und Städte, war aber kein Staat.
 - Link: [../?via=tutor#hanse-was](../?via=tutor#hanse-was)
 
 ### Aufgabe hanse-entwicklung
 
 - Aufgabe: Wie entwickelte sich die Hanse? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Lübeck wird als erste deutsche Ostseestadt gegründet, 2. Kaufleute schließen sich zur Kaufmannshanse zusammen, 3. Die Städte treffen sich zu gemeinsamen Hansetagen
-- Erklärung: Lübeck wurde 1143 gegründet. Die Kaufmannshanse entstand im 12. Jahrhundert. Gemeinsame Hansetage der Städte gab es spätestens Mitte des 14. Jahrhunderts.
+- Lösung: 1. Kaufleute fahren allein und sind in großer Gefahr, 2. Kaufleute schließen sich zu Gemeinschaften zusammen, 3. Die Städte treffen sich zu gemeinsamen Hansetagen
+- Erklärung: Weil es allein gefährlich war, schlossen sich Kaufleute im 12. Jahrhundert zusammen. Erst später, spätestens Mitte des 14. Jahrhunderts, trafen sich auch die Städte zu Hansetagen.
 - Link: [../?via=tutor#hanse-entwicklung](../?via=tutor#hanse-entwicklung)
 
 ### Aufgabe hanse-ladung
@@ -115,12 +123,12 @@ Quellenkärtchen zum Bildnis von Derick Berck:
 - Aufgabe: Was gehörte zum Handel der Hanse? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Tuche und Wein aus dem Westen nach Osten – Das waren Fertigwaren aus Westeuropa.
-  - ✗ Seide aus China direkt nach Lübeck – Seide kam über die Seidenstraße, nicht mit dem Hansehandel.
-  - ✓ Pelze und Wachs aus dem Osten nach Westen – Das waren Rohstoffe aus Nordrussland.
-  - ✗ Gold aus Timbuktu auf Koggen – Gold aus Westafrika ging durch die Sahara. Darum geht es auf der nächsten Seite.
+  - ✓ Tuche und Wein aus dem Westen nach Osten – Tuche und Wein waren fertige Waren aus Westeuropa.
+  - ✗ Seide aus China direkt nach Lübeck – Die Schiffe der Hanse fuhren nicht bis China. Seide kam auf anderen Wegen nach Europa.
+  - ✓ Pelze und Wachs aus dem Osten nach Westen – Pelze und Wachs waren Rohstoffe aus Nordrussland.
+  - ✗ Gold aus Afrika auf Koggen – Die Koggen der Hanse fuhren vor allem auf Nord- und Ostsee, nicht nach Afrika. Um Gold aus Afrika geht es auf der nächsten Seite.
 - Lösung: Tuche und Wein aus dem Westen nach Osten; Pelze und Wachs aus dem Osten nach Westen
-- Erklärung: Der Hansehandel verband Nordrussland, Ostsee und Westeuropa.
+- Erklärung: Der Handel der Hanse verband Nordrussland, Ostsee und Westeuropa.
 - Link: [../?via=tutor#hanse-ladung](../?via=tutor#hanse-ladung)
 
 ### Aufgabe hanse-staat
@@ -128,5 +136,5 @@ Quellenkärtchen zum Bildnis von Derick Berck:
 - Aufgabe: Auf Hansetagen trafen sich Vertreter der Städte, um sich abzusprechen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Die Hanse war kein Staat. Die Städte sprachen sich auf Hansetagen ab und blieben unter ihren Herren.
+- Erklärung: Richtig. Weil die Hanse kein Staat war, mussten sich die Städte absprechen. Jede blieb dabei unter ihrem eigenen Herrn.
 - Link: [../?via=tutor#hanse-staat](../?via=tutor#hanse-staat)

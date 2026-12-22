@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,33 +45,41 @@ Explain why towns were founded in the Middle Ages and what set a town apart from
 
 ### Jost sees the town for the first time
 
-Interactive: Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
+Interactive: Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
 
 **Key question: Why did people move to the town, and who decided there?**
 
-From the manor farm Jost has seen a wall and towers on the horizon. There lies a town, and it is new. He wonders: Why did it come into being? What is different here from my village? After this page you can explain why towns were founded in the Middle Ages and what set a town apart from a village. You already know manorialism: the peasants were tied to their lord.
+Jost lives in the countryside, under manorialism: the peasants are tied to their lord. From the manor farm, the lord's farm, Jost sees a wall and towers on the horizon. A new town lies there. Jost wonders: Why did it come into being? And what is different there from my village?
 
-Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 The town wall has battlements. 2 A house with a tower is the town hall. 3 Between the houses lies the market, 4 in front of it stands a merchant. To the left of it lie village, fields, manor farm, castle and monastery. Caption: The busy scene grows: now there is a town. Representation (own drawing, invented figures). Labels: 1 Town wall, 2 Town hall with tower, 3 Market, 4 Merchant
+After this page you can explain why towns were founded in the Middle Ages and what set a town apart from a village. The picture first shows you where the new town lies and how you can recognise it.
+
+Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 The town wall has battlements. 2 A house with a tower is the town hall. 3 Between the houses lies the market, 4 in front of it stands a merchant. To the left of it lie village, fields, manor farm, castle and monastery. Caption: The busy scene grows: now a town is part of it. Own drawing, invented figures. Labels: 1 Town wall, 2 Town hall with tower, 3 Market, 4 Merchant
 
 ### Market, wall, town charter
 
-Towns arose mostly from the 11th century. Often they grew out of settlements near castles and monasteries. There craftspeople and traders met. A **town lord**, for example a king, prince or bishop, raised a place to a town. He gave it the **town charter**. He hoped for trade and profit.
+**How towns came into being.** Many towns arose from the 11th century. Often they grew out of settlements near castles and monasteries. Craftspeople and traders settled there because they found customers and protection.
 
-A town differed from a village in three things: the **market**, where people traded, the **wall**, which protected, and the **town charter**. At its core it was a market right, completed by a court of its own and the right to fortify the town. A town charter was not one single law, however, but consisted of several rights.
+**Who founded a town.** A **town lord**, for example a king, prince or bishop, could turn such a place into a town. To do so he gave it the **town charter**. He did this for his own advantage too: where there was much trade, he could collect tolls and dues.
 
-- **Town charter**: The rights with which a town lord made a place a town, for example market right, a court of its own and the right to fortify.
+**What set the town apart from the village.** A town had above all three things: a **market**, where people traded, a **wall**, which protected, and the **town charter**.
+
+**What the town charter was.** It was not one single law but several rights together. Usually the market right came first. A court of its own and the right to build a wall were added.
+
+- **Town charter**: The rights with which a town lord made a place a town, for example the market right, a court of its own and the right to build a wall.
 
 - **Town lord**: The lord who gave a town its charter, for example a king, a prince or a bishop.
 
-Picture: Coloured woodcut of a town view with a wall with round towers, many houses with red and blue roofs and tall church towers. The name AVGVSTA stands above the town. Caption: Picture source: Augsburg (Latin Augusta), woodcut in the Schedel World Chronicle, 1493. It shows a town with wall and towers and is much younger than the early foundations. The picture is reduced in size.
+How did people at the end of the Middle Ages picture a town? A printed picture of the town of Augsburg shows this.
 
-Source card for the town view of Augsburg:
+Picture: Coloured woodcut of a town view with a wall with round towers, many houses with red and blue roofs and tall church towers. The name AVGVSTA stands above the town. Caption: Picture source: Augsburg (Latin Augusta), woodcut in the Schedel World Chronicle, 1493. It shows a town with a wall and towers. But it was made much later than the first towns were founded. The picture is reduced in size.
+
+Who made the picture of Augsburg, when, for whom and why? (source card):
 - Question | Answer
 - What? | A printed town view of Augsburg
 - Who? | The workshop of Michael Wolgemut and Wilhelm Pleydenwurff for the chronicle of Hartmann Schedel
 - When? | 1493
 - For whom? | For readers of the world chronicle
-- Why? | The chronicle showed towns as signs of power and wealth. That is an assumption.
+- Why? | We assume that the chronicle wanted to show the power and wealth of the towns with such pictures.
 - Trace or message? | Message: made on purpose, to show a town
 
 ### Practise
@@ -84,10 +94,10 @@ Source card for the town view of Augsburg:
 
 ### Exercise stadtgruendung-merkmale
 
-- Task: Jost asks: What is this for? Match each feature of a town to its task.
+- Task: Jost asks: Why? Match each event to its reason.
 - Answer format: match each item on the left with one on the right
-- Solution: Market – Traders and craftspeople trade here; Town wall – It protects the town; Town charter – The town lord gives special rights with it
-- Explanation: Market, wall and town charter set a town apart from a village.
+- Solution: Craftspeople and traders settle near a castle – They find customers and protection there; A town lord turns the place into a town – He wants to collect tolls and dues; The residents are now allowed to build a wall – The town charter allows them to
+- Explanation: People came for customers and protection. The town lord earned from trade, and the town charter allowed the wall, among other things.
 - Link: [../?via=tutor#stadtgruendung-merkmale](../?via=tutor#stadtgruendung-merkmale)
 
 ### Exercise stadtgruendung-unterschied
@@ -95,19 +105,19 @@ Source card for the town view of Augsburg:
 - Task: What set a town apart from a village in the Middle Ages?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A church with its own priest – A village could also have a church.
-  - ✗ A manor farm with dues and forced labour – That belongs to manorialism in the countryside.
+  - ✗ A church with its own priest – Many a village had a church too.
+  - ✗ A manor farm with dues and forced labour – That is how peasants lived under manorialism in the countryside.
   - ✓ A town charter with market and wall – The town charter turned a place into a town.
 - Solution: A town charter with market and wall
-- Explanation: Only the town charter made a place a town.
+- Explanation: Only with the town charter did a place become a town. Market and wall were part of it.
 - Link: [../?via=tutor#stadtgruendung-unterschied](../?via=tutor#stadtgruendung-unterschied)
 
 ### Exercise stadtgruendung-weg
 
 - Task: From village to town: put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Craftspeople and traders settle near a castle, 2. The town lord gives the place the market right, 3. The place gets more rights and a wall
-- Explanation: The market right is mostly the oldest part of a town charter. More rights such as a court of its own and fortification were added.
+- Solution: 1. Craftspeople and traders settle near a castle, 2. The town lord gives the place the market right, 3. The place gets more rights and builds a wall
+- Explanation: First people settled there. The market right was then usually the first right. Later more rights were added, for example a court of its own and the right to build a wall.
 - Link: [../?via=tutor#stadtgruendung-weg](../?via=tutor#stadtgruendung-weg)
 
 ### Exercise stadtgruendung-gesetz
@@ -115,5 +125,5 @@ Source card for the town view of Augsburg:
 - Task: The market right was mostly the oldest part of a town charter.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Right. A town charter consisted of several rights. The market right was mostly the oldest, with court and fortification added.
+- Explanation: That is right. A town charter consisted of several rights. The market right was usually the oldest. Later, for example, a court and the right to build a wall were added.
 - Link: [../?via=tutor#stadtgruendung-gesetz](../?via=tutor#stadtgruendung-gesetz)

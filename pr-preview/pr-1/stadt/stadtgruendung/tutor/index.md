@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,33 +45,41 @@ Erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von
 
 ### Jost sieht die Stadt zum ersten Mal
 
-Interaktiv: Zeitstrahl: Dieser Explainer liegt im Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
+Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500).
 
 **Leitfrage: Warum zogen Menschen in die Stadt, und wer bestimmte dort?**
 
-Jost hat vom Fronhof aus einen Wall und Türme am Horizont gesehen. Dort liegt eine Stadt, und sie ist neu. Er fragt sich: Warum entstand sie? Was ist hier anders als in meinem Dorf? Nach dieser Seite kannst du erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von einem Dorf unterschied. Du kennst schon die Grundherrschaft: Die Bauern waren an ihren Herrn gebunden.
+Jost lebt auf dem Land, in der Grundherrschaft: Die Bauern sind an ihren Herrn gebunden. Vom Fronhof aus, dem Hof des Herrn, sieht Jost am Horizont einen Wall und Türme. Dort liegt eine neue Stadt. Jost fragt sich: Warum ist sie entstanden? Und was ist dort anders als in meinem Dorf?
 
-Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Ein Haus mit Turm ist das Rathaus. 3 Zwischen den Häusern liegt der Markt, 4 davor steht ein Kaufmann. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster. Bildunterschrift: Das Wimmelbild wächst: Jetzt gibt es eine Stadt. Darstellung (eigene Zeichnung, erfundene Figuren). Beschriftungen: 1 Stadtmauer, 2 Rathaus mit Turm, 3 Markt, 4 Kaufmann
+Nach dieser Seite kannst du erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von einem Dorf unterschied. Das Bild zeigt dir zuerst, wo die neue Stadt liegt und woran du sie erkennst.
+
+Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Ein Haus mit Turm ist das Rathaus. 3 Zwischen den Häusern liegt der Markt, 4 davor steht ein Kaufmann. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster. Bildunterschrift: Das Wimmelbild wächst: Jetzt gehört eine Stadt dazu. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Stadtmauer, 2 Rathaus mit Turm, 3 Markt, 4 Kaufmann
 
 ### Markt, Mauer, Stadtrecht
 
-Städte entstanden vor allem seit dem 11. Jahrhundert. Oft wuchsen sie aus Siedlungen bei Burgen und Klöstern. Dort trafen sich Handwerker und Händler. Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, erhob einen Ort zur Stadt. Er verlieh ihm das **Stadtrecht**. Er hoffte auf Handel und Gewinn.
+**Wie Städte entstanden.** Viele Städte entstanden seit dem 11. Jahrhundert. Oft wuchsen sie aus Siedlungen bei Burgen und Klöstern. Dort ließen sich Handwerker und Händler nieder, weil sie Kunden und Schutz fanden.
 
-Eine Stadt unterschied sich vom Dorf durch drei Dinge: den **Markt**, an dem man handelte, die **Mauer**, die schützte, und das **Stadtrecht**. Im Kern war es ein Marktrecht, ergänzt durch ein eigenes Gericht und das Recht, die Stadt zu befestigen. Ein Stadtrecht war aber kein einziges Gesetz, sondern bestand aus mehreren Rechten.
+**Wer eine Stadt gründete.** Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, konnte einen solchen Ort zur Stadt machen. Dazu gab er ihm das **Stadtrecht**. Das tat er auch zu seinem eigenen Vorteil: Wo viel gehandelt wurde, konnte er Zölle und Abgaben einnehmen.
 
-- **Stadtrecht**: Die Rechte, mit denen ein Stadtherr einen Ort zur Stadt machte, zum Beispiel Marktrecht, eigenes Gericht und das Recht zur Befestigung.
+**Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**.
+
+**Was das Stadtrecht war.** Es war kein einzelnes Gesetz, sondern mehrere Rechte zusammen. Am Anfang stand meist das Marktrecht. Dazu kamen ein eigenes Gericht und das Recht, eine Mauer zu bauen.
+
+- **Stadtrecht**: Die Rechte, mit denen ein Stadtherr einen Ort zur Stadt machte, zum Beispiel Marktrecht, eigenes Gericht und das Recht, eine Mauer zu bauen.
 
 - **Stadtherr**: Der Herr, der einer Stadt ihr Recht verlieh, zum Beispiel ein König, ein Fürst oder ein Bischof.
 
-Bild: Kolorierter Holzschnitt einer Stadtansicht mit einer Mauer mit Rundtürmen, vielen Häusern mit roten und blauen Dächern und hohen Kirchtürmen. Über der Stadt steht der Name AVGVSTA. Bildunterschrift: Bildquelle: Augsburg (lateinisch Augusta), Holzschnitt in der Schedelschen Weltchronik, 1493. Er zeigt eine Stadt mit Mauer und Türmen und ist viel jünger als die frühen Gründungen. Das Bild ist verkleinert.
+Wie stellten sich Menschen am Ende des Mittelalters eine Stadt vor? Das zeigt ein gedrucktes Bild der Stadt Augsburg.
 
-Quellenkärtchen zur Stadtansicht von Augsburg:
+Bild: Kolorierter Holzschnitt einer Stadtansicht mit einer Mauer mit Rundtürmen, vielen Häusern mit roten und blauen Dächern und hohen Kirchtürmen. Über der Stadt steht der Name AVGVSTA. Bildunterschrift: Bildquelle: Augsburg (lateinisch Augusta), Holzschnitt in der Schedelschen Weltchronik, 1493. Er zeigt eine Stadt mit Mauer und Türmen. Er entstand aber viel später als die ersten Stadtgründungen. Das Bild ist verkleinert.
+
+Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? (Quellenkärtchen):
 - Frage | Antwort
 - Was? | Eine gedruckte Stadtansicht von Augsburg
 - Wer? | Die Werkstatt von Michael Wolgemut und Wilhelm Pleydenwurff für die Chronik von Hartmann Schedel
 - Wann? | 1493
 - Für wen? | Für Leserinnen und Leser der Weltchronik
-- Warum? | Die Chronik zeigte Städte als Zeichen von Macht und Reichtum. Das ist eine Vermutung.
+- Warum? | Wir vermuten, dass die Chronik mit solchen Bildern die Macht und den Reichtum der Städte zeigen wollte.
 - Überrest oder Tradition? | Tradition: absichtlich gemacht, um eine Stadt zu zeigen
 
 ### Üben
@@ -84,10 +94,10 @@ Quellenkärtchen zur Stadtansicht von Augsburg:
 
 ### Aufgabe stadtgruendung-merkmale
 
-- Aufgabe: Jost fragt: Wozu dient das? Ordne jedem Merkmal einer Stadt seine Aufgabe zu.
+- Aufgabe: Jost fragt: Warum? Ordne jedem Vorgang seinen Grund zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Markt – Hier handeln Händler und Handwerker; Stadtmauer – Sie schützt die Stadt; Stadtrecht – Der Stadtherr verleiht damit besondere Rechte
-- Erklärung: Markt, Mauer und Stadtrecht unterscheiden die Stadt vom Dorf.
+- Lösung: Handwerker und Händler siedeln sich bei einer Burg an – Dort finden sie Kunden und Schutz; Ein Stadtherr macht den Ort zur Stadt – Er will Zölle und Abgaben einnehmen; Die Bewohner dürfen nun eine Mauer bauen – Das Stadtrecht erlaubt es ihnen
+- Erklärung: Menschen kamen wegen Kunden und Schutz. Der Stadtherr verdiente am Handel, und das Stadtrecht erlaubte unter anderem die Mauer.
 - Link: [../?via=tutor#stadtgruendung-merkmale](../?via=tutor#stadtgruendung-merkmale)
 
 ### Aufgabe stadtgruendung-unterschied
@@ -95,19 +105,19 @@ Quellenkärtchen zur Stadtansicht von Augsburg:
 - Aufgabe: Was unterschied im Mittelalter eine Stadt von einem Dorf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine Kirche mit eigenem Priester – Auch ein Dorf konnte eine Kirche haben.
-  - ✗ Ein Fronhof mit Abgaben und Frondienst – Das gehört zur Grundherrschaft auf dem Land.
+  - ✗ Eine Kirche mit eigenem Priester – Eine Kirche hatte auch manches Dorf.
+  - ✗ Ein Fronhof mit Abgaben und Frondienst – So lebten die Bauern in der Grundherrschaft auf dem Land.
   - ✓ Ein Stadtrecht mit Markt und Mauer – Das Stadtrecht machte aus einem Ort eine Stadt.
 - Lösung: Ein Stadtrecht mit Markt und Mauer
-- Erklärung: Erst das Stadtrecht machte einen Ort zur Stadt.
+- Erklärung: Erst mit dem Stadtrecht wurde ein Ort zur Stadt. Markt und Mauer gehörten dazu.
 - Link: [../?via=tutor#stadtgruendung-unterschied](../?via=tutor#stadtgruendung-unterschied)
 
 ### Aufgabe stadtgruendung-weg
 
 - Aufgabe: Vom Dorf zur Stadt: Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Handwerker und Händler lassen sich bei einer Burg nieder, 2. Der Stadtherr verleiht dem Ort das Marktrecht, 3. Der Ort bekommt weitere Rechte und eine Mauer
-- Erklärung: Das Marktrecht ist meist das älteste Stadtrecht. Weitere Rechte wie ein eigenes Gericht und die Befestigung kamen dazu.
+- Lösung: 1. Handwerker und Händler lassen sich bei einer Burg nieder, 2. Der Stadtherr verleiht dem Ort das Marktrecht, 3. Der Ort bekommt weitere Rechte und baut eine Mauer
+- Erklärung: Zuerst siedelten sich Menschen an. Das Marktrecht war dann meist das erste Recht. Später kamen weitere Rechte dazu, zum Beispiel ein eigenes Gericht und das Recht, eine Mauer zu bauen.
 - Link: [../?via=tutor#stadtgruendung-weg](../?via=tutor#stadtgruendung-weg)
 
 ### Aufgabe stadtgruendung-gesetz
@@ -115,5 +125,5 @@ Quellenkärtchen zur Stadtansicht von Augsburg:
 - Aufgabe: Das Marktrecht war meist der älteste Teil eines Stadtrechts.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Ein Stadtrecht bestand aus mehreren Rechten. Das Marktrecht war meist das älteste, dazu kamen Gericht und Befestigung.
+- Erklärung: Das stimmt. Ein Stadtrecht bestand aus mehreren Rechten. Das Marktrecht war meist das älteste. Später kamen zum Beispiel ein Gericht und das Recht zum Mauerbau dazu.
 - Link: [../?via=tutor#stadtgruendung-gesetz](../?via=tutor#stadtgruendung-gesetz)

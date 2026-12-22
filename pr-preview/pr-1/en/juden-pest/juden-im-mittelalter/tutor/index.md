@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,36 +45,42 @@ Describe how Jews lived in medieval towns and how they were excluded and persecu
 
 ### Jost meets Rachel
 
-Interactive: Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
+Interactive: Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
 
-**Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?**
+**Key question: Why do people in great fear look for someone to blame, and what happened to the Jews during the plague?**
 
-At the market Jost meets **Rachel** of the Meir family. She is an invented Jewish girl, twelve years old, her family trades in cloth. Jost asks her: Who do you obey? What are you allowed to do? She answers: Our community and the king's letter of protection. After this page you can describe how Jews lived in medieval towns and how they were excluded and persecuted.
+At the market Jost meets **Rachel** of the Meir family, an invented Jewish girl of twelve. Jost asks: Who do you obey? Rachel answers: our community and the king, because he protects us.
 
-Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river. Caption: The busy scene grows: now there is also the lane of the Jewish community. Representation (own drawing, invented figures). Labels: 1 Lane and house of the Meir family
+Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river. Caption: Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community (own drawing, invented figures). Labels: 1 Lane and house of the Meir family
 
 ### Protection, special law, violence
 
-In the Middle Ages Jews lived in many towns, often in a **community** of their own with a synagogue. There were Jewish merchants, craftspeople and farmers. Some gave credit, because Christians were not allowed to take interest. Craftspeople did not get into the Christian guilds. For themselves they could settle their own disputes.
+Jews lived in many towns, usually as a **community** of their own with a synagogue. It was allowed to settle disputes among members.
 
-The king put them under his **protection** for money. But a letter of protection could be withdrawn at any time. From the 12th century on the rights of the Jews became smaller. In 1236 the emperor declared them his servants of the chamber. That meant: protection of life and property, but less freedom and special taxes.
+Some were farmers, merchants or craftspeople. Because the guilds, associations of Christian craftspeople, did not admit them, many occupations were closed to Jews. So some lent money for **interest**: borrowers paid back more. The Church forbade Christians to do that, but they needed credit too.
 
-Again and again there were **pogroms**: in 1096 on the Rhine, in 1298 and from 1336 to 1339. From 1356 the protection lay with the prince-electors and soon with other princes. Jews were accused of invented deeds: that they killed children or desecrated the consecrated host. That was entirely invented. Emperor Frederick II opposed these legends. Many people were killed or driven out. The perpetrators were to blame, not the victims.
+As a small group with a different faith, Jews needed **protection**. Already the Carolingians, the family of Charlemagne, gave it for money. Still Jews were not safe, because the king could withdraw it.
+
+From the 12th century on Jews lost more and more rights. In 1236 the emperor declared them his **servants of the chamber** (chamber: his treasury): he protected their lives and property, but in return they had less freedom and paid special taxes. Because this protection brought money, princes wanted to earn from it too. From 1356 the prince-electors, who elected the king, were allowed to protect the Jews in their area and charge money for it, and soon other princes as well.
+
+Again and again there were **pogroms**. In 1096 crusaders, Christian fighters, set out to conquer Jerusalem. On the way many of them attacked Jewish communities on the Rhine. More pogroms followed in 1298 and from 1336 to 1339. The perpetrators were often driven by hatred of the other faith and by greed.
+
+Christians accused Jews of invented deeds: that they killed children (**ritual murder**) or desecrated the host, the consecrated bread of the Mass. Emperor Frederick II opposed such accusations. Still many Jews were killed or driven out. The perpetrators were to blame.
 
 - **Pogrom**: A violent attack on a group of people, often with murder and robbery.
 
-- **Letter of protection**: A document with which a ruler protected people in return for payment. He could withdraw it again.
+- **Letter of protection**: A document in which a ruler promised protection for money. He could withdraw it.
 
-**Source: a privilege of protection from 1090.** In the privilege of Worms the Salian kings (Henry IV) renewed the protection of the Jews in 1090 and put them under the royal chamber. **Retelling** (own text, not the original wording).
+**Source: a letter of protection from 1090.** With it, Emperor Henry IV renewed the protection of the Jews in Worms. He put them under his chamber, that is, his treasury and administration. **Retelling** (own text, not the original wording).
 
-Source card for the privilege of Worms of 1090:
+Who gave this letter, and why? Source card for the letter of protection of Worms of 1090:
 - Question | Answer
-- What? | A charter of protection for Jews
-- Who? | A Salian king, Henry IV
+- What? | A letter of protection for Jews
+- Who? | Emperor Henry IV of the Salian family
 - When? | 1090
-- For whom? | For Jews in the Empire
-- Why? | The king wanted to give protection. He also earned from it, because protection cost money.
-- Trace or message? | Trace: a legal charter, not written to tell a story
+- For whom? | For the Jews in Worms
+- Why? | The emperor wanted to protect the Jews. At the same time he earned from it, because they paid for the protection.
+- Trace or message? | Trace: a legal charter, written to settle something, not to tell a story
 
 ### Practise
 
@@ -86,29 +94,29 @@ Source card for the privilege of Worms of 1090:
 
 ### Exercise juden-begriffe
 
-- Task: Jost hears new words. Match each word to its meaning.
+- Task: Jost hears new words. What do they mean? Match each word to its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Letter of protection – Document that protected for money and could be withdrawn; Pogrom – Violent attack on a group; Servitude of the chamber – Protection by the emperor with less freedom and special taxes
-- Explanation: Protection cost money and took freedom. It did not always help against pogroms.
+- Solution: Letter of protection – Document that promised protection for money and could be withdrawn; Pogrom – Violent attack on a group; Servitude of the chamber – Protection by the emperor with less freedom and special taxes
+- Explanation: Protection cost money, and the servitude of the chamber took away freedom. Still, protection did not always help against pogroms.
 - Link: [../?via=tutor#juden-begriffe](../?via=tutor#juden-begriffe)
 
 ### Exercise juden-schutz
 
-- Task: How did the situation of the Jews in the Empire change? Put the steps in the right order.
+- Task: How did the situation of the Jews change in the Empire, which included Germany? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Kings put Jews under their protection for protection money, 2. Crusade pogroms hit Jewish communities on the Rhine, 3. The emperor declares the Jews servants of the chamber, 4. The rulers hand the protection of Jews to princes
-- Explanation: First there was protection for money (Carolingian age). Then came the pogroms of 1096, the servitude of the chamber in 1236 and the handing over of protection to the princes in the Golden Bull of 1356.
+- Solution: 1. Kings protect Jews who pay money for it, 2. Crusaders attack Jewish communities on the Rhine, 3. The emperor declares the Jews servants of the chamber, 4. Prince-electors may protect Jews for money
+- Explanation: Protection for money already existed under the Carolingians, the family of Charlemagne. The pogroms on the Rhine followed in 1096, the servitude of the chamber in 1236. From 1356 the Golden Bull, a law of the emperor, allowed the prince-electors to protect Jews for money.
 - Link: [../?via=tutor#juden-schutz](../?via=tutor#juden-schutz)
 
 ### Exercise juden-vorwurf
 
-- Task: A chronicle reports that Jews committed a ritual murder. How do you classify that?
+- Task: A chronicle, a report of events, claims that Jews committed a ritual murder. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ An invented accusation that Emperor Frederick II fought against – In Germany ritual murder accusations first appeared in 1234/35, for example in Fulda. They were legends.
-  - ✗ A crime that the Jewish communities had to answer for in court – There was no such deed. The accusation was the occasion for violence.
+  - ✗ A crime that the Jewish community had to answer for in court – There was no such deed. The accusation was the occasion for violence.
   - ✗ Probably a real deed, because a churchman wrote the report – A churchman too writes from his point of view and passes on rumours.
-- Solution: An invented accusation that Emperor Frederick II fought against
+  - ✓ An invented accusation that Emperor Frederick II spoke out against – In Germany ritual murder accusations first appeared in 1234/35, for example in Fulda. They were invented.
+- Solution: An invented accusation that Emperor Frederick II spoke out against
 - Explanation: Such accusations were invented. They served as an occasion for violence.
 - Link: [../?via=tutor#juden-vorwurf](../?via=tutor#juden-vorwurf)
 
@@ -117,5 +125,5 @@ Source card for the privilege of Worms of 1090:
 - Task: A letter of protection for Jews could be withdrawn by the ruler at any time.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Right. Protection cost money and was not secure.
+- Explanation: The statement is true. So the protection was not secure, although the Jews paid for it.
 - Link: [../?via=tutor#juden-ghetto](../?via=tutor#juden-ghetto)

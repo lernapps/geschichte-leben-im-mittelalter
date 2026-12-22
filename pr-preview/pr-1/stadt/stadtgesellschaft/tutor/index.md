@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,28 +45,38 @@ Die Gesellschaft einer mittelalterlichen Stadt beschreiben, mit Patriziern, Hand
 
 ### Jost wird Lehrling
 
-Jost hat einen Schmied gefunden, der ihn als **Lehrling** aufnimmt. Jetzt sieht er, wer in der Stadt wohnt: reiche Familien mit großen Häusern, Handwerker in ihren Werkstätten und Menschen, die kaum etwas haben. Nach dieser Seite kannst du die Gesellschaft einer Stadt beschreiben und sie mit der Lehnspyramide vergleichen. Du weißt schon: In der Stadt war man frei von der Grundherrschaft.
+Jost hat einen Schmied gefunden, der ihn als **Lehrling** aufnimmt, ihm also das Handwerk beibringt. Nun lernt Jost die Menschen in der Stadt kennen: reiche Familien in großen Häusern, Handwerker in ihren Werkstätten und viele, die kaum etwas besitzen.
+
+Wer als Bürger in der Stadt lebt, ist frei von der Grundherrschaft. Aber sind deshalb alle gleich? Nach dieser Seite kannst du die Gesellschaft einer Stadt beschreiben und sie mit der Lehnspyramide vergleichen.
 
 ### Patrizier, Zünfte und Unterschichten
 
-In vielen Städten bildeten drei Gruppen die Gesellschaft:
+In vielen Städten kann man drei große Gruppen unterscheiden.
 
-- **Patrizier**: reiche, alteingesessene Familien, oft Kaufleute. Sie besetzten häufig den Rat der Stadt.
-- **Handwerker in Zünften**: Meister mit eigener Werkstatt. Man lernte als Lehrling, arbeitete als Geselle und wurde Meister. Eine **Zunft** ist der Zusammenschluss von Handwerkern eines Berufs. Sie legte Preise, Löhne und die Qualität fest und sorgte zum Beispiel auch für Witwen.
-- **Unterschichten**: Gesellen, Knechte und Tagelöhner. Sie hatten wenig Besitz und kaum Mitsprache.
+**Patrizier** waren reiche, alteingesessene Familien, oft Kaufleute. Häufig saßen sie im Rat, der die Stadt leitete. Dort konnten sie so entscheiden, dass es ihrem Handel nützte.
 
-Auch Minderheiten lebten in der Stadt, zum Beispiel Juden. Von ihnen handelt Kapitel 5.
+**Handwerker in Zünften** waren Meister mit eigener Werkstatt. Eine **Zunft** ist der Zusammenschluss der Handwerker eines Berufs. Die Meister wollten von ihrer Arbeit leben können. Deshalb legte die Zunft Preise, Löhne und die Qualität der Waren fest. Sie half auch, wenn jemand in Not war, zum Beispiel den Witwen.
 
-Bild: Eine Pyramide aus drei Stufen. Oben steht 1 die Gruppe der Patrizier, darunter 2 die Handwerker in Zünften. Ganz unten steht 3 die breiteste Stufe mit den Unterschichten. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen. Bildunterschrift: Die Stadtpyramide. Sie zeigt grob, wer in der Stadt wie viel Macht hatte. Darstellung (eigene Zeichnung). Wie die Lehnspyramide vereinfacht sie. Beschriftungen: ▲ Wenige Menschen, 1 Patrizier, 2 Handwerker in Zünften, 3 Unterschichten: Gesellen, Knechte, Tagelöhner, ▼ Die meisten Menschen
+**Der Weg zum Meister** begann als Lehrling. Danach arbeitete man als Geselle, also als ausgebildeter Handwerker bei einem Meister. Nicht jeder Geselle wurde selbst Meister.
 
-Zwei Pyramiden im Vergleich:
-- Merkmal | Lehnspyramide | Stadtpyramide
-- Was bestimmt den Platz? | Geburt und Lehen | Besitz, Beruf und Familie
-- Wovon abhängig? | vom Lehnsherrn | von Stadtrecht und Zunft
+**Unterschichten** waren Gesellen, Knechte und Tagelöhner, die nur für einzelne Tage Arbeit bekamen. Sie besaßen wenig und durften kaum mitreden.
 
-- **Zunft**: Der Zusammenschluss von Handwerkern eines Berufs. Sie regelte Preise, Löhne und die Qualität der Waren.
+**Minderheiten** lebten ebenfalls in der Stadt, zum Beispiel Juden. Von ihnen handelt das Kapitel „Juden in der Stadt und die Pest“.
 
-- **Patrizier**: Ein Mitglied einer reichen, alteingesessenen Familie in der Stadt, die oft im Rat saß.
+Wer hatte wie viel Macht? Das zeigt die Pyramide.
+
+Bild: Eine Pyramide aus drei Stufen. Oben steht 1 die Gruppe der Patrizier, darunter 2 die Handwerker in Zünften. Ganz unten steht 3 die breiteste Stufe mit den Unterschichten. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen. Bildunterschrift: Die Stadtpyramide zeigt grob, wer in der Stadt wie viel Macht hatte. Sie vereinfacht, wie es auch die Lehnspyramide tut. Eigene Zeichnung. Beschriftungen: ▲ Wenige Menschen, 1 Patrizier, 2 Handwerker in Zünften, 3 Unterschichten: Gesellen, Knechte, Tagelöhner, ▼ Die meisten Menschen
+
+Du kennst die Lehnspyramide: Wer oben stand, gab Land als Lehen weiter, und wer es bekam, schuldete dafür Treue und Dienste.
+
+Wovon hing der Platz eines Menschen in den beiden Pyramiden ab?:
+- Frage | Lehnspyramide | Stadtpyramide
+- Wovon hing der Platz ab? | von Geburt und Lehen | von Besitz, Beruf und Familie
+- Wem oder was musste man folgen? | dem Lehnsherrn, der das Land gab | dem Stadtrecht und den Regeln der Zunft
+
+- **Zunft**: Der Zusammenschluss der Handwerker eines Berufs. Er regelte Preise, Löhne und die Qualität der Waren.
+
+- **Patrizier**: Ein Mitglied einer reichen Familie, die schon lange in der Stadt lebte und oft im Rat saß.
 
 ### Üben
 
@@ -78,41 +90,41 @@ Zwei Pyramiden im Vergleich:
 
 ### Aufgabe stadtgesellschaft-pyramide
 
-- Aufgabe: Das Bild zeigt die Stufen der Stadtpyramide. Ordne jeder Stufe die richtige Gruppe zu.
+- Aufgabe: Jost trifft diese Leute. Zu welcher Gruppe der Stadt gehört jede Person?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Patrizier; 2 – Handwerker in Zünften; 3 – Unterschichten
-- Erklärung: Oben stehen wenige reiche Familien, in der Mitte die Handwerker in Zünften, unten die vielen Menschen mit wenig Besitz. Ritter gehörten zur Lehnspyramide.
+- Lösung: Eine Kaufmannsfamilie, seit Generationen reich, sitzt im Rat – Patrizier; Eine Bäckerin führt als Meisterin ihre eigene Werkstatt – Handwerker in Zünften; Ein Mann trägt heute Säcke, morgen hat er vielleicht keine Arbeit – Unterschichten
+- Erklärung: Die reiche Familie im Rat zählt zu den Patriziern, die Meisterin zu den Handwerkern in Zünften. Wer nur tageweise Arbeit hat, gehört zu den Unterschichten. Ritter gehören in die Lehnspyramide.
 - Link: [../?via=tutor#stadtgesellschaft-pyramide](../?via=tutor#stadtgesellschaft-pyramide)
 
 ### Aufgabe stadtgesellschaft-weg
 
-- Aufgabe: Josts Weg im Handwerk: Bringe die Stufen in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Er lernt als Lehrling beim Schmied, 2. Er arbeitet als Geselle in einer Werkstatt, 3. Er wird Meister mit eigener Werkstatt
-- Erklärung: Auf den Lehrling folgt der Geselle, auf den Gesellen der Meister. Nur Meister waren Vollmitglieder der Zunft.
+- Aufgabe: Jost wundert sich über manches in der Stadt. Ordne jeder Beobachtung ihren Grund zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Die reichen Familien wollen unbedingt im Rat sitzen – Dort können sie so entscheiden, dass es ihrem Handel nützt; In allen Bäckereien gelten dieselben Preise – Die Zunft legt sie fest, damit die Meister davon leben können; Ein ausgebildeter Schmied darf kaum mitreden – Er ist Geselle und hat keine eigene Werkstatt
+- Erklärung: In der Stadt zählten Besitz und Beruf. Reiche Familien saßen oft im Rat, Meister ordneten ihr Handwerk in der Zunft, Gesellen hatten wenig zu sagen.
 - Link: [../?via=tutor#stadtgesellschaft-weg](../?via=tutor#stadtgesellschaft-weg)
 
 ### Aufgabe stadtgesellschaft-zunft
 
-- Aufgabe: Was regelte eine Zunft? Wähle alle richtigen Aufgaben.
+- Aufgabe: Welche Aufgaben hatte eine Zunft? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Qualität der Waren – Die Zunft schrieb Methoden vor, um die Qualität zu sichern.
-  - ✓ Preise und Löhne – Die Zunft verhinderte Preiskämpfe.
-  - ✗ Das Recht, eine Stadt zu gründen – Das verlieh der Stadtherr.
-  - ✓ Hilfe für Witwen von Handwerkern – Die Zunft sorgte auch sozial für ihre Mitglieder.
+  - ✓ Die Qualität der Waren – Die Zunft schrieb vor, wie gearbeitet wurde, damit die Waren gut waren.
+  - ✓ Preise und Löhne – Die Zunft legte Preise und Löhne fest, damit kein Meister den anderen unterbot.
+  - ✗ Das Stadtgericht und die Bauten der Stadt – Darum kümmerte sich der Rat, der die ganze Stadt leitete.
+  - ✓ Hilfe für Witwen von Handwerkern – Die Zunft half ihren Mitgliedern und deren Familien in der Not.
 - Lösung: Die Qualität der Waren; Preise und Löhne; Hilfe für Witwen von Handwerkern
-- Erklärung: Die Zunft ordnete Arbeit, Einkommen und Hilfe in der Not für ihre Mitglieder.
+- Erklärung: Die Zunft regelte für ihre Mitglieder die Arbeit und das Einkommen und half in der Not.
 - Link: [../?via=tutor#stadtgesellschaft-zunft](../?via=tutor#stadtgesellschaft-zunft)
 
 ### Aufgabe stadtgesellschaft-vergleich
 
-- Aufgabe: Jost vergleicht Lehnspyramide und Stadtpyramide. Was stimmt?
+- Aufgabe: Jost vergleicht die Lehnspyramide mit der Stadtpyramide. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In der Stadt waren alle Menschen gleich viel wert und hatten dieselben Rechte. – Auch die Stadtpyramide hat Stufen mit verschiedener Macht.
-  - ✗ In der Stadt gab es keine Reichen, nur Handwerker. – Die Patrizier waren reiche Familien.
-  - ✓ In der Stadt hing der Platz stärker von Beruf und Besitz ab, nicht von einem Lehnsherrn. – Darum konnte ein Handwerker Meister werden, auch ohne Lehen.
-- Lösung: In der Stadt hing der Platz stärker von Beruf und Besitz ab, nicht von einem Lehnsherrn.
-- Erklärung: Beide Pyramiden zeigen Ungleichheit. Die Grundlage ist verschieden: dort Lehen, hier Besitz und Beruf.
+  - ✗ In der Stadt entschied wie auf dem Land allein die Geburt über den Platz. – In der Stadt zählten auch Besitz und Beruf.
+  - ✗ In der Stadt hatten die Handwerker genauso viel Macht wie die Patrizier. – Ganz oben standen die Patrizier. Sie hatten meist mehr Macht als die Handwerker.
+  - ✓ In der Stadt zählten vor allem Besitz und Beruf, nicht ein Lehen vom Herrn. – Ein Handwerker brauchte kein Lehen, um Meister zu werden und eine Werkstatt zu führen.
+- Lösung: In der Stadt zählten vor allem Besitz und Beruf, nicht ein Lehen vom Herrn.
+- Erklärung: Beide Pyramiden zeigen, dass die Menschen nicht gleich waren. Verschieden ist, worauf die Ordnung beruhte: auf dem Land auf dem Lehen, in der Stadt auf Besitz und Beruf.
 - Link: [../?via=tutor#stadtgesellschaft-vergleich](../?via=tutor#stadtgesellschaft-vergleich)

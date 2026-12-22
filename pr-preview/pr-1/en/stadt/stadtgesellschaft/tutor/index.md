@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,28 +45,38 @@ Describe the society of a medieval town, with patricians, craftspeople in guilds
 
 ### Jost becomes an apprentice
 
-Jost has found a smith who takes him in as an **apprentice**. Now he sees who lives in the town: rich families with big houses, craftspeople in their workshops and people who hardly have anything. After this page you can describe the society of a town and compare it with the feudal pyramid. You already know: in the town you were free from manorialism.
+Jost has found a smith who takes him in as an **apprentice**, that is, teaches him the craft. Now Jost gets to know the people in the town: rich families in big houses, craftspeople in their workshops and many who own hardly anything.
+
+Whoever lives in the town as a burgher is free from manorialism. But does that make everyone equal? After this page you can describe the society of a town and compare it with the feudal pyramid.
 
 ### Patricians, guilds and lower classes
 
-In many towns three groups made up society:
+In many towns you can tell three large groups apart.
 
-- **Patricians**: rich, long-established families, often merchants. They often filled the council of the town.
-- **Craftspeople in guilds**: masters with a workshop of their own. You learned as an apprentice, worked as a journeyman and became a master. A **guild** is the union of craftspeople of one trade. It fixed prices, wages and quality and also took care of widows, for example.
-- **Lower classes**: journeymen, farmhands and day labourers. They had little property and hardly any say.
+**Patricians** were rich, long-established families, often merchants. They often sat on the council that led the town. There they could make decisions that helped their trade.
 
-Minorities also lived in the town, for example Jews. Chapter 5 is about them.
+**Craftspeople in guilds** were masters with a workshop of their own. A **guild** is the union of the craftspeople of one trade. The masters wanted to be able to live from their work. So the guild fixed prices, wages and the quality of goods. It also helped when someone was in need, for example widows.
 
-Picture: A pyramid of three layers. At the top is 1 the group of patricians, below it 2 the craftspeople in guilds. At the very bottom is 3 the widest layer with the lower classes. Above the tip is the margin mark for a few people, below the base the margin mark for most people. Caption: The town pyramid. It shows roughly who had how much power in the town. Representation (own drawing). Like the feudal pyramid it simplifies. Labels: ▲ A few people, 1 Patricians, 2 Craftspeople in guilds, 3 Lower classes: journeymen, farmhands, day labourers, ▼ Most people
+**The way to becoming a master** began as an apprentice. After that you worked as a journeyman, that is, a trained craftsperson working for a master. Not every journeyman became a master.
 
-Two pyramids compared:
-- Feature | Feudal pyramid | Town pyramid
-- What decides the place? | Birth and fief | Property, trade and family
-- Dependent on what? | on the lord | on town charter and guild
+**The lower classes** were journeymen, farmhands and day labourers, who got work only for single days. They owned little and had hardly any say.
+
+**Minorities** lived in the town too, for example Jews. The chapter “Jews in the town and the plague” is about them.
+
+Who had how much power? The pyramid shows this.
+
+Picture: A pyramid of three layers. At the top is 1 the group of patricians, below it 2 the craftspeople in guilds. At the very bottom is 3 the widest layer with the lower classes. Above the tip is the margin mark for a few people, below the base the margin mark for most people. Caption: The town pyramid shows roughly who had how much power in the town. It simplifies, just as the feudal pyramid does. Own drawing. Labels: ▲ A few people, 1 Patricians, 2 Craftspeople in guilds, 3 Lower classes: journeymen, farmhands, day labourers, ▼ Most people
+
+You know the feudal pyramid: those at the top passed on land as a fief, and whoever received it owed loyalty and service in return.
+
+What did a person's place in the two pyramids depend on?:
+- Question | Feudal pyramid | Town pyramid
+- What did the place depend on? | on birth and fief | on property, trade and family
+- Whom or what did you have to obey? | the lord who gave the land | the town charter and the rules of the guild
 
 - **Guild**: The union of craftspeople of one trade. It regulated prices, wages and the quality of goods.
 
-- **Patrician**: A member of a rich, long-established family in the town that often sat on the council.
+- **Patrician**: A member of a rich family that had lived in the town for a long time and often sat on the council.
 
 ### Practise
 
@@ -78,31 +90,31 @@ Two pyramids compared:
 
 ### Exercise stadtgesellschaft-pyramide
 
-- Task: The picture shows the layers of the town pyramid. Match each layer to the right group.
+- Task: Jost meets these people. Which group of the town does each person belong to?
 - Answer format: match each item on the left with one on the right
-- Solution: 1 – Patricians; 2 – Craftspeople in guilds; 3 – Lower classes
-- Explanation: At the top stand a few rich families, in the middle the craftspeople in guilds, at the bottom the many people with little property. Knights belonged to the feudal pyramid.
+- Solution: A merchant family, rich for generations, sits on the council – Patricians; A baker runs her own workshop as a master – Craftspeople in guilds; A man carries sacks today, tomorrow he may have no work – Lower classes
+- Explanation: The rich family on the council belongs to the patricians, the master to the craftspeople in guilds. Someone with work only by the day belongs to the lower classes. Knights belong in the feudal pyramid.
 - Link: [../?via=tutor#stadtgesellschaft-pyramide](../?via=tutor#stadtgesellschaft-pyramide)
 
 ### Exercise stadtgesellschaft-weg
 
-- Task: Jost's way in the craft: put the stages in the right order.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. He learns as an apprentice with the smith, 2. He works as a journeyman in a workshop, 3. He becomes a master with a workshop of his own
-- Explanation: After the apprentice comes the journeyman, after the journeyman the master. Only masters were full members of the guild.
+- Task: Some things in the town puzzle Jost. Match each observation to its reason.
+- Answer format: match each item on the left with one on the right
+- Solution: The rich families are keen to sit on the council – There they can make decisions that help their trade; All bakeries charge the same prices – The guild fixes them so that the masters can make a living; A trained smith has hardly any say – He is a journeyman and has no workshop of his own
+- Explanation: In the town property and trade counted. Rich families often sat on the council, masters ran their craft through the guild, journeymen had little say.
 - Link: [../?via=tutor#stadtgesellschaft-weg](../?via=tutor#stadtgesellschaft-weg)
 
 ### Exercise stadtgesellschaft-zunft
 
-- Task: What did a guild regulate? Choose all the right tasks.
+- Task: What tasks did a guild have? Choose all the right ones.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The quality of the goods – The guild prescribed methods to secure quality.
-  - ✓ Prices and wages – The guild prevented price wars.
-  - ✗ The right to found a town – The town lord gave that.
-  - ✓ Help for widows of craftspeople – The guild also cared socially for its members.
+  - ✓ The quality of the goods – The guild laid down how work was done so that the goods were good.
+  - ✓ Prices and wages – The guild fixed prices and wages so that no master undercut another.
+  - ✗ The town court and the town's buildings – That was the business of the council, which led the whole town.
+  - ✓ Help for widows of craftspeople – The guild helped its members and their families in times of need.
 - Solution: The quality of the goods; Prices and wages; Help for widows of craftspeople
-- Explanation: The guild ordered work, income and help in need for its members.
+- Explanation: The guild regulated work and income for its members and helped in times of need.
 - Link: [../?via=tutor#stadtgesellschaft-zunft](../?via=tutor#stadtgesellschaft-zunft)
 
 ### Exercise stadtgesellschaft-vergleich
@@ -110,9 +122,9 @@ Two pyramids compared:
 - Task: Jost compares the feudal pyramid and the town pyramid. What is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ In the town all people were worth the same and had the same rights. – The town pyramid also has layers with different power.
-  - ✗ In the town there were no rich people, only craftspeople. – The patricians were rich families.
-  - ✓ In the town the place depended more on trade and property, not on a lord. – That is why a craftsman could become a master, even without a fief.
-- Solution: In the town the place depended more on trade and property, not on a lord.
-- Explanation: Both pyramids show inequality. The basis differs: there fief, here property and trade.
+  - ✗ In the town, as in the countryside, birth alone decided a person's place. – In the town property and trade counted too.
+  - ✗ In the town the craftspeople had just as much power as the patricians. – The patricians stood at the very top. They usually had more power than the craftspeople.
+  - ✓ In the town what counted was mainly property and trade, not a fief from a lord. – A craftsperson needed no fief to become a master and run a workshop.
+- Solution: In the town what counted was mainly property and trade, not a fief from a lord.
+- Explanation: Both pyramids show that people were not equal. What differs is the basis of the order: in the countryside the fief, in the town property and trade.
 - Link: [../?via=tutor#stadtgesellschaft-vergleich](../?via=tutor#stadtgesellschaft-vergleich)

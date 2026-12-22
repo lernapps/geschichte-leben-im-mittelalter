@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,32 +45,38 @@ Explain how merchants did long-distance trade in the Middle Ages and how towns a
 
 ### Berthold loads his ship
 
-Interactive: Timeline: this explainer lies in the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
+Interactive: Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500).
 
 **Key question: How did goods from far away reach the town, and what did trade bring to people?**
 
-**Berthold** is an invented merchant. He loads furs and wax onto his ship and wants to sail west. Alone that is dangerous. After this page you can explain how merchants did long-distance trade in the Middle Ages and how towns allied in the **Hanseatic League**. You already know the town: merchants belonged to the rich families.
+**Berthold** is an invented merchant. As you already know, merchants in the town belonged to the rich families. Berthold loads furs and wax onto his ship. He wants to sail west with them because he can sell the goods well there. But the journey is dangerous if he goes alone: pirates can attack the ship.
 
-Picture: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page. Caption: Hanseatic trade on a schematic map (not to scale). The solid line is the Hanseatic route. Representation (own drawing). Labels: 1 Novgorod: furs, wax, timber and grain, 2 Lübeck: important port town on the Baltic Sea, 3 Bruges and London: cloth and wine
+After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? The map shows you.
+
+Picture: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page. Caption: The trade of the Hanse on a simplified map (not to scale). The solid line shows the route of the Hanse. You will get to know the other lines on the next page. Own drawing. Labels: 1 Novgorod: furs, wax, timber and grain, 2 Lübeck: important port town on the Baltic Sea, 3 Bruges and London: cloth and wine
 
 ### Safely across the sea together
 
-The **Hanseatic League** arose in the 12th century from communities of merchants on the North and Baltic Seas. They wanted to cross the sea safely and to represent their interests abroad. Lübeck, founded in 1143 as the first German Baltic town, was important. Trade worked like this: from northern Russia came grain, timber, wax, hides and furs. From western Europe came finished goods such as cloth and wine. The **cog**, a trading ship, became the symbol of the Hanse.
+Robbers lay in wait at sea and on the country roads. Also, a single merchant had little influence in foreign towns. So in the 12th century merchants on the North and Baltic Seas joined into communities. They wanted to cross the sea safely and to stand up for their interests abroad together. This is how the **Hanseatic League**, or **Hanse**, began.
 
-Later, at the latest in the middle of the 14th century, the **towns** also joined together and met at Hanseatic diets. At times up to nearly 300 towns belonged to it, depending on the count. But the Hanse was not a state. Its towns stayed under their own lords.
+Lübeck was an important town. It was founded in 1143 as the first German town on the Baltic Sea. From Novgorod in northern Russia came grain, timber, wax, hides and furs. From western Europe came finished goods such as cloth (woollen fabric) and wine. A typical ship for this trade was the **cog**. It became the sign of the Hanse.
 
-- **Hanseatic League**: A union of merchants and later of towns in northern Europe that wanted to secure trade and the crossing.
+The **towns** lived from trade too. So later they also joined together, at the latest in the middle of the 14th century. Their representatives met at **Hanseatic diets** (meetings of the towns) and agreed on what to do. At times nearly 300 towns belonged to it, depending on how you count. Still, the Hanse was not a state: each town stayed under its own lord.
 
-Picture: Portrait of a bearded man with a black cap and black robe who sits at a red table holding a letter. A green curtain hangs on the left. Caption: Picture source: the Hanseatic merchant Derick Berck of Cologne, painting by Hans Holbein the Younger, 1536. He lived in the Steelyard in London, the house of the Hanse in London. The picture is younger than the height of the Hanse.
+- **Hanseatic League**: A union of merchants and later of towns in northern Europe. It was meant to make trade and travel by sea safer.
 
-Source card for the portrait of Derick Berck:
+How did a rich merchant of the Hanse have himself shown? The following painting shows you.
+
+Picture: Portrait of a bearded man with a black cap and black robe who sits at a red table holding a letter. A green curtain hangs on the left. Caption: Picture source: the Hanseatic merchant Derick Berck of Cologne, painting by Hans Holbein the Younger, 1536. Berck lived in the Steelyard, the base of the Hanse in London. The picture was painted only after the great age of the Hanse was over.
+
+Who painted the picture, when and why? Source card for the portrait of Derick Berck:
 - Question | Answer
 - What? | A painted portrait of a merchant with a letter
 - Who? | Hans Holbein the Younger, painter
 - When? | 1536
-- For whom? | We do not know this for sure from our sources.
-- Why? | The picture shows a merchant who has letters and business. That is an interpretation.
-- Trace or message? | Message: painted on purpose, to show him
+- For whom? | We do not know this for sure.
+- Why? | It was probably meant to show Berck as a merchant who gets letters and does business. That is an interpretation.
+- Trace or message? | Message: painted on purpose, so that others see Berck this way
 
 ### Practise
 
@@ -84,10 +92,10 @@ Source card for the portrait of Derick Berck:
 
 ### Exercise hanse-waren
 
-- Task: Berthold sorts his cargo. Match where the goods came from or what they stood for.
+- Task: Berthold sorts his cargo and looks at his ship. What belongs together? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: Wax and furs – Goods from northern Russia; Cloth and wine – Goods from western Europe; Cog – Ship that became the symbol of the Hanse
-- Explanation: From the east came raw materials, from the west finished goods. The cog connected the towns.
+- Solution: Wax and furs – Goods from northern Russia; Cloth and wine – Goods from western Europe; Cog – Ship that became the sign of the Hanse
+- Explanation: From the east came mainly raw materials (goods not yet processed), from the west finished goods. Cogs carried them across the sea.
 - Link: [../?via=tutor#hanse-waren](../?via=tutor#hanse-waren)
 
 ### Exercise hanse-was
@@ -95,19 +103,19 @@ Source card for the portrait of Derick Berck:
 - Task: What was the Hanseatic League?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A union of knights and princes for war against Denmark – Knights and princes were not the members of the Hanse. It was not a war league but a trade league.
-  - ✓ A union of merchants and towns for trade – The Hanse joined merchants and towns on the North and Baltic Seas. They wanted to trade safely across the sea.
-  - ✗ A union of bishops and monasteries for mission in the north – The Hanse traded in goods. Bishops and monasteries were not among its founders.
+  - ✗ A union of knights and princes for war against Denmark – Knights and princes were not the members of the Hanse. It was above all a league for trade.
+  - ✗ A union of bishops and monasteries for mission in the north – The Hanse wanted to trade goods safely, not to spread the faith. Bishops and monasteries had not founded it.
+  - ✓ A union of merchants and towns for trade – Merchants and towns on the North and Baltic Seas joined together because they wanted to trade safely.
 - Solution: A union of merchants and towns for trade
-- Explanation: The Hanse joined merchants and towns without being a state.
+- Explanation: The Hanse joined merchants and towns, but it was not a state.
 - Link: [../?via=tutor#hanse-was](../?via=tutor#hanse-was)
 
 ### Exercise hanse-entwicklung
 
 - Task: How did the Hanse develop? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Lübeck is founded as the first German Baltic town, 2. Merchants join together as a merchants' Hanse, 3. The towns meet at joint Hanseatic diets
-- Explanation: Lübeck was founded in 1143. The merchants' Hanse arose in the 12th century. Joint Hanseatic diets of the towns existed at the latest in the middle of the 14th century.
+- Solution: 1. Merchants travel alone and are in great danger, 2. Merchants join together in communities, 3. The towns meet at joint Hanseatic diets
+- Explanation: Because it was dangerous to travel alone, merchants joined together in the 12th century. Only later, at the latest in the middle of the 14th century, did the towns also meet at Hanseatic diets.
 - Link: [../?via=tutor#hanse-entwicklung](../?via=tutor#hanse-entwicklung)
 
 ### Exercise hanse-ladung
@@ -115,12 +123,12 @@ Source card for the portrait of Derick Berck:
 - Task: What was part of the trade of the Hanse? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Cloth and wine from the west to the east – Those were finished goods from western Europe.
-  - ✗ Silk from China directly to Lübeck – Silk came over the Silk Road, not with Hanseatic trade.
-  - ✓ Furs and wax from the east to the west – Those were raw materials from northern Russia.
-  - ✗ Gold from Timbuktu on cogs – Gold from West Africa went through the Sahara. The next page is about that.
+  - ✓ Cloth and wine from the west to the east – Cloth and wine were finished goods from western Europe.
+  - ✗ Silk from China directly to Lübeck – The ships of the Hanse did not sail to China. Silk came to Europe by other routes.
+  - ✓ Furs and wax from the east to the west – Furs and wax were raw materials from northern Russia.
+  - ✗ Gold from Africa on cogs – The cogs of the Hanse sailed mainly on the North and Baltic Seas, not to Africa. The next page is about gold from Africa.
 - Solution: Cloth and wine from the west to the east; Furs and wax from the east to the west
-- Explanation: Hanseatic trade joined northern Russia, the Baltic Sea and western Europe.
+- Explanation: The trade of the Hanse joined northern Russia, the Baltic Sea and western Europe.
 - Link: [../?via=tutor#hanse-ladung](../?via=tutor#hanse-ladung)
 
 ### Exercise hanse-staat
@@ -128,5 +136,5 @@ Source card for the portrait of Derick Berck:
 - Task: At Hanseatic diets representatives of the towns met to agree on things.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Right. The Hanse was not a state. The towns agreed at Hanseatic diets and stayed under their lords.
+- Explanation: Right. Because the Hanse was not a state, the towns had to agree among themselves. Each one stayed under its own lord.
 - Link: [../?via=tutor#hanse-staat](../?via=tutor#hanse-staat)

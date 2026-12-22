@@ -77,7 +77,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe staendegesellschaft-zuordnen der Seite „Mittelalterliche Ständegesellschaft“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe staendegesellschaft-anwenden der Seite „Mittelalterliche Ständegesellschaft“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe lehnswesen-pyramide der Seite „Lehnswesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe lehnswesen-personen der Seite „Lehnswesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe lehnswesen-gegenleistung der Seite „Lehnswesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe ritter-ausbildung der Seite „Ritter und Burg“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe ritter-dauer der Seite „Ritter und Burg“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe ritter-gruende der Seite „Ritter und Burg“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

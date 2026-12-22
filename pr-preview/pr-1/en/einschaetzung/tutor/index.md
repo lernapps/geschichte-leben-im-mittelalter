@@ -77,10 +77,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - A1: exercise staendegesellschaft-zuordnen of the page “The three medieval estates” (always the same task, on its page too: right may be remembered)
 - A2: exercise staendegesellschaft-anwenden of the page “The three medieval estates” (always the same task, on its page too: right may be remembered)
-- A3: exercise lehnswesen-pyramide of the page “Feudalism” (always the same task, on its page too: right may be remembered)
+- A3: exercise lehnswesen-personen of the page “Feudalism” (always the same task, on its page too: right may be remembered)
 - A4: exercise lehnswesen-gegenleistung of the page “Feudalism” (always the same task, on its page too: right may be remembered)
 - A5: exercise ritter-ausbildung of the page “Knights and castles” (always the same task, on its page too: right may be remembered)
-- A6: exercise ritter-dauer of the page “Knights and castles” (always the same task, on its page too: right may be remembered)
+- A6: exercise ritter-gruende of the page “Knights and castles” (always the same task, on its page too: right may be remembered)
 - A7: exercise grundherrschaft-brache of the page “Manorialism” (always the same task, on its page too: right may be remembered)
 - A8: exercise grundherrschaft-pflichten of the page “Manorialism” (always the same task, on its page too: right may be remembered)
 - A9: exercise kloster-raeume of the page “Medieval monastic life” (always the same task, on its page too: right may be remembered)

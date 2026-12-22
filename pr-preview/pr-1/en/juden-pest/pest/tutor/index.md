@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,36 +45,42 @@ Explain how the plague hit people in Europe in the 14th century and why they loo
 
 ### The town falls silent
 
-In Jost's town more and more people die. Nobody knows why. Jost sees coffins being carried. The picture below shows people burying plague victims. That can feel sad. He wonders: Who is to blame? After this page you can explain how the **plague** hit people in Europe in the 14th century and why they looked for **scapegoats**.
+In Jost's town more and more people die, and nobody knows why. Jost sees men with coffins. He wonders: Who is to blame?
 
-Picture: Medieval manuscript illumination. Many men carry coffins and lay them in graves. At the bottom right a man digs in the ground. Caption: Picture source: people in Tournai bury plague victims. Manuscript illumination for the chronicle of Gilles li Muisis, about 1353.
+How did the **plague**, an infectious disease, hit Europe? Why did many look for **scapegoats**, innocent people to blame?
 
-Source card for the picture from Tournai:
+Picture: Medieval manuscript illumination. Many men carry coffins and lay them in graves. At the bottom right a man digs in the ground. Caption: Picture source: people in Tournai bury plague victims. The picture can make you sad. Manuscript illumination for the chronicle of Gilles li Muisis, about 1353.
+
+Who painted the picture, and what for? Source card for the picture from Tournai:
 - Question | Answer
-- What? | A manuscript illumination of the burial of plague victims
+- What? | A manuscript illumination: a painted picture in a book, showing the burial of plague victims
 - Who? | Pierart dou Tielt, painter, for the chronicle of Abbot Gilles li Muisis
 - When? | about 1353
 - For whom? | For readers of the chronicle
-- Why? | The chronicle recorded what happened in the town. That is an interpretation.
+- Why? | The chronicle was meant to record what happened in the town. It shows it the way its makers understood it.
 - Trace or message? | Message: painted on purpose, to record what happened
 
 ### From the plague to blaming
 
-The plague, also called the **Black Death**, came to Europe from 1346 to 1353. It first appeared in Central Asia and reached Europe along the trade routes. In 1347 a ship with plague dead reached Messina. From there the disease spread by sea and land routes. Estimates say that a third and more of the people in Europe died. For today's Germany one estimate gives about one in ten, other estimates are higher.
+The plague, also called the **Black Death**, first appeared in Central Asia. It reached Europe along the trade routes and raged there from 1346 to 1353. In 1347 a ship with plague dead reached the Italian port of Messina. From there it spread by sea and land. According to estimates at least a third of the people in Europe died. For today's Germany one estimate gives about one in ten, others give more.
 
-People did not know the cause. Many saw the plague as a punishment from God. Others looked for someone to blame and accused the **Jews** of poisoning wells. Between 1348 and 1351 there were pogroms in many towns. Some happened before the plague reached the place. In many towns burghers and guilds were the perpetrators. King Charles IV promised impunity, Duke Albert II of Austria protected Jews in his area. A **scapegoat** is someone who is blamed although he is not guilty.
+People did not know the cause and were very afraid. Many thought the plague was a punishment from God. Others looked for someone to blame and claimed that the **Jews** had poisoned the wells. That was false. Jews were tortured until they “confessed” it.
 
-- **Scapegoat**: Someone who is blamed for something although he is not guilty.
+From 1348 to 1351 there were pogroms in many towns. Burghers and guilds were often the perpetrators. Many were driven by fear, some also wanted to get rid of their debts or get hold of the Jews' property. Some pogroms even happened before the plague had reached the place.
 
-**Source: the pope warns.** Pope Clement VI forbade executing Jews without a trial. **Retelling** (own text, not the original wording): he said that Jews also died of the plague, and that places without Jews were also hit. **Account:** his warning helped only in Avignon.
+The rulers acted differently. King Charles IV needed money. For it he handed his rights over the Jews to towns such as Frankfurt. He also promised not to punish the towns if Jews were killed there. Duke Albert II of Austria, however, protected the Jews in his area.
 
-Source card for the pope's warning:
+- **Scapegoat**: Someone who is blamed without being guilty.
+
+**Source: the pope warns.** Pope Clement VI wanted to stop the violence and forbade executing Jews without a trial. **Retelling** (own text, not the original wording): he said that Jews also died of the plague, and that places without Jews were also hit. However, the warning helped only in Avignon, where the pope lived at the time.
+
+Whom did the pope address, and what did he want? Source card for the pope's warning:
 - Question | Answer
 - What? | A warning against violence against Jews
 - Who? | Pope Clement VI
 - When? | in the years of the plague pogroms, 1348 to 1351
 - For whom? | For the Christians in the towns
-- Why? | The pope wanted to prevent spontaneous violence.
+- Why? | The pope wanted to prevent people from using violence without a court.
 - Trace or message? | Message: written on purpose, to convince
 
 ### Practise
@@ -87,15 +95,17 @@ Source card for the pope's warning:
 
 ### Back to the key question
 
-**Key question: How does fear look for someone to blame, and what happened to the Jews in the plague?** Jost has experienced the lane of the Jewish community and the plague. What became of Rachel's family we do not know, because she is invented. Many real communities were wiped out. What is your answer, and how do you support it?
+**Key question: Why do people in great fear look for someone to blame, and what happened to the Jews during the plague?** What became of Rachel's invented family we do not know. Many real communities were wiped out. What is your answer, and how do you support it?
 
 - Exercise `urteil-pest-belege` (below)
 
 - Exercise `urteil-pest-art` (below)
 
+- Exercise `pest-lage` (below)
+
 ### And today?
 
-Today, too, people look for someone to blame in crises. That is how you recognise a scapegoat: a group is held responsible for something that it could not have caused. You can check whether an accusation is true.
+Today, too, people look for someone to blame in crises, because a simple explanation is reassuring. So you should check whether an accusation is true.
 
 - Exercise `heute-sundenbock` (below)
 
@@ -103,19 +113,19 @@ Today, too, people look for someone to blame in crises. That is how you recognis
 
 - Task: How did the plague come to Europe? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The disease first appears in Central Asia, 2. It reaches the Mediterranean region along trade routes, 3. A ship with plague dead reaches Messina, 4. The disease spreads by sea and land routes across Europe
-- Explanation: The plague followed the trade routes. That recalls the Silk Road. In 1347 it reached Messina, then all of Europe.
+- Solution: 1. The plague first appears in Central Asia, 2. It reaches the Mediterranean region along trade routes, 3. A ship with plague dead reaches Messina, 4. The plague spreads through Europe by water and by land
+- Explanation: The plague travelled along the trade routes, also along the Silk Road. In 1347 it reached Messina, then all of Europe.
 - Link: [../?via=tutor#pest-weg](../?via=tutor#pest-weg)
 
 ### Exercise pest-zehntel
 
-- Task: One estimate says: in the area of today's Germany one in ten of the inhabitants died of the plague. Calculate with this estimate. How many would that be for 8000 inhabitants? Towns were hit very differently.
+- Task: Take the estimate for the whole of Europe from the text. How many would then have died at least in a town of 9000 people? Towns were hit very differently.
 - Answer format: type a number (people)
-- Solution: 800 people
-- Explanation: A tenth of 8000 is 800 people.
+- Solution: 3,000 people
+- Explanation: A third of 9000 is 3000 people.
 - Typical mistakes and what the app says:
-  - 80: That would be only one in a hundred. One in ten is ten out of a hundred.
-  - 7200: That is the survivors. The question asks for the dead.
+  - 900: That is one in ten, an estimate for today's Germany.
+  - 6000: That is the survivors. The question asks for the dead.
 - Link: [../?via=tutor#pest-zehntel](../?via=tutor#pest-zehntel)
 
 ### Exercise pest-brunnen
@@ -124,31 +134,31 @@ Today, too, people look for someone to blame in crises. That is how you recognis
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The Jews themselves were spared by the plague, their neighbours were not. – Jews also died of the plague.
-  - ✓ Some pogroms came before the plague, and places without Jews also fell ill. – That shows that the plague did not come from the Jews.
-  - ✗ Courts found clear proofs that were checked later. – Confessions were forced by torture and prove nothing.
-- Solution: Some pogroms came before the plague, and places without Jews also fell ill.
-- Explanation: The accusations did not fit what happened. The plague spread along trade routes.
+  - ✓ Some pogroms came before the plague, and places without Jews fell ill. – That shows that the plague did not come from the Jews.
+  - ✗ Courts found evidence against the Jews and checked it closely. – The “confessions” were forced by torture and prove nothing.
+- Solution: Some pogroms came before the plague, and places without Jews fell ill.
+- Explanation: The accusation did not fit what happened.
 - Link: [../?via=tutor#pest-brunnen](../?via=tutor#pest-brunnen)
 
 ### Exercise pest-akteure
 
 - Task: Who did what in the years of the pogroms? Match each person or group to their role.
 - Answer format: match each item on the left with one on the right
-- Solution: Burghers and guilds – They were the main actors of the pogroms; Pope Clement VI – He forbade executions without trial; Duke Albert II of Austria – He protected Jews in his area; King Charles IV – He promised impunity and so bore part of the responsibility
-- Explanation: The views were different. Some powerful people prevented violence, others helped it.
+- Solution: Burghers and guilds – They were often the perpetrators of the pogroms; Pope Clement VI – He forbade executions without trial; Duke Albert II of Austria – He protected Jews in his area; King Charles IV – He promised towns not to punish them
+- Explanation: The powerful acted differently. Some prevented violence, others allowed it.
 - Link: [../?via=tutor#pest-akteure](../?via=tutor#pest-akteure)
 
 ### Exercise urteil-pest-belege
 
-- Task: What does the chapter show about fear and scapegoats? Choose all the proofs that are right.
+- Task: What does the chapter show about fear and scapegoats? Choose all the pieces of evidence that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Some rulers prevented pogroms, others used them. – A judgement names these different views too.
+  - ✗ The perpetrators acted out of fear, their own advantage played no part. – Some wanted to get rid of debts or get hold of property.
+  - ✓ Some rulers prevented pogroms, others used them. – A judgement also says how differently the rulers acted.
   - ✓ In many towns the perpetrators were burghers and guilds. – Neighbours and town residents were perpetrators too.
-  - ✗ The Jews were to blame for their own persecution. – The accusations were invented. The perpetrators were to blame.
   - ✓ Some pogroms began before the plague reached the place. – The accusation had not arisen from the plague.
 - Solution: Some rulers prevented pogroms, others used them.; In many towns the perpetrators were burghers and guilds.; Some pogroms began before the plague reached the place.
-- Explanation: Fear turned into violence because people looked for someone to blame and the powerful joined in or looked away.
+- Explanation: Fear turned into violence because people looked for someone to blame and some of the powerful allowed it.
 - Link: [../?via=tutor#urteil-pest-belege](../?via=tutor#urteil-pest-belege)
 
 ### Exercise urteil-pest-art
@@ -156,12 +166,26 @@ Today, too, people look for someone to blame in crises. That is how you recognis
 - Task: A man in the town says: The Jews had kept apart, that is why it hit them. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ That is right, because whoever keeps apart is to blame in the end. – The separation was often forced from outside and no reason for violence.
-  - ✓ That is wrong. The accusation was invented, and people from the town attacked. – A scapegoat does not carry the blame, not even through his behaviour.
-  - ✗ That is right, because there really were well poisoners. – The accusation was invented and backed by confessions forced by torture.
-- Solution: That is wrong. The accusation was invented, and people from the town attacked.
+  - ✓ That is wrong. The accusations were invented, the perpetrators are to blame. – A scapegoat is not to blame, not even because of their behaviour.
+  - ✗ That is partly right, because whoever lives apart arouses suspicion. – Jews often had to live apart. That is no reason for violence.
+  - ✗ That is right, because there really were Jews who poisoned wells. – The accusation was invented. People who are tortured also confess false things.
+- Solution: That is wrong. The accusations were invented, the perpetrators are to blame.
 - Explanation: A good judgement separates cause and pretext and asks who used violence.
 - Link: [../?via=tutor#urteil-pest-art](../?via=tutor#urteil-pest-art)
+
+### Exercise pest-lage
+
+- Task: Describe in your own words what the situation in the towns was like during the plague and what led many people to persecute the Jews.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) Very many people died of the plague, nobody knew the cause, and fear was great. Source: [/juden-pest/pest/#erklaerung](../../../juden-pest/pest/#erklaerung)
+  - P2 (content) Many looked for someone to blame and spread the false accusation that the Jews had poisoned the wells. Source: [/juden-pest/pest/#erklaerung](../../../juden-pest/pest/#erklaerung)
+  - P3 (content) Some perpetrators wanted to get rid of their debts or get hold of the Jews' property. Source: [/juden-pest/pest/#erklaerung](../../../juden-pest/pest/#erklaerung)
+  - P4 (content) Jews were a minority with insecure protection, and Charles IV promised towns that they would not be punished. Source: [/juden-pest/pest/#erklaerung](../../../juden-pest/pest/#erklaerung)
+  - P5 (form) You link the reasons with words such as because or therefore.
+- Model answer: Very many people in the towns died of the plague. Nobody knew its cause, so fear was great. Many wanted to find someone to blame and falsely claimed that the Jews had poisoned the wells. There were also selfish reasons: some wanted to get rid of their debts or take the Jews' property. The Jews were a small group with a different faith, and their protection was insecure. Because King Charles IV promised towns not to punish them, perpetrators there did not have to fear punishment. The perpetrators were to blame for the violence.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#pest-lage](../?via=tutor#pest-lage)
 
 ### Exercise heute-sundenbock
 
@@ -169,9 +193,9 @@ Today, too, people look for someone to blame in crises. That is how you recognis
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Confessions are forced by violence. – Forced confessions prove nothing.
-  - ✓ There are rumours, but no proofs that you can check. – Good sources can be checked.
+  - ✗ An accusation names evidence, and experts can check it. – That is the opposite: evidence that can be checked speaks against a scapegoat.
+  - ✓ There are rumours, but no evidence that you can check. – Good sources can be checked.
   - ✓ A whole group is held responsible for something it could not have caused. – That is how it was with the Jews and the poisoning of wells.
-  - ✗ An accusation names proofs, and experts can check them. – That is the opposite: proofs that can be checked speak against a scapegoat.
-- Solution: Confessions are forced by violence.; There are rumours, but no proofs that you can check.; A whole group is held responsible for something it could not have caused.
-- Explanation: Whoever checks proofs and asks whom an accusation serves recognises scapegoats earlier.
+- Solution: Confessions are forced by violence.; There are rumours, but no evidence that you can check.; A whole group is held responsible for something it could not have caused.
+- Explanation: Whoever checks the evidence and asks whom an accusation serves recognises scapegoats earlier.
 - Link: [../?via=tutor#heute-sundenbock](../?via=tutor#heute-sundenbock)

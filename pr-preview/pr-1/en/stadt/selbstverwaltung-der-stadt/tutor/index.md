@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Life in the Middle Ag
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,19 +45,25 @@ Explain how the burghers of a town governed themselves with a council and what a
 
 ### Jost sees a council meeting
 
-Jost stands in front of the town hall. Inside, men discuss where a new well should be built and who should pave the street. Nobody from outside has appointed them. After this page you can explain how the burghers of a town governed themselves with a **council** and what an **imperial city** was. You already know the groups of the town: patricians, guilds and lower classes.
+Jost stands in front of the town hall. Inside, men discuss where a new well should be built and who should pave the street. No prince has sent these men: they are burghers of the town themselves, that is, residents with citizenship.
 
-Picture: Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall. Caption: The council stalls in the town hall of Bremen, photo postcard from between 1890 and 1940. The photo is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat. Today's furnishing is younger than the Middle Ages.
+Jost wonders who is allowed to have a say here. After this page you can explain how the burghers governed themselves with a **council** and what an **imperial city** was. You already know the groups of the town: the rich patricians, the craftspeople in guilds and the lower classes.
+
+Where did the councillors meet? The photo shows such a hall.
+
+Picture: Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall. Caption: The council stalls, that is the benches of the council, in the town hall of Bremen. The photo postcard was made between 1890 and 1940, so it is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat, that is, a town of the trading league called the Hanse. Today's furnishing is younger than the Middle Ages.
 
 ### The council and the imperial city
 
-A town with a town charter governed itself in many cases. The body for that was the **council**. In towns with patricians, rich families filled the council and wanted to keep it for themselves. In guild towns the guilds could also have a say in the council, but fewer and fewer craftspeople got in. Mayors and councillors dealt with the affairs of the town, for example building, market and justice.
+**The council.** Many towns with a town charter governed themselves. For this there was the **council**. The councillors and mayors looked after buildings, market and justice.
 
-An **imperial city** was subject to no prince but directly to the emperor. It had laws and a court of its own. In return it paid taxes to the emperor and, when asked, had to provide him with troops.
+**Who sat on the council.** In many towns the patricians filled the council. These rich families wanted to keep it for themselves because the important decisions were made there. The craftspeople wanted a say too, because the decisions affected their work. In some towns, the guild towns, the guilds got seats on the council. But over time only a few craftspeople were allowed to fill these seats.
+
+**The imperial city.** Some towns were subject to no prince but directly to the emperor. Such a town is called an **imperial city**. It had laws and a court of its own and could therefore decide many things itself. In return it paid the emperor taxes and, when asked, had to provide him with troops. The emperor needed both.
 
 - **Council**: The group of burghers that led a town and decided on building, market and justice.
 
-- **Imperial city**: A town in the Holy Roman Empire that was directly subject to the emperor and largely governed itself.
+- **Imperial city**: A town in the Holy Roman Empire that was subject only to the emperor and largely governed itself.
 
 ### Practise
 
@@ -71,36 +79,38 @@ An **imperial city** was subject to no prince but directly to the emperor. It ha
 
 ### Back to the key question
 
-**Key question: Why did people move to the town, and who decided there?** Jost came from the manor farm to the town and has seen a lot there. What is your answer, and how do you support it?
+**Key question: Why did people move to the town, and who decided there?** Jost came from the countryside to the town and has seen a lot there. How would you answer the question? And what can you use to support your answer?
 
 - Exercise `urteil-stadt-belege` (below)
 
 - Exercise `urteil-stadt-art` (below)
 
+- Exercise `urteil-stadt-beschreiben` (below)
+
 ### And today?
 
-Many towns still carry traces of the Middle Ages: remains of a town wall, a town gate, a market square, a town hall or street names such as Smith Lane. Go and search in your region. Which trace do you find, and to which group of the town does it belong?
+Many towns still carry traces of the Middle Ages: remains of a town wall, a town gate, a market square, a town hall or street names such as Smith Lane. In larger towns craftspeople of one trade often lived in the same lane. Have a look around your area. Which trace do you find, and which people of the medieval town had to do with it?
 
 - Exercise `heute-spuren` (below)
 
 ### Exercise selbstverwaltung-begriffe
 
-- Task: Jost hears many words in the town hall. Match each word to its meaning.
+- Task: In the town hall Jost hears new words. Match each word to its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Council – Leads the town and decides on building, market and justice; Imperial city – Is subject directly to the emperor, not to a prince; Patrician – Rich family that often sits on the council
-- Explanation: Council, imperial city and patricians belong to the self-government of the town.
+- Solution: Council – Leads the town and decides on building, market and justice; Imperial city – Is subject directly to the emperor and to no prince; Patrician – Member of a rich family that often sits on the council
+- Explanation: Patricians often sat on the council. An imperial city had only the emperor above it.
 - Link: [../?via=tutor#selbstverwaltung-begriffe](../?via=tutor#selbstverwaltung-begriffe)
 
 ### Exercise selbstverwaltung-rat
 
-- Task: In a town ruled by patricians: who sat on the council?
+- Task: The patricians rule a town. Who sits on the council there?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The bishop and his bailiffs alone – That held for some town lords but not for the self-government of the council.
-  - ✓ Mainly rich, long-established families – They wanted to keep access to the council for themselves.
-  - ✗ All adult residents, including journeymen and day labourers – Lower classes had hardly any say.
+  - ✗ Mainly officials sent by the bishop – On the council, burghers governed the town themselves.
+  - ✓ Mainly rich, long-established families – They wanted to keep the power on the council.
+  - ✗ Mainly the masters from the craft guilds – That happened in guild towns. Here the patricians rule.
 - Solution: Mainly rich, long-established families
-- Explanation: In patrician towns the council was firmly in the hands of rich families.
+- Explanation: Where the patricians ruled, rich families held the council firmly in their hands.
 - Link: [../?via=tutor#selbstverwaltung-rat](../?via=tutor#selbstverwaltung-rat)
 
 ### Exercise selbstverwaltung-reichsstadt
@@ -108,20 +118,20 @@ Many towns still carry traces of the Middle Ages: remains of a town wall, a town
 - Task: What applied to an imperial city? Choose all the right statements.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A prince decided its council. – It was subject to no prince.
-  - ✓ It had laws and a court of its own. – In this it was largely independent.
-  - ✓ It was subject directly to the emperor. – That is called imperial immediacy.
-  - ✓ It paid taxes to the emperor. – For this she got her freedoms.
-- Solution: It had laws and a court of its own.; It was subject directly to the emperor.; It paid taxes to the emperor.
-- Explanation: An imperial city was close to the emperor and largely independent.
+  - ✗ A prince decided who sat on its council. – An imperial city was subject to no prince but to the emperor.
+  - ✓ It had laws and a court of its own. – So it could decide many things itself.
+  - ✗ A bishop, as town lord, held court there. – An imperial city had a court of its own.
+  - ✓ It was subject directly to the emperor. – No prince stood between it and the emperor.
+- Solution: It had laws and a court of its own.; It was subject directly to the emperor.
+- Explanation: An imperial city had only the emperor above it and largely governed itself.
 - Link: [../?via=tutor#selbstverwaltung-reichsstadt](../?via=tutor#selbstverwaltung-reichsstadt)
 
 ### Exercise selbstverwaltung-wege
 
 - Task: How did a town come to its self-government? Put the steps in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The town lord gives the town its charter, 2. Rich families and guilds form a council, 3. The council regulates building, market and justice of the town
-- Explanation: The charter comes first. On its basis the council forms and governs the town.
+- Solution: 1. The town lord gives the town its charter, 2. Rich families and in some places guilds form a council, 3. The council regulates buildings, market and justice of the town
+- Explanation: First the place needs the town charter. Then a council forms, and it governs the town.
 - Link: [../?via=tutor#selbstverwaltung-wege](../?via=tutor#selbstverwaltung-wege)
 
 ### Exercise selbstverwaltung-fuerst
@@ -129,20 +139,20 @@ Many towns still carry traces of the Middle Ages: remains of a town wall, a town
 - Task: An imperial city had to pay taxes to the emperor.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Right. In return it was subject directly to the emperor and not to a prince.
+- Explanation: That is right. In return it had no prince above it.
 - Link: [../?via=tutor#selbstverwaltung-fuerst](../?via=tutor#selbstverwaltung-fuerst)
 
 ### Exercise urteil-stadt-belege
 
-- Task: Why did people move to the town, and who decided there? Choose all the proofs that are right.
+- Task: Why did people move to the town, and who decided there? Choose all the statements that are right and support your answer.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Whoever lived in the town for a year and a day could no longer be claimed back. – That made the town attractive for the unfree.
-  - ✓ Rich families often filled the council. – So a few decided who decided.
-  - ✗ In the town all residents had an equal say. – Journeymen, farmhands and day labourers had hardly any say.
-  - ✓ Guilds regulated prices, wages and quality. – They ordered the work of the craftspeople.
-- Solution: Whoever lived in the town for a year and a day could no longer be claimed back.; Rich families often filled the council.; Guilds regulated prices, wages and quality.
-- Explanation: The town gave freedom from the lord of the manor but not equal power to everyone.
+  - ✓ Whoever lived in the town for a year and a day could no longer be claimed back by their lord. – That is why the town attracted the unfree.
+  - ✓ Rich families often filled the council. – So a few families often decided.
+  - ✗ Journeymen and day labourers often sat on the council themselves. – Journeymen, farmhands and day labourers had hardly any say.
+  - ✓ Guilds regulated prices, wages and quality. – So the guilds had a say too.
+- Solution: Whoever lived in the town for a year and a day could no longer be claimed back by their lord.; Rich families often filled the council.; Guilds regulated prices, wages and quality.
+- Explanation: The town made people free, but not equally powerful.
 - Link: [../?via=tutor#urteil-stadt-belege](../?via=tutor#urteil-stadt-belege)
 
 ### Exercise urteil-stadt-art
@@ -150,17 +160,30 @@ Many towns still carry traces of the Middle Ages: remains of a town wall, a town
 - Task: Jost says: In the town everybody was free and equal. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ That is wrong, because in the town there was even more compulsion than in the countryside. – Whoever lived in the town was free from manorialism.
-  - ✗ That is right, because in the town there were no differences between people. – The town pyramid shows layers with different power.
-  - ✓ Free from the lord of the manor but not equal: the rich ruled, the poor had little say. – A good judgement separates freedom and equality.
-- Solution: Free from the lord of the manor but not equal: the rich ruled, the poor had little say.
-- Explanation: Freedom from the lord of the manor did not mean that everyone had the same power.
+  - ✗ Only half: the people were equal, but not free because of the guild rules. – There were guild rules, but the people were still not equal.
+  - ✗ That is right: whoever was free from the lord of the manor could also have a say on the council. – The town pyramid shows layers with different amounts of power.
+  - ✓ Only half: you could become free from the lord of the manor, but the rich often ruled the council. – Freedom and equality are not the same.
+- Solution: Only half: you could become free from the lord of the manor, but the rich often ruled the council.
+- Explanation: Being free did not mean having as much power as others.
 - Link: [../?via=tutor#urteil-stadt-art](../?via=tutor#urteil-stadt-art)
+
+### Exercise urteil-stadt-beschreiben
+
+- Task: Describe in your own words what the situation of the unfree peasants in the countryside was like and what made some of them flee to the town.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The unfree were tied to their lord and owed him dues and forced labour. Source: [/stadt/stadtluft-macht-frei/#erklaerung](../../../stadt/stadtluft-macht-frei/#erklaerung)
+  - P2 (content) After a year and a day in the town the lord could no longer claim them back. Source: [/stadt/stadtluft-macht-frei/#erklaerung](../../../stadt/stadtluft-macht-frei/#erklaerung)
+  - P3 (content) In the towns there was work in crafts and trade. Source: [/stadt/stadtluft-macht-frei/#erklaerung](../../../stadt/stadtluft-macht-frei/#erklaerung)
+  - P4 (form) Full sentences with “because” or “so”.
+- Model answer: Unfree peasants were legally tied to their lord and were not allowed simply to move away. They had to give him dues and do forced labour. Because this weighed heavily on many families, some fled to the town. There the lord could no longer claim them back after a year and a day. They also hoped to find work in crafts or trade.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#urteil-stadt-beschreiben](../?via=tutor#urteil-stadt-beschreiben)
 
 ### Exercise heute-spuren
 
-- Task: Which trace in your town fits which task in the Middle Ages? Match them.
+- Task: What were these places for in the Middle Ages? Match each trace of today to its task back then.
 - Answer format: match each item on the left with one on the right
-- Solution: Remains of a town wall or a town gate – Protection of the town; A market square – Trade of merchants and craftspeople; An old town hall – Seat of the council; Smith Lane – Craftspeople of one trade lived here
-- Explanation: Wall, market, town hall and street names are traces of the medieval town. They tell of protection, trade, council and guild.
+- Solution: Remains of a town wall or a town gate – Protection of the town; A market square – People bought and sold here; An old town hall – The council met here; Smith Lane – Craftspeople of one trade lived here
+- Explanation: Such traces still recall protection, trade, council and crafts in the Middle Ages.
 - Link: [../?via=tutor#heute-spuren](../?via=tutor#heute-spuren)

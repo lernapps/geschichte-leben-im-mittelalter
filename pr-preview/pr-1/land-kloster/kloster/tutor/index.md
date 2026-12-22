@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Leben im Mitte
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,32 +45,50 @@ Das Leben im Kloster beschreiben und erklären, warum Klöster für Glauben, Bil
 
 ### Schwester Adelheid führt Jost durch das Kloster
 
-**Schwester Adelheid** ist eine erfundene Nonne. Sie zeigt Jost das Kloster. Jost fragt sie: Wem gehorchst du? Wofür arbeitest du? Was darfst du? Sie antwortet: Ich gehorche der Äbtissin, der Leiterin des Klosters, und der Regel, ich bete und arbeite. Nach dieser Seite kannst du das Leben im **Kloster** beschreiben und erklären, warum Klöster für Glauben, Bildung und Wirtschaft wichtig waren. Du kennst die Stände: Nonnen und Mönche gehören zu den Geistlichen.
+Jost steht vor dem **Kloster**. **Schwester Adelheid**, eine erfundene Nonne, führt ihn hinein. Nonnen und Mönche gehören zum Stand der Geistlichen.
 
-Bild: Reich verzierte goldene Initiale. Darin singen mehrere Mönche in schwarzen und weißen Kutten vor einem aufgeschlagenen Buch auf einem Pult. Bildunterschrift: Mönche singen gemeinsam. Initiale aus einem Chorbuch, Buchmalerei aus Norditalien, 1476. Das Bild ist jünger als die frühen Klöster. Es zeigt das gemeinsame Gebet, das zum Klosterleben gehörte.
+Jost fragt: Wem gehorchst du? Adelheid antwortet: der Äbtissin, so heißt die Leiterin unseres Klosters, und unserer Regel. Jost fragt: Und wofür arbeitest du? Adelheid sagt: Wir beten und arbeiten, weil wir Gott dienen wollen.
+
+Danach kannst du das Leben im Kloster beschreiben und erklären, warum Klöster für Glauben, Bildung und Wirtschaft wichtig waren.
+
+Bild: Reich verzierte goldene Initiale, ein großer Anfangsbuchstabe. Darin singen mehrere Mönche in schwarzen und weißen Kutten vor einem aufgeschlagenen Buch auf einem Pult. Bildunterschrift: Wie beteten Mönche? Oft sangen sie gemeinsam. Das Bild aus einem Gesangbuch, 1476 in Norditalien gemalt, ist viel jünger als die frühen Klöster.
 
 ### Beten, arbeiten, lernen
 
-Ein **Kloster** ist ein Ort, an dem Mönche oder Nonnen gemeinsam nach einer Regel leben. Im Westen galt vor allem die **Benediktsregel** von etwa 540. Neue Mitglieder lebten zuerst als Novizen auf Probe nach der Regel. Wer eintrat, versprach Beständigkeit (im selben Kloster bleiben), ein klösterliches Leben und Gehorsam.
+Im **Kloster** leben Mönche oder Nonnen zusammen und folgen einer Regel. Im Westen Europas galt vor allem die **Benediktsregel**, die Benedikt um 540 schrieb.
 
-Der Alltag bestand aus gemeinsamem Gebet, Stille, körperlicher Arbeit, Studium und Gastfreundschaft. Das Bild zeigt eine Klosteranlage, stark vereinfacht.
+Wer eintreten wollte, lebte erst als **Novize** oder Novizin auf Probe. Danach versprach man drei Dinge: Beständigkeit (im selben Kloster bleiben), ein Leben als Mönch oder Nonne und Gehorsam.
 
-Bild: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, 4 daneben der Schlafsaal, 5 unter dem Kreuzgang der Speisesaal. 6 Das Gästehaus liegt in der Ecke bei der Kirche, 7 die Werkstätten und Ställe liegen am Rand. Bildunterschrift: Vereinfachtes Schema einer Klosteranlage. Darstellung (eigene Zeichnung), nicht der echte Klosterplan. Beschriftungen: 1 Kirche, 2 Kreuzgang um einen Innenhof, 3 Schreibstube und Bibliothek, 4 Schlafsaal, 5 Speisesaal, 6 Gästehaus, 7 Werkstätten und Ställe
+Viele traten ein, weil sie ihr Leben Gott widmen wollten. Manche wurden aber schon als Kinder von ihren Eltern ins Kloster gegeben.
 
-Warum waren Klöster wichtig? Für den **Glauben**: Sie waren Orte des Gebets, und ihre Mönche brachten das Christentum zu vielen Menschen. Für die **Bildung**: Es gab Schreibstube und Bibliothek, in denen Bücher entstanden und aufbewahrt wurden. Für die **Wirtschaft**: Klöster bewirtschafteten Land. Die Dreifelderwirtschaft ging vermutlich von Klöstern der Karolingerzeit aus.
+Im Alltag wechselten gemeinsames Gebet, Stille, körperliche Arbeit und Lernen. Außerdem nahmen Klöster Gäste auf.
+
+Wo fand all das statt?
+
+Bild: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, 4 daneben der Schlafsaal, 5 unter dem Kreuzgang der Speisesaal. 6 Das Gästehaus liegt in der Ecke bei der Kirche, 7 die Werkstätten und Ställe liegen am Rand. Bildunterschrift: Eigene, vereinfachte Zeichnung, nicht der Klosterplan. Beschriftungen: 1 Kirche, 2 Kreuzgang um einen Innenhof, 3 Schreibstube und Bibliothek, 4 Schlafsaal, 5 Speisesaal, 6 Gästehaus, 7 Werkstätten und Ställe
+
+Warum waren Klöster wichtig?
+
+Erstens für den **Glauben**: Sie waren Orte des Gebets, und Mönche brachten das Christentum zu vielen Menschen.
+
+Zweitens für die **Bildung**: In der Schreibstube schrieben Mönche und Nonnen Bücher ab. Die Bibliothek bewahrte sie auf.
+
+Drittens für die **Wirtschaft**: Klöster besaßen Land und waren oft selbst Grundherren, also Herren über Land und abhängige Bauern. Die Dreifelderwirtschaft ging vermutlich von Klöstern zur Zeit Karls des Großen und seiner Nachfolger aus.
 
 - **Kloster**: Ein Ort, an dem Mönche oder Nonnen gemeinsam nach einer Regel leben, beten und arbeiten.
 
-**Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau ein Plan eines Klosters. Er ist die früheste gezeichnete Darstellung eines Klosters aus dem Mittelalter. **Nacherzählung** (eigener Text): Auf Pergament sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
+**Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau der Plan eines Klosters. Er heißt so, weil er heute in St. Gallen aufbewahrt wird. Eine frühere Klosterzeichnung aus dem Mittelalter kennen wir nicht. **Nacherzählung** (eigener Text): Auf Pergament, einer Tierhaut zum Schreiben, sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
+
+Wer zeichnete ihn, für wen und wozu?
 
 Quellenkärtchen zum St. Galler Klosterplan:
 - Frage | Antwort
 - Was? | Ein gezeichneter Plan eines Klosters auf Pergament
-- Wer? | Menschen im Kloster Reichenau, die Namen sind nicht bekannt
+- Wer? | Menschen im Kloster Reichenau, Namen unbekannt
 - Wann? | um 825/26
-- Für wen? | Für „Sohn Gozbert“, wahrscheinlich ein Mönch aus St. Gallen (die Forschung ist sich nicht einig)
-- Warum? | Das ist umstritten. Es kann ein Idealplan oder ein Plan zum Umbau eines Klosters sein.
-- Überrest oder Tradition? | Überrest: ein Plan für den Bau, nicht zum Erzählen gemacht
+- Für wen? | Für Gozbert, in der Widmung freundlich „Sohn“ genannt, wohl ein Mönch aus St. Gallen (unsicher)
+- Warum? | Das ist umstritten. Vielleicht sollte er beim Bauen helfen, vielleicht beim Nachdenken über das Klosterleben.
+- Überrest oder Tradition? | Überrest: für Menschen damals gemacht, nicht um Späteren zu berichten
 
 ### Üben
 
@@ -82,18 +102,22 @@ Quellenkärtchen zum St. Galler Klosterplan:
 
 ### Zurück zur Leitfrage
 
-**Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?** Jost hat den Fronhof und das Kloster gesehen. Wie lautet deine Antwort, und womit begründest du sie?
+**Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?**
+
+Jost hat den Fronhof und das Kloster gesehen. Wie lautet deine Antwort, und womit begründest du sie?
 
 - Aufgabe `urteil-land-belege` (unten)
 
 - Aufgabe `urteil-land-art` (unten)
 
+- Aufgabe `kloster-lage` (unten)
+
 ### Aufgabe kloster-raeume
 
-- Aufgabe: Adelheid zeigt Jost die Räume. Ordne jedem Raum zu, wozu er diente.
+- Aufgabe: Adelheid zeigt Jost das Kloster. Warum brauchte es diese Räume? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Schreibstube – Hier wurden Bücher abgeschrieben; Speisesaal – Hier aßen alle gemeinsam; Schlafsaal – Hier schliefen die Mönche oder Nonnen; Gästehaus – Hier fanden Reisende ein Bett
-- Erklärung: Die Räume dienten dem gemeinsamen Leben: Studium, Essen, Schlafen und Gastfreundschaft.
+- Lösung: Schreibstube und Bibliothek – Damit Wissen für später erhalten blieb; Werkstätten und Ställe – Weil zur Regel auch Arbeit mit den Händen gehörte; Kirche – Weil das gemeinsame Gebet zum Alltag gehörte; Gästehaus – Damit das Kloster Reisende aufnehmen konnte
+- Erklärung: Die Räume zeigen, was im Kloster wichtig war. Dazu gehörten Glaube, Bildung, Arbeit und Gastfreundschaft.
 - Link: [../?via=tutor#kloster-raeume](../?via=tutor#kloster-raeume)
 
 ### Aufgabe kloster-versprechen
@@ -101,19 +125,19 @@ Quellenkärtchen zum St. Galler Klosterplan:
 - Aufgabe: Was versprach, wer in ein Kloster nach der Benediktsregel eintrat?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beständigkeit, Lebenswandel und Gehorsam – So beschreibt es das Kapitel 58 der Regel.
-  - ✗ Treue zum König und Kriegsdienst – Das schwor ein Vasall. Mönche und Nonnen versprachen etwas anderes.
-  - ✗ Armut, Ehelosigkeit und Schweigen – Diese drei Versprechen nennt die Regel für das Kloster hier nicht.
-- Lösung: Beständigkeit, Lebenswandel und Gehorsam
-- Erklärung: Mit dem Versprechen band man sich an ein Kloster, eine Lebensweise und an die Regel.
+  - ✗ Treue zum König und Kriegsdienst – Treue und Kriegsdienst schuldete ein Vasall, also jemand, der von einem Herrn Land bekam.
+  - ✓ Beständigkeit, Klosterleben und Gehorsam – So steht es im Kapitel 58 der Benediktsregel.
+  - ✗ Armut, Ehelosigkeit und Schweigen – Die Benediktsregel verlangt ein anderes Versprechen.
+- Lösung: Beständigkeit, Klosterleben und Gehorsam
+- Erklärung: Mit dem Versprechen band man sich an ein bestimmtes Kloster, an eine Lebensweise und an die Regel.
 - Link: [../?via=tutor#kloster-versprechen](../?via=tutor#kloster-versprechen)
 
 ### Aufgabe kloster-weg
 
 - Aufgabe: Wie wurde jemand Mönch oder Nonne nach der Regel? Bringe die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Sie oder er bittet um Aufnahme, 2. Sie oder er lebt als Novize schon nach der Regel, 3. Sie oder er legt das Versprechen ab
-- Erklärung: Erst kommt die Bitte um Aufnahme, dann die Zeit als Novize. Das Versprechen steht am Ende dieser Probezeit.
+- Lösung: 1. Um Aufnahme ins Kloster bitten, 2. Als Novize oder Novizin nach der Regel leben, 3. Das Versprechen ablegen
+- Erklärung: Zuerst bat man um Aufnahme. Dann prüfte man als Novize oder Novizin, ob man so leben konnte. Erst nach dieser Probezeit legte man das Versprechen ab.
 - Link: [../?via=tutor#kloster-weg](../?via=tutor#kloster-weg)
 
 ### Aufgabe kloster-bedeutung
@@ -121,12 +145,12 @@ Quellenkärtchen zum St. Galler Klosterplan:
 - Aufgabe: Warum waren Klöster im Mittelalter wichtig? Wähle alle richtigen Gründe.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In der Schreibstube entstanden und blieben Bücher erhalten. – Das ist ihre Bedeutung für die Bildung.
-  - ✗ Sie waren nur Orte des Gebets und hatten mit Landwirtschaft nichts zu tun. – Klöster bewirtschafteten Land.
+  - ✓ In ihren Räumen wurden Bücher abgeschrieben und aufbewahrt. – Das ist ihre Bedeutung für die Bildung.
+  - ✗ Sie lebten vor allem vom Fernhandel und kaum von eigenem Land. – Klöster besaßen Land und bewirtschafteten es.
   - ✓ Sie bewirtschafteten Land, auch mit der Dreifelderwirtschaft. – Das ist ihre Bedeutung für die Wirtschaft.
   - ✓ Sie waren Orte des Gebets und brachten das Christentum zu Menschen. – Das ist ihre Bedeutung für den Glauben.
-- Lösung: In der Schreibstube entstanden und blieben Bücher erhalten.; Sie bewirtschafteten Land, auch mit der Dreifelderwirtschaft.; Sie waren Orte des Gebets und brachten das Christentum zu Menschen.
-- Erklärung: Glauben, Bildung und Wirtschaft: Das waren die drei Bereiche, in denen Klöster wirkten.
+- Lösung: In ihren Räumen wurden Bücher abgeschrieben und aufbewahrt.; Sie bewirtschafteten Land, auch mit der Dreifelderwirtschaft.; Sie waren Orte des Gebets und brachten das Christentum zu Menschen.
+- Erklärung: Klöster waren in drei Bereichen wichtig: für den Glauben, die Bildung und die Wirtschaft.
 - Link: [../?via=tutor#kloster-bedeutung](../?via=tutor#kloster-bedeutung)
 
 ### Aufgabe urteil-land-belege
@@ -134,12 +158,12 @@ Quellenkärtchen zum St. Galler Klosterplan:
 - Aufgabe: Was zeigt das Kapitel über das Leben auf dem Land und im Kloster? Wähle alle Belege, die stimmen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bauern schuldeten dem Grundherrn Abgaben und Frondienst. – Dafür sollte er sie schützen.
-  - ✓ Auch ein Kloster konnte Grundherr über Bauern sein. – Klöster bewirtschafteten Land mit abhängigen Bauern.
-  - ✗ Im Kloster musste niemand körperlich arbeiten. – Körperliche Arbeit gehörte zum Klosterleben.
+  - ✓ Bauern schuldeten dem Grundherrn Abgaben und Frondienst, also Arbeit ohne Lohn. – Im Gegenzug sollte er sie schützen.
+  - ✓ Auch ein Kloster konnte Grundherr über Bauern sein. – Klöster besaßen Land, auf dem abhängige Bauern arbeiteten.
+  - ✗ Mönche und Nonnen widmeten sich dem Gebet, nicht der Handarbeit. – Auch wenn Bauern für Klöster arbeiteten, gehörte körperliche Arbeit zum Klosterleben.
   - ✓ Mönche und Nonnen lebten nach einer Regel mit Gebet und Arbeit. – Die Benediktsregel ordnete ihren Alltag.
-- Lösung: Bauern schuldeten dem Grundherrn Abgaben und Frondienst.; Auch ein Kloster konnte Grundherr über Bauern sein.; Mönche und Nonnen lebten nach einer Regel mit Gebet und Arbeit.
-- Erklärung: Auf dem Land und im Kloster bestimmte eine Ordnung das Leben: dort Grundherr und Abgaben, hier die Regel.
+- Lösung: Bauern schuldeten dem Grundherrn Abgaben und Frondienst, also Arbeit ohne Lohn.; Auch ein Kloster konnte Grundherr über Bauern sein.; Mönche und Nonnen lebten nach einer Regel mit Gebet und Arbeit.
+- Erklärung: Auf dem Land und im Kloster bestimmte eine Ordnung das Leben: Für die Bauern war es die Grundherrschaft, für Mönche und Nonnen die Regel.
 - Link: [../?via=tutor#urteil-land-belege](../?via=tutor#urteil-land-belege)
 
 ### Aufgabe urteil-land-art
@@ -147,9 +171,22 @@ Quellenkärtchen zum St. Galler Klosterplan:
 - Aufgabe: Jost fragt: Wer hatte es besser, die Bauern auf dem Fronhof oder die Nonne im Kloster? Welches Urteil ist begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Nonne hatte es besser, denn im Kloster musste niemand arbeiten. – Arbeit gehörte zum Klosterleben.
-  - ✗ Die Bauern hatten es besser, denn sie konnten gehen, wohin sie wollten. – Bauern waren an ihren Herrn und ihr Land gebunden.
-  - ✓ Beide gehorchten. Wer es besser hatte, hängt vom Maßstab des Vergleichs ab. – Ein Urteil nennt Kriterien, zum Beispiel Freiheit, Schutz und Arbeit.
-- Lösung: Beide gehorchten. Wer es besser hatte, hängt vom Maßstab des Vergleichs ab.
-- Erklärung: Ein gutes Urteil vergleicht nach Kriterien, statt nur zu sagen, wer es besser hatte.
+  - ✗ Die Nonne hatte es besser, denn im Kloster wurde eher gebetet als gearbeitet. – Auch im Kloster wurde gearbeitet. Arbeit gehörte zur Regel.
+  - ✗ Die Bauern hatten es besser, denn sie konnten leicht den Grundherrn wechseln. – Viele Bauern waren an ihren Grundherrn und sein Land gebunden.
+  - ✓ Beide mussten gehorchen. Wer es besser hatte, hängt davon ab, was man vergleicht. – Gut so. Ein Urteil sagt, worauf man schaut, zum Beispiel auf Freiheit, Schutz oder Arbeit.
+- Lösung: Beide mussten gehorchen. Wer es besser hatte, hängt davon ab, was man vergleicht.
+- Erklärung: Ein gutes Urteil nennt Kriterien, also Gesichtspunkte für den Vergleich, statt nur zu sagen, wer es besser hatte.
 - Link: [../?via=tutor#urteil-land-art](../?via=tutor#urteil-land-art)
+
+### Aufgabe kloster-lage
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Bauern in der Grundherrschaft war und was Bauern und Grundherren dazu brachte, Dienste gegen Schutz zu tauschen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Das Land gehörte dem Grundherrn. Die Bauern waren abhängig und schuldeten Abgaben und Frondienste. Quelle: [/land-kloster/grundherrschaft/#erklaerung](../../../land-kloster/grundherrschaft/#erklaerung)
+  - P2 (Inhalt) Die Bauern brauchten Land zum Leben und Schutz. Viele wurden auch schon als Abhängige geboren. Quelle: [/land-kloster/grundherrschaft/#erklaerung](../../../land-kloster/grundherrschaft/#erklaerung)
+  - P3 (Inhalt) Der Grundherr lebte von den Abgaben und der Arbeit der Bauern. Dafür sollte er sie schützen. Quelle: [/land-kloster/grundherrschaft/#erklaerung](../../../land-kloster/grundherrschaft/#erklaerung)
+  - P4 (Form) Ich begründe mit Wörtern wie weil oder deshalb.
+- Musterantwort: Das Land gehörte einem Grundherrn, zum Beispiel einem Adligen oder einem Kloster. Die Bauern waren von ihm abhängig. Sie schuldeten ihm Abgaben und Frondienste. Sie ließen sich darauf ein, weil sie Land brauchten, um satt zu werden, und in unsicheren Zeiten Schutz. Viele hatten keine Wahl, denn sie wurden schon als Abhängige geboren. Der Grundherr wiederum lebte von den Abgaben und der Arbeit der Bauern. Deshalb sollte er sie schützen und ihnen in der Not helfen.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#kloster-lage](../?via=tutor#kloster-lage)
