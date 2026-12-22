@@ -70,9 +70,9 @@ Picture: A pyramid of three layers. At the top is 1 the group of patricians, bel
 You know the feudal pyramid: those at the top passed on land as a fief, and whoever received it owed loyalty and service in return.
 
 What did a person's place in the two pyramids depend on?:
-- Question | Feudal pyramid | Town pyramid
-- What did the place depend on? | on birth and fief | on property, trade and family
-- Whom or what did you have to obey? | the lord who gave the land | the town charter and the rules of the guild
+- Feudal pyramid | Town pyramid
+- Your place depended on birth and fief. | Your place depended on property, trade and family.
+- You obeyed the lord who gave the land. | You obeyed the town charter and the rules of the guild.
 
 - **Guild**: The union of craftspeople of one trade. It regulated prices, wages and the quality of goods.
 

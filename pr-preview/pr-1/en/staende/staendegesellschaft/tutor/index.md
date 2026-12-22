@@ -49,33 +49,37 @@ Interactive: Timeline: this learning app is about the Middle Ages, from about 80
 
 **Key question: Who did people obey in the Middle Ages, and what did they work for?**
 
-**Jost** is an invented boy. He is 13 years old, and his father is a peasant. Jost wants to understand how people live together. So Jost asks every person in the village: Who do you obey? What do you work for? What are you allowed to do?
+At the top a **timeline** shows time from left (earlier) to right (today). The dark bar is the time of this app.
 
-After this page you can describe the three **estates** of the Middle Ages. The picture shows whom Jost meets.
+**Jost**, an invented boy of 13, is a peasant's son. He asks every person in the village: Who do you obey? What do you work for? What are you allowed to do?
 
-Picture: Drawing of a landscape. In the middle lies a village with a church. 1 The peasant family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands 4 a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river. Caption: The busy scene of Jost's home. It grows with every chapter. Own drawing with invented people. Labels: 1 Peasant family with Jost, 2 Priest, 3 Knight, 4 Castle
+Then you can describe the three **estates**. The **busy scene** shows whom Jost meets. Each number is explained below; there is nothing to click.
+
+Picture: Drawing of a landscape. In the middle lies a village with a church. 1 The peasant family stands between the houses, 2 the priest stands next to the village. On the left, on a hill, stands a castle, and on its path 3 a knight. To the right of the village lie three fields, at the bottom flows a river. Caption: The busy scene of Jost's home. It grows with every chapter. Own drawing, invented figures. Labels: 1 Peasant family with Jost, 2 Priest, 3 Knight
 
 ### Praying, fighting, working
 
-In the Middle Ages people lived in a **society of estates**. Everyone belonged to an **estate**. As a rule you were born into your estate. That is why a peasant's son usually stayed a peasant.
-
-Who did what?
+In the Middle Ages people lived in a **society of estates**. Everyone belonged to an **estate**. As a rule you were born into your estate. That is why a peasant's son usually stayed a peasant. Money or a lot of land did not change your estate. This order had no estate of its own for traders.
 
 - The **clergy** pray, for example priests, monks and nuns. Many people believed that prayers helped them to come to God after death.
 - The **nobles** fight and protect the land, for example princes and knights. For this they need expensive horses and armour.
 - The **peasants** work in the fields and feed everybody else. Craftspeople in the countryside belonged to them too.
 
-Most were peasants, Jost's family too. They were not warriors and therefore needed protection. In return they gave their lord a part of the harvest. Many were also not simply allowed to move away.
+Most were peasants. They were not warriors and therefore needed protection. In return they gave their lord a part of the harvest. Many were also not simply allowed to move away.
 
 - **Society of estates**: An order in which people live in groups with fixed tasks and rights. Which group you belong to depends mostly on birth.
 
 - **Estate**: A group of people with their own tasks and rights, for example the clergy, the nobles or the peasants.
 
-**Source: a bishop explains the order.** About 1025 Adalbero wrote a poem to King Robert. Adalbero was a bishop, that is, a high churchman, in Laon in France. In the poem he divides people into three groups: some pray, some fight, some work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
+Picture: A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade. Caption: How did a painter show the three estates? Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library.
 
-Who wrote this, for whom and why? The source card gives the answers. Here “message” means: made on purpose for others.
+**Source: a bishop explains the order.** About 1025 Adalbero, bishop of Laon in France, wrote a poem to King Robert. In it he divides people into those who pray, fight and work. **Retelling** (own text, not the original wording): each group needs the others, and God wanted this order.
 
-Source card for Adalbero's poem:
+A **source card** asks questions about the source. Two words help:
+
+- **Trace and message**: A trace is something that was not made to tell a story, for example a charter or a plan. A message is something that was written or painted on purpose for later, for example a poem or a chronicle.
+
+Who wrote the poem, for whom and why? Source card for Adalbero's poem:
 - Question | Answer
 - What? | A poem about the order of society
 - Who? | Adalbero, bishop of Laon, so a churchman himself
@@ -83,10 +87,6 @@ Source card for Adalbero's poem:
 - For whom? | For King Robert
 - Why? | The bishop wanted to show that the order with three groups is right. That is why he referred to God. He named praying, the task of his own estate, first.
 - Trace or message? | Message: written on purpose, to convince
-
-Picture: A decorated initial letter from a manuscript. On the left stands a clergyman in a long robe, raising his hand. In the middle stands a knight in blue armour with helmet and shield. On the right a peasant leans on a spade. Caption: How did a painter show the three estates? Picture source: clergyman, knight and peasant as the three estates. Manuscript illumination from a French manuscript, end of the 13th century. The manuscript is called “Li Livres dou Santé” and is kept in the British Library. The picture is reduced in size. It shows the same three-part division that Adalbero described.
-
-- **Trace and message**: A trace is something that was not made to tell a story, for example a charter or a plan. A message is something that was written or painted on purpose for later, for example a poem or a chronicle.
 
 ### Practise
 
@@ -103,7 +103,7 @@ Picture: A decorated initial letter from a manuscript. On the left stands a cler
 - Task: Jost asks the three people in the picture: What is your task? Match each number to the task and the estate.
 - Answer format: match each item on the left with one on the right
 - Solution: 1 – Working (third estate); 2 – Praying (first estate); 3 – Fighting (second estate)
-- Explanation: The priest is a churchman, because his task is praying. The knight belongs to the nobility, because he fights and protects. The peasant family belongs to the third estate, because it works and feeds everybody. This order had no fourth estate for traders.
+- Explanation: The priest prays, the knight fights, the peasant family works and feeds everybody.
 - Link: [../?via=tutor#staendegesellschaft-zuordnen](../?via=tutor#staendegesellschaft-zuordnen)
 
 ### Exercise staendegesellschaft-quelle
@@ -115,7 +115,7 @@ Picture: A decorated initial letter from a manuscript. On the left stands a cler
   - ✗ The groups need each other, so those who fight should come first. – Adalbero was a churchman himself and names praying first.
   - ✓ God wanted the order with three groups, and each has its task. – That is what the retelling says. Adalbero wrote as a churchman and wanted to explain why the order is right.
 - Solution: God wanted the order with three groups, and each has its task.
-- Explanation: The source card shows: a bishop wrote for the king because he wanted to justify the order. A source always shows the point of view of its author.
+- Explanation: A source always shows the point of view of its author.
 - Link: [../?via=tutor#staendegesellschaft-quelle](../?via=tutor#staendegesellschaft-quelle)
 
 ### Exercise staendegesellschaft-geburt

@@ -65,7 +65,7 @@ In daily life shared prayer, silence, physical work and study took turns. Monast
 
 Where did all this take place?
 
-Picture: Plan of a monastery complex surrounded by a dashed wall. 1 The cross-shaped church lies on one side. 2 The cloister, a walkway around a green courtyard, lies in the middle. 3 Above the cloister lies the writing room with library, 4 next to it the dormitory, 5 below the cloister the dining hall. 6 The guest house lies in the corner near the church, 7 the workshops and stables lie at the edge. Caption: Own, simplified drawing, not the monastery plan. Labels: 1 Church, 2 Cloister around a courtyard, 3 Writing room and library, 4 Dormitory, 5 Dining hall, 6 Guest house, 7 Workshops and stables
+Picture: Plan of a monastery complex surrounded by a dashed wall. 1 The cross-shaped church lies on one side. 2 The cloister, a walkway around a green courtyard, lies in the middle. 3 Above the cloister lies the writing room with library, next to and below the cloister further rooms. 4 The guest house lies in the corner near the church, 5 the workshops and stables lie at the edge. Caption: Own, simplified drawing of a monastery, not the Plan of St Gall, which you will meet further down. Labels: 1 Church, 2 Cloister: a walkway around a courtyard, 3 Writing room and library, 4 Guest house, 5 Workshops and stables
 
 Why were monasteries important?
 
@@ -79,9 +79,7 @@ Third, for the **economy**: monasteries owned land and were often lords of the m
 
 **Source: the Plan of St Gall.** About 825/26 the plan of a monastery was made in Reichenau monastery. It is named so because it is kept in St Gall today. We know of no earlier drawing of a monastery from the Middle Ages. **Retelling** (own text): on parchment, an animal skin for writing on, a church, living rooms, workrooms and gardens are drawn.
 
-Who drew it, for whom and what for?
-
-Source card for the Plan of St Gall:
+Who drew the plan, for whom and what for? Source card for the Plan of St Gall:
 - Question | Answer
 - What? | A drawn plan of a monastery on parchment
 - Who? | People in Reichenau monastery, names unknown

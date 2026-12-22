@@ -49,33 +49,37 @@ Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis
 
 **Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?**
 
-**Jost** ist ein erfundener Junge. Er ist 13 Jahre alt, und sein Vater ist Bauer. Jost will verstehen, wie die Menschen zusammenleben. Deshalb fragt Jost jede Person im Dorf: Wem gehorchst du? Wofür arbeitest du? Was darfst du?
+Oben zeigt ein **Zeitstrahl** die Zeit von links (früher) nach rechts (heute). Der dunkle Balken ist die Zeit dieser App.
 
-Nach dieser Seite kannst du die drei **Stände** des Mittelalters beschreiben. Wen Jost trifft, zeigt das Bild.
+**Jost**, ein erfundener Junge von 13 Jahren, ist Sohn eines Bauern. Er fragt jede Person im Dorf: Wem gehorchst du? Wofür arbeitest du? Was darfst du?
 
-Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf. Links auf einem Hügel steht 4 eine Burg, an ihrem Weg 3 ein Ritter. Rechts vom Dorf liegen drei Felder, unten fließt ein Fluss. Bildunterschrift: Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Eigene Zeichnung mit erfundenen Personen. Beschriftungen: 1 Bauernfamilie mit Jost, 2 Priester, 3 Ritter, 4 Burg
+Danach kannst du die drei **Stände** beschreiben. Wen Jost trifft, zeigt das **Wimmelbild**. Jede Zahl ist darunter erklärt; anklicken musst du nichts.
+
+Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Die Bauernfamilie steht zwischen den Häusern, 2 der Priester steht neben dem Dorf. Links auf einem Hügel steht eine Burg, an ihrem Weg 3 ein Ritter. Rechts vom Dorf liegen drei Felder, unten fließt ein Fluss. Bildunterschrift: Das Wimmelbild von Josts Heimat. Es wächst mit jedem Kapitel. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Bauernfamilie mit Jost, 2 Priester, 3 Ritter
 
 ### Beten, kämpfen, arbeiten
 
-Im Mittelalter lebten die Menschen in einer **Ständegesellschaft**. Jeder gehörte zu einem **Stand**. In seinen Stand wurde man in der Regel hineingeboren. Deshalb blieb ein Bauernsohn meist Bauer.
-
-Wer tat was?
+Im Mittelalter lebten die Menschen in einer **Ständegesellschaft**. Jeder gehörte zu einem **Stand**. In seinen Stand wurde man in der Regel hineingeboren. Deshalb blieb ein Bauernsohn meist Bauer. Geld oder viel Land änderten den Stand nicht. Einen eigenen Stand für Händler gab es in dieser Ordnung nicht.
 
 - Die **Geistlichen** beten, zum Beispiel Priester, Mönche und Nonnen. Viele Menschen glaubten, dass Gebete ihnen helfen, nach dem Tod zu Gott zu kommen.
 - Die **Adligen** kämpfen und schützen das Land, zum Beispiel Fürsten und Ritter. Dafür brauchen sie teure Pferde und Rüstungen.
 - Die **Bauern** arbeiten auf dem Feld und ernähren alle anderen. Zu ihnen zählten auch Handwerker auf dem Land.
 
-Die meisten waren Bauern, auch Josts Familie. Sie waren keine Krieger und brauchten deshalb Schutz. Dafür gaben sie ihrem Herrn einen Teil der Ernte. Viele durften auch nicht einfach wegziehen.
+Die meisten waren Bauern. Sie waren keine Krieger und brauchten deshalb Schutz. Dafür gaben sie ihrem Herrn einen Teil der Ernte. Viele durften auch nicht einfach wegziehen.
 
 - **Ständegesellschaft**: Eine Ordnung, in der die Menschen in Gruppen mit festen Aufgaben und Rechten leben. Zu welcher Gruppe man gehört, hängt vor allem von der Geburt ab.
 
 - **Stand**: Eine Gruppe von Menschen mit eigenen Aufgaben und Rechten, zum Beispiel die Geistlichen, die Adligen oder die Bauern.
 
-**Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero ein Gedicht an König Robert. Adalbero war Bischof, also ein hoher Geistlicher, in Laon in Frankreich. In dem Gedicht teilt er die Menschen in drei Gruppen: Die einen beten, die anderen kämpfen, die dritten arbeiten. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
+Bild: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten. Bildunterschrift: Wie zeigte ein Maler die drei Stände? Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library.
 
-Wer schrieb das, für wen und warum? Darauf antwortet das Quellenkärtchen. Hier heißt „Tradition“: absichtlich für andere gemacht.
+**Quelle: Ein Bischof erklärt die Ordnung.** Um 1025 schrieb Adalbero, Bischof von Laon in Frankreich, ein Gedicht an König Robert. Darin teilt er die Menschen in Betende, Kämpfende und Arbeitende. **Nacherzählung** (eigener Text, nicht der Wortlaut): Jede Gruppe braucht die anderen, und Gott hat diese Ordnung gewollt.
 
-Quellenkärtchen zu Adalberos Gedicht:
+Ein **Quellenkärtchen** befragt die Quelle. Dabei helfen zwei Wörter:
+
+- **Überrest und Tradition**: Ein Überrest ist etwas, das nicht zum Erzählen gemacht wurde, zum Beispiel eine Urkunde oder ein Plan. Eine Tradition ist etwas, das man absichtlich für später geschrieben oder gemalt hat, zum Beispiel ein Gedicht oder eine Chronik.
+
+Wer schrieb das Gedicht, für wen und warum? Quellenkärtchen zu Adalberos Gedicht:
 - Frage | Antwort
 - Was? | Ein Gedicht über die Ordnung der Gesellschaft
 - Wer? | Adalbero, Bischof von Laon, also selbst ein Geistlicher
@@ -83,10 +87,6 @@ Quellenkärtchen zu Adalberos Gedicht:
 - Für wen? | Für König Robert
 - Warum? | Der Bischof wollte zeigen, dass die Ordnung mit drei Gruppen richtig ist. Deshalb berief er sich auf Gott. Das Beten, die Aufgabe seines eigenen Standes, nannte er zuerst.
 - Überrest oder Tradition? | Tradition: absichtlich geschrieben, um zu überzeugen
-
-Bild: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Geistlicher in langem Gewand und hebt die Hand. In der Mitte steht ein Ritter in blauer Rüstung mit Helm und Schild. Rechts stützt sich ein Bauer auf einen Spaten. Bildunterschrift: Wie zeigte ein Maler die drei Stände? Bildquelle: Geistlicher, Ritter und Bauer als die drei Stände. Buchmalerei aus einer französischen Handschrift, Ende des 13. Jahrhunderts. Die Handschrift heißt „Li Livres dou Santé“ und liegt in der British Library. Das Bild ist verkleinert. Es zeigt dieselbe Dreiteilung, die Adalbero beschrieb.
-
-- **Überrest und Tradition**: Ein Überrest ist etwas, das nicht zum Erzählen gemacht wurde, zum Beispiel eine Urkunde oder ein Plan. Eine Tradition ist etwas, das man absichtlich für später geschrieben oder gemalt hat, zum Beispiel ein Gedicht oder eine Chronik.
 
 ### Üben
 
@@ -103,7 +103,7 @@ Bild: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Gei
 - Aufgabe: Jost fragt die drei Menschen im Bild: Was ist deine Aufgabe? Ordne jeder Nummer die Aufgabe und den Stand zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Arbeiten (dritter Stand); 2 – Beten (erster Stand); 3 – Kämpfen (zweiter Stand)
-- Erklärung: Der Priester ist ein Geistlicher, denn seine Aufgabe ist das Beten. Der Ritter gehört zum Adel, weil er kämpft und schützt. Die Bauernfamilie gehört zum dritten Stand, denn sie arbeitet und ernährt alle. Für Händler gab es in dieser Ordnung keinen vierten Stand.
+- Erklärung: Der Priester betet, der Ritter kämpft, die Bauernfamilie arbeitet und ernährt alle.
 - Link: [../?via=tutor#staendegesellschaft-zuordnen](../?via=tutor#staendegesellschaft-zuordnen)
 
 ### Aufgabe staendegesellschaft-quelle
@@ -115,7 +115,7 @@ Bild: Ein verzierter Anfangsbuchstabe aus einer Handschrift. Links steht ein Gei
   - ✗ Die Gruppen brauchen einander, deshalb sollen die Kämpfenden an erster Stelle stehen. – Adalbero war selbst Geistlicher und nennt das Beten zuerst.
   - ✓ Gott hat die Ordnung mit drei Gruppen gewollt, und jede hat ihre Aufgabe. – Genau das sagt die Nacherzählung. Adalbero schrieb als Geistlicher und wollte begründen, warum die Ordnung richtig ist.
 - Lösung: Gott hat die Ordnung mit drei Gruppen gewollt, und jede hat ihre Aufgabe.
-- Erklärung: Das Quellenkärtchen zeigt: Ein Bischof schrieb für den König, weil er die Ordnung rechtfertigen wollte. Eine Quelle zeigt immer die Sicht ihres Verfassers.
+- Erklärung: Eine Quelle zeigt immer die Sicht ihres Verfassers.
 - Link: [../?via=tutor#staendegesellschaft-quelle](../?via=tutor#staendegesellschaft-quelle)
 
 ### Aufgabe staendegesellschaft-geburt

@@ -53,7 +53,7 @@ Jost lebt auf dem Land, in der Grundherrschaft: Die Bauern sind an ihren Herrn g
 
 Nach dieser Seite kannst du erklären, warum im Mittelalter Städte gegründet wurden und was eine Stadt von einem Dorf unterschied. Das Bild zeigt dir zuerst, wo die neue Stadt liegt und woran du sie erkennst.
 
-Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Ein Haus mit Turm ist das Rathaus. 3 Zwischen den Häusern liegt der Markt, 4 davor steht ein Kaufmann. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster. Bildunterschrift: Das Wimmelbild wächst: Jetzt gehört eine Stadt dazu. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Stadtmauer, 2 Rathaus mit Turm, 3 Markt, 4 Kaufmann
+Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die Stadtmauer hat Zinnen. 2 Zwischen den Häusern liegt der Markt. Links davon liegen Dorf, Felder, Fronhof, Burg und Kloster. Bildunterschrift: Das Wimmelbild wächst: Jetzt gehört eine Stadt dazu. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Stadtmauer, 2 Markt
 
 ### Markt, Mauer, Stadtrecht
 
@@ -61,7 +61,7 @@ Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 Die
 
 **Wer eine Stadt gründete.** Ein **Stadtherr**, zum Beispiel ein König, Fürst oder Bischof, konnte einen solchen Ort zur Stadt machen. Dazu gab er ihm das **Stadtrecht**. Das tat er auch zu seinem eigenen Vorteil: Wo viel gehandelt wurde, konnte er Zölle und Abgaben einnehmen.
 
-**Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**.
+**Was die Stadt vom Dorf unterschied.** Eine Stadt hatte vor allem drei Dinge: einen **Markt**, auf dem man handelte, eine **Mauer**, die schützte, und das **Stadtrecht**. Eine Kirche hatte dagegen auch manches Dorf.
 
 **Was das Stadtrecht war.** Es war kein einzelnes Gesetz, sondern mehrere Rechte zusammen. Am Anfang stand meist das Marktrecht. Dazu kamen ein eigenes Gericht und das Recht, eine Mauer zu bauen.
 
@@ -73,7 +73,7 @@ Wie stellten sich Menschen am Ende des Mittelalters eine Stadt vor? Das zeigt ei
 
 Bild: Kolorierter Holzschnitt einer Stadtansicht mit einer Mauer mit Rundtürmen, vielen Häusern mit roten und blauen Dächern und hohen Kirchtürmen. Über der Stadt steht der Name AVGVSTA. Bildunterschrift: Bildquelle: Augsburg (lateinisch Augusta), Holzschnitt in der Schedelschen Weltchronik, 1493. Er zeigt eine Stadt mit Mauer und Türmen. Er entstand aber viel später als die ersten Stadtgründungen. Das Bild ist verkleinert.
 
-Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? (Quellenkärtchen):
+Wer hat das Bild von Augsburg wann, für wen und wozu gemacht? Quellenkärtchen zum Bild von Augsburg:
 - Frage | Antwort
 - Was? | Eine gedruckte Stadtansicht von Augsburg
 - Wer? | Die Werkstatt von Michael Wolgemut und Wilhelm Pleydenwurff für die Chronik von Hartmann Schedel

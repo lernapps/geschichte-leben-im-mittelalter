@@ -51,9 +51,9 @@ Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis
 
 **Berthold** ist ein erfundener Kaufmann. Wie du schon weißt, gehörten Kaufleute in der Stadt zu den reichen Familien. Berthold lädt Pelze und Wachs auf sein Schiff. Er will damit nach Westen segeln, weil er die Waren dort gut verkaufen kann. Doch allein ist die Fahrt gefährlich: Seeräuber können das Schiff überfallen.
 
-Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt die Karte.
+Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt eine **Karte**: Die Linien sind Handelswege, die Punkte Orte. Unter der Karte steht, was jede Zahl bedeutet. Du musst nichts anklicken.
 
-Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite. Bildunterschrift: Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Die durchgezogene Linie zeigt den Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung. Beschriftungen: 1 Nowgorod: Pelze, Wachs, Holz und Getreide, 2 Lübeck: wichtige Hafenstadt an der Ostsee, 3 Brügge und London: Tuche und Wein
+Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite. Bildunterschrift: Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Durchgezogen: Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung. Beschriftungen: 1 Nowgorod: Pelze, Wachs, Holz und Getreide, 2 Lübeck: wichtige Hafenstadt an der Ostsee, 3 Brügge und London: Tuche und Wein
 
 ### Zusammen sicher über das Meer
 
@@ -103,7 +103,7 @@ Wer hat das Bild wann und wozu gemalt? Quellenkärtchen zum Bildnis von Derick B
 - Aufgabe: Was war die Hanse?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Bund von Rittern und Fürsten für den Krieg gegen Dänemark – Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war vor allem ein Bund für den Handel.
+  - ✗ Ein Bund von Rittern und Fürsten, der Kriege führte – Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war vor allem ein Bund für den Handel.
   - ✗ Ein Bund von Bischöfen und Klöstern für die Mission im Norden – Die Hanse wollte Waren sicher handeln, nicht den Glauben verbreiten. Bischöfe und Klöster hatten sie nicht gegründet.
   - ✓ Ein Bund von Kaufleuten und Städten für den Handel – Kaufleute und Städte an Nord- und Ostsee schlossen sich zusammen, weil sie sicher handeln wollten.
 - Lösung: Ein Bund von Kaufleuten und Städten für den Handel
@@ -124,9 +124,9 @@ Wer hat das Bild wann und wozu gemalt? Quellenkärtchen zum Bildnis von Derick B
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Tuche und Wein aus dem Westen nach Osten – Tuche und Wein waren fertige Waren aus Westeuropa.
-  - ✗ Seide aus China direkt nach Lübeck – Die Schiffe der Hanse fuhren nicht bis China. Seide kam auf anderen Wegen nach Europa.
+  - ✗ Tuche und Wein aus Nordrussland nach Westen – Tuche und Wein kamen aus Westeuropa. Aus Nordrussland kamen zum Beispiel Holz und Getreide.
   - ✓ Pelze und Wachs aus dem Osten nach Westen – Pelze und Wachs waren Rohstoffe aus Nordrussland.
-  - ✗ Gold aus Afrika auf Koggen – Die Koggen der Hanse fuhren vor allem auf Nord- und Ostsee, nicht nach Afrika. Um Gold aus Afrika geht es auf der nächsten Seite.
+  - ✗ Pelze und Wachs aus Westeuropa nach Osten – Pelze und Wachs kamen aus Nordrussland. Aus Westeuropa kamen fertige Waren.
 - Lösung: Tuche und Wein aus dem Westen nach Osten; Pelze und Wachs aus dem Osten nach Westen
 - Erklärung: Der Handel der Hanse verband Nordrussland, Ostsee und Westeuropa.
 - Link: [../?via=tutor#hanse-ladung](../?via=tutor#hanse-ladung)

@@ -49,15 +49,15 @@ You already know the trade of the Hanse in the north. Now in Bruges, Berthold se
 
 After this page you can describe how Europe was linked with Asia and Africa by trade routes in the Middle Ages. Which routes were these? The map shows you.
 
-Picture: Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse. Caption: Trade routes to Asia and Africa on a simplified map (not to scale). Dashed: Silk Road. Dotted: route through the Sahara. Own drawing. Labels: 1 Coast of the Mediterranean: goods were shipped from here, 2 Chang'an in China: start of the Silk Road, 3 Sijilmasa: town on the northern edge of the Sahara, 4 Taghaza: salt, 5 Timbuktu: trading town in West Africa
+Picture: Schematic map of Europe, North Africa and Asia. A dashed line joins 1 the coast of the Mediterranean in the east with 2 Chang'an in China. A dotted line runs in West Africa from 3 Sijilmasa in the north over 4 Taghaza to 5 Timbuktu in the south. In the north lie the routes of the Hanse. Caption: Trade routes to Asia and Africa on a simplified map (not to scale). Solid: route of the Hanse. Dashed: Silk Road. Dotted: route through the Sahara. Own drawing. Labels: 1 Coast of the Mediterranean: goods were shipped from here, 2 Chang'an in China: start of the Silk Road, 3 Sijilmasa: town on the northern edge of the Sahara, 4 Taghaza: salt, 5 Timbuktu: trading town in West Africa
 
 ### Caravans and ships
 
-The **Silk Road** was a network of routes for caravans (traders who travel in groups with pack animals). It led from the Mediterranean across Central Asia to East Asia. Silk, porcelain and spices went west, wool, gold and silver went east.
+The **Silk Road** was a network of routes for caravans (traders who travel in groups with pack animals). It led from the Mediterranean across Central Asia to East Asia, where it started in Chang'an in China. Silk, porcelain and spices went west, wool, gold and silver went east.
 
 The whole way was very long and hard. So hardly any merchant travelled from one end to the other. A middleman bought the goods, carried them a part of the way and sold them for more to the next one. At the Mediterranean they were loaded onto ships. Ideas travelled with the goods, for example the knowledge of how to make paper, and sadly diseases too.
 
-Another route led through the Sahara. West Africa had gold but little salt, and every person needs salt. Traders from North Africa wanted the gold. So their **camels** carried salt, for example from Taghaza in the middle of the desert, to the south. There they traded it for gold. The empire of Mali grew rich from this trade, and its town Timbuktu became an important trading centre.
+Another route led through the Sahara. West Africa had gold but little salt, and every person needs salt. Traders from North Africa wanted the gold. Many caravans set out from Sijilmasa, on the northern edge of the Sahara. So their **camels** carried salt, for example from Taghaza in the middle of the desert, to the south. There they traded it for gold. The empire of Mali grew rich from this trade, and its town Timbuktu became an important trading centre.
 
 People were also traded on the routes through the Sahara. Traders took them by force from West Africa to the north and sold them as slaves. Those taken lost their freedom. That was a grave injustice.
 

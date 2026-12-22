@@ -53,7 +53,7 @@ Jost and his father carry a sack of grain to the **manor farm**. That is the far
 
 Then you can explain how peasants lived and worked under **manorialism**.
 
-Picture: Drawing of a landscape. In the middle lies a village with a church. 1 To the left of the village stands the manor farm, a larger house. 2 The peasant family stands between the houses. 3 To the right of the village lie three fields. On the hills stand the castle on the left and 4 the monastery on the right. Caption: Where does Jost's family live? New are the manor farm and the monastery. Own drawing, invented figures. Labels: 1 Manor farm, 2 Peasant family, 3 Fields, 4 Monastery
+Picture: Drawing of a landscape. In the middle lies a village with a church. 1 To the left of the village stands the manor farm, a larger house. 2 The peasant family stands between the houses. 3 To the right of the village lie three fields. On the hills stand the castle on the left and 4 the monastery on the right. Caption: Where does Jost's family live? New are the manor farm and the monastery. Own drawing, invented figures. Labels: 1 Manor farm, 2 Peasant family with Jost, 3 Fields, 4 Monastery
 
 ### Dues and services for protection
 
@@ -79,15 +79,13 @@ The fields had to feed the family and the lord. The **three-field system** helpe
 
 The tasks changed every year. Earlier, often half of the land had rested, now only a third. So more grain grew.
 
-Picture: Three fields of equal size side by side. 1 The first is drawn with furrows for winter grain, 2 the second with green stalks for summer grain, 3 the third with grass and dots as fallow. Caption: What grows on the three fields? Simplified: in reality less neat. Labels: 1 Winter grain, sown in autumn, 2 Summer grain, sown in spring, 3 Fallow: rests and serves as pasture
+Picture: Three fields of equal size side by side. 1 The first is drawn with furrows for winter grain, 2 the second with green stalks for summer grain, 3 the third with grass and dots as fallow. Caption: What grows on the three fields? Simplified: in reality less neat. Own drawing. Labels: 1 Winter grain, sown in autumn, 2 Summer grain, sown in spring, 3 Fallow: rests and serves as pasture
 
 - **Three-field system**: A way of farming in which the land is divided into three parts. One part bears winter grain, one summer grain, one rests as fallow.
 
 **Source: a charter from 893.** A charter records rights and duties in a binding way. In it King Arnulf decided: peasants who came under the power of a lord should serve him from then on. In return the lord should protect them and have power over them. **Retelling** (not the original wording).
 
-In the card, “message” means: made on purpose for others.
-
-Who issued the charter, for whom and why? (Source card):
+Who issued the charter, for whom and why? Source card for the charter of 893:
 - Question | Answer
 - What? | A charter about peasants who come under the power of a lord
 - Who? | King Arnulf

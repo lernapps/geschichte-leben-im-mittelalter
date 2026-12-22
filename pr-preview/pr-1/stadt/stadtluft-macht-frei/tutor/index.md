@@ -57,7 +57,7 @@ Aber darf er dort bleiben? Oder kann sein Herr ihn zurückholen? Nach dieser Sei
 
 **Der Herr wehrt sich.** Die Herren wollten geflohene Leute zurückhaben, denn sie brauchten deren Arbeit und Abgaben. Vor Ablauf der Frist konnte ein Herr das erreichen. Dafür musste er mit sieben Zeugen beweisen, dass der Geflohene zu ihm gehörte. Dann musste dieser ihm wieder dienen.
 
-**Warum die Stadt lockte.** In der Stadt konnte man die Grundherrschaft hinter sich lassen. Außerdem gab es Arbeit im Handwerk und im Handel, und die wachsenden Städte brauchten Menschen.
+**Warum die Stadt lockte.** In der Stadt konnte man die Grundherrschaft hinter sich lassen. Außerdem gab es Arbeit im Handwerk und im Handel, und die wachsenden Städte brauchten Menschen. Regeln gab es aber auch hier: Das Handwerk regelten die Zünfte, Vereinigungen von Handwerkern, und eine Werkstatt führte nur ein Meister.
 
 **Die Fürsten bremsen.** Die Fürsten wollten ihre Leute nicht an die Städte verlieren. Deshalb verboten König und Kaiser 1231/32 den königlichen Städten, Unfreie der Fürsten und der Kirche aufzunehmen.
 
@@ -100,7 +100,7 @@ Was gilt für Jost im Dorf, und was gilt für ihn in der Stadt?:
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nein, denn die Frist ist vorbei, und Jost ist nun frei. – Genau das besagt der Grundsatz „Stadtluft macht frei“.
-  - ✗ Ja, aber nur, wenn der Bürgermeister es ihm erlaubt. – Nach Ablauf der Frist konnte der Herr Jost nicht mehr zurückfordern. Eine Erlaubnis änderte daran nichts.
+  - ✗ Ja, aber nur, wenn die Stadt es ihm erlaubt. – Nach Ablauf der Frist konnte der Herr Jost nicht mehr zurückfordern. Eine Erlaubnis änderte daran nichts.
   - ✗ Ja, denn wer unfrei geboren war, blieb an seinen Herrn gebunden. – Wer in die Stadt floh, konnte dort nach einem Jahr und einem Tag frei werden.
 - Lösung: Nein, denn die Frist ist vorbei, und Jost ist nun frei.
 - Erklärung: Nach einem Jahr und einem Tag war der Geflohene von seinem Herrn befreit.

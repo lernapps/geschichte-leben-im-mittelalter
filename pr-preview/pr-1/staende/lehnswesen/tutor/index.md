@@ -51,13 +51,15 @@ Nach dieser Seite kannst du das **Lehnswesen** erklären, die Ordnung, in der ei
 
 ### Land gegen Treue
 
-Das Wort **Lehen** kommt von „leihen“: Ein Lehen ist **geliehenes Land**. Ein **Lehnsherr** überlässt es einem anderen, dem **Vasallen**, ohne es ihm zu schenken. Der Vasall darf von dem Land leben. Dafür verspricht er seinem Herrn **Treue** und **Kriegsdienst**. Beide schwören, einander nicht zu schaden.
+Das Wort **Lehen** kommt von „leihen“: Ein Lehen ist **geliehenes Land**. Ein **Lehnsherr** überlässt es einem anderen, dem **Vasallen**, ohne es ihm zu schenken oder zu verkaufen. Der Vasall darf von dem Land leben. Dafür verspricht er seinem Herrn **Treue** und **Kriegsdienst**. Beide schwören, einander nicht zu schaden.
 
 **Warum taten sie das?** Ein König konnte sein großes Reich nicht allein verwalten, und er brauchte Krieger. Reichtum bestand damals vor allem aus Land. Deshalb belohnte er seine Helfer mit Land. Ein Ritter wiederum brauchte Einkommen, denn Pferd und Rüstung waren teuer.
 
-Der König gab Land an Herzöge, Grafen und Bischöfe. Diese gaben Teile davon an Ritter weiter. Auf dem Land arbeiteten Bauern. Wer stand also oben und wer unten? Das zeigt das Bild als Pyramide.
+Der König gab Land an Herzöge, Grafen und Bischöfe. Diese gaben Teile davon an Ritter weiter. Auf dem Land arbeiteten Bauern. Sie bekamen kein Lehen, sondern gaben ihrem Herrn einen Teil der Ernte.
 
-Bild: Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen. Bildunterschrift: Die Lehnspyramide, eine eigene Zeichnung. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Die Zeichnung vereinfacht, denn in Wirklichkeit war die Ordnung weniger übersichtlich. Die Bauern bekamen kein Lehen. Für sie und ihren Herrn galt eine eigene Ordnung, die Grundherrschaft. Sie stehen unten, weil sie das Land bearbeiteten. Beschriftungen: ▲ Wenige Menschen, 1 König, 2 Herzöge, Grafen und Bischöfe, 3 Ritter, 4 Bauern, ▼ Die meisten Menschen
+Wer stand also oben und wer unten? Das zeigt eine **Pyramide**: Jede Stufe ist eine Gruppe. Je höher die Stufe, desto mehr Macht. Je breiter die Stufe, desto mehr Menschen. Unter dem Bild steht, was jedes Zeichen bedeutet. Du musst nichts anklicken.
+
+Bild: Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen. Bildunterschrift: Die Lehnspyramide, eine eigene Zeichnung. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Die Zeichnung vereinfacht, denn in Wirklichkeit war die Ordnung weniger übersichtlich. Die Bauern bekamen kein Lehen. Für sie und ihren Herrn galt eine eigene Ordnung, die du im nächsten Kapitel kennenlernst. Sie stehen unten, weil sie das Land bearbeiteten. Beschriftungen: ▲ Wenige Menschen, 1 König, 2 Herzöge, Grafen und Bischöfe, 3 Ritter, 4 Bauern, ▼ Die meisten Menschen
 
 - **Lehen**: Land oder ein Recht, das ein Herr einem anderen leiht. Das Lehen bleibt geliehen, auch wenn der Vasall es nutzt.
 

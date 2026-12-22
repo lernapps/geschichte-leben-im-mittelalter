@@ -51,7 +51,7 @@ Interactive: Timeline: this learning app is about the Middle Ages, from about 80
 
 At the market Jost meets **Rachel** of the Meir family, an invented Jewish girl of twelve. Jost asks: Who do you obey? Rachel answers: our community and the king, because he protects us.
 
-Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river. Caption: Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community (own drawing, invented figures). Labels: 1 Lane and house of the Meir family
+Picture: Drawing of a landscape. At the bottom right lies a town with a wall. 1 In the town a narrow lane leads to a house with a pointed roof, the house of the Meir family. To the left of it lie village, castle, monastery and harbour on the river. Caption: Where does Rachel live? The busy scene grows: now it also shows the lane of the Jewish community. Own drawing, invented figures. Labels: 1 Lane and house of the Meir family
 
 ### Protection, special law, violence
 
@@ -76,7 +76,7 @@ Christians accused Jews of invented deeds: that they killed children (**ritual m
 Who gave this letter, and why? Source card for the letter of protection of Worms of 1090:
 - Question | Answer
 - What? | A letter of protection for Jews
-- Who? | Emperor Henry IV of the Salian family
+- Who? | Emperor Henry IV
 - When? | 1090
 - For whom? | For the Jews in Worms
 - Why? | The emperor wanted to protect the Jews. At the same time he earned from it, because they paid for the protection.

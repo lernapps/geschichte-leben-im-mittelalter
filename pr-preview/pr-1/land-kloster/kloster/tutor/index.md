@@ -65,7 +65,7 @@ Im Alltag wechselten gemeinsames Gebet, Stille, körperliche Arbeit und Lernen. 
 
 Wo fand all das statt?
 
-Bild: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, 4 daneben der Schlafsaal, 5 unter dem Kreuzgang der Speisesaal. 6 Das Gästehaus liegt in der Ecke bei der Kirche, 7 die Werkstätten und Ställe liegen am Rand. Bildunterschrift: Eigene, vereinfachte Zeichnung, nicht der Klosterplan. Beschriftungen: 1 Kirche, 2 Kreuzgang um einen Innenhof, 3 Schreibstube und Bibliothek, 4 Schlafsaal, 5 Speisesaal, 6 Gästehaus, 7 Werkstätten und Ställe
+Bild: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, daneben und darunter weitere Räume. 4 Das Gästehaus liegt in der Ecke bei der Kirche, 5 die Werkstätten und Ställe liegen am Rand. Bildunterschrift: Eigene, vereinfachte Zeichnung eines Klosters, nicht der St. Galler Klosterplan, den du weiter unten kennenlernst. Beschriftungen: 1 Kirche, 2 Kreuzgang: ein Gang um einen Innenhof, 3 Schreibstube und Bibliothek, 4 Gästehaus, 5 Werkstätten und Ställe
 
 Warum waren Klöster wichtig?
 
@@ -79,9 +79,7 @@ Drittens für die **Wirtschaft**: Klöster besaßen Land und waren oft selbst Gr
 
 **Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau der Plan eines Klosters. Er heißt so, weil er heute in St. Gallen aufbewahrt wird. Eine frühere Klosterzeichnung aus dem Mittelalter kennen wir nicht. **Nacherzählung** (eigener Text): Auf Pergament, einer Tierhaut zum Schreiben, sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
 
-Wer zeichnete ihn, für wen und wozu?
-
-Quellenkärtchen zum St. Galler Klosterplan:
+Wer zeichnete den Plan, für wen und wozu? Quellenkärtchen zum St. Galler Klosterplan:
 - Frage | Antwort
 - Was? | Ein gezeichneter Plan eines Klosters auf Pergament
 - Wer? | Menschen im Kloster Reichenau, Namen unbekannt

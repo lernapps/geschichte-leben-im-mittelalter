@@ -51,7 +51,7 @@ Jost wonders who is allowed to have a say here. After this page you can explain 
 
 Where did the councillors meet? The photo shows such a hall.
 
-Picture: Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall. Caption: The council stalls, that is the benches of the council, in the town hall of Bremen. The photo postcard was made between 1890 and 1940, so it is no source from the Middle Ages. It shows the hall in which the councillors of a Hanseatic town sat, that is, a town of the trading league called the Hanse. Today's furnishing is younger than the Middle Ages.
+Picture: Large hall with a richly decorated wooden ceiling, chandeliers, a hanging model of a sailing ship and wooden stalls along the wall. Caption: The council stalls, that is the benches of the council, in the town hall of Bremen. The photo postcard was made between 1890 and 1940, so it is no source from the Middle Ages. It shows the hall in which the councillors of Bremen sat. Today's furnishing is younger than the Middle Ages.
 
 ### The council and the imperial city
 

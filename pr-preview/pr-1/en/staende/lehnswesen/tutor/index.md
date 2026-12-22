@@ -51,13 +51,15 @@ After this page you can explain **feudalism**, the order in which a lord lends l
 
 ### Land for loyalty
 
-A **fief** is land that is lent. A **lord** lets another person, the **vassal**, have it without giving it to him as a present. The vassal may live from the land. In return he promises his lord **loyalty** and **military service**. Both swear not to harm each other.
+A **fief** is land that is lent. A **lord** lets another person, the **vassal**, have it without giving or selling it to him. The vassal may live from the land. In return he promises his lord **loyalty** and **military service**. Both swear not to harm each other.
 
 **Why did they do this?** A king could not manage his big empire alone, and he needed warriors. In those days wealth was mainly land. So he rewarded his helpers with land. A knight, in turn, needed an income, because horse and armour were expensive.
 
-The king gave land to dukes, counts and bishops. They passed parts of it on to knights. Peasants worked on the land. So who was at the top and who at the bottom? The picture shows this as a pyramid.
+The king gave land to dukes, counts and bishops. They passed parts of it on to knights. Peasants worked on the land. They got no fief but gave their lord a part of the harvest.
 
-Picture: A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people. Caption: The feudal pyramid, an own drawing. Land moves from top to bottom, loyalty and services from bottom to top. The drawing simplifies, because in reality the order was less clear. The peasants got no fief. For them and their lord there was a separate order, manorialism. They stand at the bottom because they worked the land. Labels: ▲ A few people, 1 King, 2 Dukes, counts and bishops, 3 Knights, 4 Peasants, ▼ Most people
+So who was at the top and who at the bottom? A **pyramid** shows this: each layer is a group. The higher the layer, the more power. The wider the layer, the more people. Below the picture you can read what each sign means. You do not need to click anything.
+
+Picture: A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people. Caption: The feudal pyramid, an own drawing. Land moves from top to bottom, loyalty and services from bottom to top. The drawing simplifies, because in reality the order was less clear. The peasants got no fief. For them and their lord there was a separate order, which you will meet in the next chapter. They stand at the bottom because they worked the land. Labels: ▲ A few people, 1 King, 2 Dukes, counts and bishops, 3 Knights, 4 Peasants, ▼ Most people
 
 - **Fief**: Land or a right that a lord lends to someone else. The fief stays lent, even if the vassal uses it.
 

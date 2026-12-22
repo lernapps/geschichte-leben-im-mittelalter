@@ -51,7 +51,7 @@ Jost fragt sich, wer hier mitreden darf. Nach dieser Seite kannst du erklären, 
 
 Wo berieten die Ratsherren? Das Foto zeigt eine solche Halle.
 
-Bild: Große Halle mit reich verzierter Holzdecke, Kronleuchtern, einem hängenden Segelschiffsmodell und Holzgestühl an der Wand. Bildunterschrift: Das Ratsgestühl, also die Sitzbänke des Rates, im Rathaus von Bremen. Die Foto-Postkarte entstand zwischen 1890 und 1940, ist also keine Quelle aus dem Mittelalter. Sie zeigt die Halle, in der die Ratsherren einer Hansestadt saßen, also einer Stadt des Handelsbundes Hanse. Die heutige Ausstattung ist jünger als das Mittelalter.
+Bild: Große Halle mit reich verzierter Holzdecke, Kronleuchtern, einem hängenden Segelschiffsmodell und Holzgestühl an der Wand. Bildunterschrift: Das Ratsgestühl, also die Sitzbänke des Rates, im Rathaus von Bremen. Die Foto-Postkarte entstand zwischen 1890 und 1940, ist also keine Quelle aus dem Mittelalter. Sie zeigt die Halle, in der die Ratsherren von Bremen saßen. Die heutige Ausstattung ist jünger als das Mittelalter.
 
 ### Der Rat und die Reichsstadt
 

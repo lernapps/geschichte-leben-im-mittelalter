@@ -53,7 +53,7 @@ Jost trägt mit seinem Vater einen Sack Getreide zum **Fronhof**. So heißt der 
 
 Danach kannst du erklären, wie Bauern in der **Grundherrschaft** lebten und arbeiteten.
 
-Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Links vom Dorf steht der Fronhof, ein größeres Haus. 2 Zwischen den Häusern steht die Bauernfamilie. 3 Rechts vom Dorf liegen drei Felder. Auf den Hügeln stehen links die Burg und 4 rechts das Kloster. Bildunterschrift: Wo lebt Josts Familie? Neu sind Fronhof und Kloster. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Fronhof, 2 Bauernfamilie, 3 Felder, 4 Kloster
+Bild: Zeichnung einer Landschaft. In der Mitte liegt ein Dorf mit Kirche. 1 Links vom Dorf steht der Fronhof, ein größeres Haus. 2 Zwischen den Häusern steht die Bauernfamilie. 3 Rechts vom Dorf liegen drei Felder. Auf den Hügeln stehen links die Burg und 4 rechts das Kloster. Bildunterschrift: Wo lebt Josts Familie? Neu sind Fronhof und Kloster. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Fronhof, 2 Bauernfamilie mit Jost, 3 Felder, 4 Kloster
 
 ### Abgaben und Dienste gegen Schutz
 
@@ -79,15 +79,13 @@ Die Felder mussten Familie und Grundherrn ernähren. Dabei half die **Dreifelder
 
 Jährlich wechselten die Aufgaben. Früher ruhte oft die Hälfte des Ackers, jetzt nur noch ein Drittel. Deshalb wuchs mehr Getreide.
 
-Bild: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache. Bildunterschrift: Was wächst auf den drei Feldern? Vereinfacht: In Wirklichkeit weniger ordentlich. Beschriftungen: 1 Wintergetreide, im Herbst gesät, 2 Sommergetreide, im Frühjahr gesät, 3 Brache: ruht und dient als Weide
+Bild: Drei gleich große Felder nebeneinander. 1 Das erste ist mit Furchen für Wintergetreide gezeichnet, 2 das zweite mit grünen Halmen für Sommergetreide, 3 das dritte mit Gras und Punkten als Brache. Bildunterschrift: Was wächst auf den drei Feldern? Vereinfacht: In Wirklichkeit weniger ordentlich. Eigene Zeichnung. Beschriftungen: 1 Wintergetreide, im Herbst gesät, 2 Sommergetreide, im Frühjahr gesät, 3 Brache: ruht und dient als Weide
 
 - **Dreifelderwirtschaft**: Eine Art des Ackerbaus, bei der das Land in drei Teile geteilt ist. Ein Teil trägt Wintergetreide, einer Sommergetreide, einer ruht als Brache.
 
 **Quelle: Eine Urkunde von 893.** Eine Urkunde hält Rechte und Pflichten verbindlich fest. König Arnulf bestimmte darin: Bauern, die unter die Macht eines Herrn kamen, sollten ihm von nun an dienen. Dafür sollte der Herr sie schützen und über sie bestimmen. **Nacherzählung** (nicht der Wortlaut).
 
-Im Kärtchen heißt „Tradition“: absichtlich für andere gemacht.
-
-Wer stellte die Urkunde aus, für wen und warum? (Quellenkärtchen):
+Wer stellte die Urkunde aus, für wen und warum? Quellenkärtchen zur Urkunde von 893:
 - Frage | Antwort
 - Was? | Eine Urkunde über Bauern, die unter die Macht eines Herrn kommen
 - Wer? | König Arnulf

@@ -105,7 +105,7 @@ Whom did the pope address, and what did he want? Source card for the pope's warn
 
 ### And today?
 
-Today, too, people look for someone to blame in crises, because a simple explanation is reassuring. So you should check whether an accusation is true.
+Today, too, people look for someone to blame in crises, because a simple explanation is reassuring. So check: is there evidence, or only rumours?
 
 - Exercise `heute-sundenbock` (below)
 

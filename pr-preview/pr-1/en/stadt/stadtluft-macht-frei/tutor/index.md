@@ -57,7 +57,7 @@ But may he stay there? Or can his lord bring him back? After this page you can e
 
 **The lord fights back.** Lords wanted runaways back because they needed their work and dues. Before the time limit had passed, a lord could achieve this. To do so he had to prove with seven witnesses that the runaway belonged to him. Then the runaway had to serve him again.
 
-**Why the town was tempting.** In the town you could leave manorialism behind. There was also work in crafts and trade, and the growing towns needed people.
+**Why the town was tempting.** In the town you could leave manorialism behind. There was also work in crafts and trade, and the growing towns needed people. But there were rules here too: crafts were regulated by guilds, unions of craftspeople, and only a master ran a workshop.
 
 **The princes put on the brakes.** The princes did not want to lose their people to the towns. So in 1231/32 the king and the emperor forbade the royal towns to take in unfree people of the princes and the church.
 
@@ -100,7 +100,7 @@ What applies to Jost in the village, and what applies to him in the town?:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ No, because the time limit is over, and Jost is now free. – That is exactly what the principle “town air makes you free” says.
-  - ✗ Yes, but only if the mayor allows him to. – Once the time limit had passed, the lord could no longer claim Jost back. No permission changed that.
+  - ✗ Yes, but only if the town allows him to. – Once the time limit had passed, the lord could no longer claim Jost back. No permission changed that.
   - ✗ Yes, because someone born unfree stayed tied to their lord. – Someone who fled to a town could become free there after a year and a day.
 - Solution: No, because the time limit is over, and Jost is now free.
 - Explanation: After a year and a day the runaway was free from his lord.

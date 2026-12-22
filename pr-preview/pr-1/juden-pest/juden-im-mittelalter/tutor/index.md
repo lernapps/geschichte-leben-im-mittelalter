@@ -51,7 +51,7 @@ Interaktiv: Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis
 
 Auf dem Markt trifft Jost **Rachel** aus der Familie Meir, eine erfundene Jüdin von zwölf Jahren. Jost fragt: Wem gehorchst du? Rachel antwortet: unserer Gemeinde und dem König, denn er schützt uns.
 
-Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 In der Stadt führt eine enge Gasse zu einem Haus mit Spitzdach, das Haus der Familie Meir. Links davon liegen Dorf, Burg, Kloster und Hafen am Fluss. Bildunterschrift: Wo wohnt Rachel? Das Wimmelbild wächst: Jetzt zeigt es auch die Gasse der jüdischen Gemeinde (eigene Zeichnung, erfundene Figuren). Beschriftungen: 1 Gasse und Haus der Familie Meir
+Bild: Zeichnung einer Landschaft. Rechts unten liegt eine Stadt mit Mauer. 1 In der Stadt führt eine enge Gasse zu einem Haus mit Spitzdach, das Haus der Familie Meir. Links davon liegen Dorf, Burg, Kloster und Hafen am Fluss. Bildunterschrift: Wo wohnt Rachel? Das Wimmelbild wächst: Jetzt zeigt es auch die Gasse der jüdischen Gemeinde. Eigene Zeichnung, erfundene Figuren. Beschriftungen: 1 Gasse und Haus der Familie Meir
 
 ### Schutz, Sonderrecht, Gewalt
 
@@ -76,7 +76,7 @@ Christen warfen Juden erfundene Taten vor: Sie würden Kinder töten (**Ritualmo
 Wer gab diese Urkunde, und warum? Quellenkärtchen zum Wormser Schutzbrief von 1090:
 - Frage | Antwort
 - Was? | Ein Schutzbrief für Juden
-- Wer? | Kaiser Heinrich IV. aus der Familie der Salier
+- Wer? | Kaiser Heinrich IV.
 - Wann? | 1090
 - Für wen? | Für die Juden in Worms
 - Warum? | Der Kaiser wollte die Juden schützen. Zugleich verdiente er daran, denn sie zahlten für den Schutz.

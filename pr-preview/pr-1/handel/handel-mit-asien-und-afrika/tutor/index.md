@@ -49,15 +49,15 @@ Den Handel der Hanse im Norden kennst du schon. In Brügge sieht Berthold nun Pf
 
 Nach dieser Seite kannst du beschreiben, wie Europa im Mittelalter über Handelswege mit Asien und Afrika verbunden war. Welche Wege waren das? Das zeigt die Karte.
 
-Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine gestrichelte Linie verbindet 1 die Küste des Mittelmeers im Osten mit 2 Chang'an in China. Eine gepunktete Linie verläuft in Westafrika von 3 Sidschilmasa im Norden über 4 Taghaza nach 5 Timbuktu im Süden. Im Norden liegen die Wege der Hanse. Bildunterschrift: Handelswege nach Asien und Afrika auf einer vereinfachten Karte (nicht maßstabsgetreu). Gestrichelt: Seidenstraße. Gepunktet: Weg durch die Sahara. Eigene Zeichnung. Beschriftungen: 1 Küste des Mittelmeers: Hier wurden Waren verschifft, 2 Chang'an in China: Anfang der Seidenstraße, 3 Sidschilmasa: Stadt am Nordrand der Sahara, 4 Taghaza: Salz, 5 Timbuktu: Handelsstadt in Westafrika
+Bild: Schematische Karte von Europa, Nordafrika und Asien. Eine gestrichelte Linie verbindet 1 die Küste des Mittelmeers im Osten mit 2 Chang'an in China. Eine gepunktete Linie verläuft in Westafrika von 3 Sidschilmasa im Norden über 4 Taghaza nach 5 Timbuktu im Süden. Im Norden liegen die Wege der Hanse. Bildunterschrift: Handelswege nach Asien und Afrika auf einer vereinfachten Karte (nicht maßstabsgetreu). Durchgezogen: Weg der Hanse. Gestrichelt: Seidenstraße. Gepunktet: Weg durch die Sahara. Eigene Zeichnung. Beschriftungen: 1 Küste des Mittelmeers: Hier wurden Waren verschifft, 2 Chang'an in China: Anfang der Seidenstraße, 3 Sidschilmasa: Stadt am Nordrand der Sahara, 4 Taghaza: Salz, 5 Timbuktu: Handelsstadt in Westafrika
 
 ### Karawanen und Schiffe
 
-Die **Seidenstraße** war ein Netz von Wegen für Karawanen (Händler, die mit Lasttieren in Gruppen reisen). Sie führte vom Mittelmeer durch Zentralasien bis nach Ostasien. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber.
+Die **Seidenstraße** war ein Netz von Wegen für Karawanen (Händler, die mit Lasttieren in Gruppen reisen). Sie führte vom Mittelmeer durch Zentralasien bis nach Ostasien, wo sie in Chang'an in China begann. Nach Westen gingen Seide, Porzellan und Gewürze, nach Osten Wolle, Gold und Silber.
 
 Die ganze Strecke war sehr weit und mühsam. Deshalb reiste kaum ein Kaufmann von einem Ende zum anderen. Ein Zwischenhändler kaufte die Waren, trug sie ein Stück weiter und verkaufte sie teurer an den nächsten. Am Mittelmeer kamen sie auf Schiffe. Mit den Waren wanderten auch Ideen, zum Beispiel das Wissen, wie man Papier macht, und leider auch Krankheiten.
 
-Ein anderer Weg führte durch die Sahara. In Westafrika gab es Gold, aber wenig Salz, und jeder Mensch braucht Salz. Händler aus Nordafrika wollten das Gold. Deshalb brachten ihre **Kamele** Salz, zum Beispiel aus Taghaza mitten in der Wüste, nach Süden. Dort tauschten sie es gegen Gold. Das Reich Mali wurde durch diesen Handel reich, und seine Stadt Timbuktu wurde ein wichtiges Handelszentrum.
+Ein anderer Weg führte durch die Sahara. In Westafrika gab es Gold, aber wenig Salz, und jeder Mensch braucht Salz. Händler aus Nordafrika wollten das Gold. Viele Karawanen brachen in Sidschilmasa auf, am Nordrand der Sahara. Deshalb brachten ihre **Kamele** Salz, zum Beispiel aus Taghaza mitten in der Wüste, nach Süden. Dort tauschten sie es gegen Gold. Das Reich Mali wurde durch diesen Handel reich, und seine Stadt Timbuktu wurde ein wichtiges Handelszentrum.
 
 Auf den Wegen durch die Sahara wurden auch Menschen gehandelt. Händler verschleppten sie aus Westafrika nach Norden und verkauften sie als Sklaven. Die Verschleppten verloren ihre Freiheit. Das war schweres Unrecht.
 

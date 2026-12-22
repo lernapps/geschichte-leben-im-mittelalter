@@ -70,9 +70,9 @@ Bild: Eine Pyramide aus drei Stufen. Oben steht 1 die Gruppe der Patrizier, daru
 Du kennst die Lehnspyramide: Wer oben stand, gab Land als Lehen weiter, und wer es bekam, schuldete dafür Treue und Dienste.
 
 Wovon hing der Platz eines Menschen in den beiden Pyramiden ab?:
-- Frage | Lehnspyramide | Stadtpyramide
-- Wovon hing der Platz ab? | von Geburt und Lehen | von Besitz, Beruf und Familie
-- Wem oder was musste man folgen? | dem Lehnsherrn, der das Land gab | dem Stadtrecht und den Regeln der Zunft
+- Lehnspyramide | Stadtpyramide
+- Der Platz hing von Geburt und Lehen ab. | Der Platz hing von Besitz, Beruf und Familie ab.
+- Man folgte dem Lehnsherrn, der das Land gab. | Man folgte dem Stadtrecht und den Regeln der Zunft.
 
 - **Zunft**: Der Zusammenschluss der Handwerker eines Berufs. Er regelte Preise, Löhne und die Qualität der Waren.
 

@@ -51,9 +51,9 @@ Interactive: Timeline: this learning app is about the Middle Ages, from about 80
 
 **Berthold** is an invented merchant. As you already know, merchants in the town belonged to the rich families. Berthold loads furs and wax onto his ship. He wants to sail west with them because he can sell the goods well there. But the journey is dangerous if he goes alone: pirates can attack the ship.
 
-After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? The map shows you.
+After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? A **map** shows this: the lines are trade routes, the dots are places. Below the map you can read what each number means. You do not need to click anything.
 
-Picture: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page. Caption: The trade of the Hanse on a simplified map (not to scale). The solid line shows the route of the Hanse. You will get to know the other lines on the next page. Own drawing. Labels: 1 Novgorod: furs, wax, timber and grain, 2 Lübeck: important port town on the Baltic Sea, 3 Bruges and London: cloth and wine
+Picture: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page. Caption: The trade of the Hanse on a simplified map (not to scale). Solid: route of the Hanse. You will get to know the other lines on the next page. Own drawing. Labels: 1 Novgorod: furs, wax, timber and grain, 2 Lübeck: important port town on the Baltic Sea, 3 Bruges and London: cloth and wine
 
 ### Safely across the sea together
 
@@ -103,7 +103,7 @@ Who painted the picture, when and why? Source card for the portrait of Derick Be
 - Task: What was the Hanseatic League?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A union of knights and princes for war against Denmark – Knights and princes were not the members of the Hanse. It was above all a league for trade.
+  - ✗ A union of knights and princes that waged wars – Knights and princes were not the members of the Hanse. It was above all a league for trade.
   - ✗ A union of bishops and monasteries for mission in the north – The Hanse wanted to trade goods safely, not to spread the faith. Bishops and monasteries had not founded it.
   - ✓ A union of merchants and towns for trade – Merchants and towns on the North and Baltic Seas joined together because they wanted to trade safely.
 - Solution: A union of merchants and towns for trade
@@ -124,9 +124,9 @@ Who painted the picture, when and why? Source card for the portrait of Derick Be
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Cloth and wine from the west to the east – Cloth and wine were finished goods from western Europe.
-  - ✗ Silk from China directly to Lübeck – The ships of the Hanse did not sail to China. Silk came to Europe by other routes.
+  - ✗ Cloth and wine from northern Russia to the west – Cloth and wine came from western Europe. From northern Russia came timber and grain, for example.
   - ✓ Furs and wax from the east to the west – Furs and wax were raw materials from northern Russia.
-  - ✗ Gold from Africa on cogs – The cogs of the Hanse sailed mainly on the North and Baltic Seas, not to Africa. The next page is about gold from Africa.
+  - ✗ Furs and wax from western Europe to the east – Furs and wax came from northern Russia. From western Europe came finished goods.
 - Solution: Cloth and wine from the west to the east; Furs and wax from the east to the west
 - Explanation: The trade of the Hanse joined northern Russia, the Baltic Sea and western Europe.
 - Link: [../?via=tutor#hanse-ladung](../?via=tutor#hanse-ladung)

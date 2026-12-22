@@ -105,7 +105,7 @@ An wen richtete sich der Papst, und was wollte er? Quellenkärtchen zur Warnung 
 
 ### Und heute?
 
-Auch heute suchen Menschen in Krisen Schuldige, weil eine einfache Erklärung beruhigt. Deshalb solltest du prüfen, ob eine Beschuldigung stimmt.
+Auch heute suchen Menschen in Krisen Schuldige, weil eine einfache Erklärung beruhigt. Prüfe deshalb: Gibt es Belege oder nur Gerüchte?
 
 - Aufgabe `heute-sundenbock` (unten)
 
