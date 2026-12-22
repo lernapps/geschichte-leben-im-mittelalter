@@ -1,0 +1,334 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Hanse und Fernhandel
+  en: The Hanseatic League and long-distance trade
+description:
+  de: Erklären, wie Kaufleute im Mittelalter Fernhandel trieben und sich Städte in der Hanse verbündeten.
+  en: Explain how merchants did long-distance trade in the Middle Ages and how towns allied in the Hanseatic League.
+competencies:
+  - hanse-und-fernhandel
+scope:
+  de: |
+    Die Seite erklärt, wie Kaufleute im Mittelalter im Norden Europas Fernhandel trieben. Allein zu reisen war wegen Räubern und Seeräubern gefährlich. Deshalb schlossen sich Kaufleute an Nord- und Ostsee im 12. Jahrhundert zu Gemeinschaften zusammen: Sie wollten sicher über das Meer kommen und im Ausland gemeinsam für ihre Interessen eintreten. Daraus entstand die Hanse. Lübeck, 1143 als erste deutsche Ostseestadt gegründet, war eine wichtige Hafenstadt. Aus Nordrussland (Nowgorod) kamen Getreide, Holz, Wachs, Felle und Pelze, aus Westeuropa (Brügge, London) fertige Waren wie Tuche und Wein. Das Handelsschiff Kogge wurde zum Symbol der Hanse. Spätestens Mitte des 14. Jahrhunderts schlossen sich auch Städte zusammen und berieten auf Hansetagen. Zeitweise waren es je nach Zählung fast 300 Städte. Die Hanse war kein Staat; die Städte blieben unter ihren eigenen Herren. Als Bildquelle dient Holbeins Porträt des Kölner Hansekaufmanns Derick Berck von 1536, der im Londoner Stalhof lebte.
+  en: |
+    The page explains how merchants in northern Europe did long-distance trade in the Middle Ages. Travelling alone was dangerous because of robbers and pirates. So merchants on the North and Baltic Seas joined into communities in the 12th century: they wanted to cross the sea safely and to stand up for their interests abroad together. The Hanseatic League grew out of this. Lübeck, founded in 1143 as the first German town on the Baltic, was an important port. From northern Russia (Novgorod) came grain, timber, wax, hides and furs, from western Europe (Bruges, London) finished goods such as cloth and wine. The cog, a trading ship, became the symbol of the Hanse. By the middle of the 14th century at the latest, towns also joined together and held talks at Hanseatic diets. At times there were nearly 300 towns, depending on the count. The Hanse was not a state; the towns stayed under their own lords. The picture source is Holbein's portrait of the Hanseatic merchant Derick Berck of Cologne from 1536, who lived in the Steelyard in London.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Berthold lädt sein Schiff
+      en: Berthold loads his ship
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 800
+            bis: 1500
+            name:
+              de: Leben im Mittelalter
+              en: Life in the Middle Ages
+          frueher:
+            - name:
+                de: Rom
+                en: Rome
+              jahr: -753
+            - name:
+                de: Frankenreich
+                en: Frankish Empire
+              jahr: 500
+          texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+            massstab:
+              de: Nicht maßstabsgetreu
+              en: Not to scale
+            kaestchen:
+              de: Ein Kästchen ist ein Jahr.
+              en: One box is one year.
+            satz:
+              de: "Zeitstrahl: Leben im Mittelalter, von 800 bis 1500, nach Rom und dem Beginn des Frankenreichs."
+              en: "Timeline: life in the Middle Ages, from 800 to 1500, after Rome and the beginning of the Frankish Empire."
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Das kennst du schon:"
+              en: "You already know:"
+        nojs:
+          de: "Zeitstrahl: Diese Lern-App handelt vom Mittelalter, von etwa 800 bis 1500. Davor liegen Rom (ab 753 v. Chr.) und der Beginn des Frankenreichs (um 500)."
+          en: "Timeline: this learning app is about the Middle Ages, from about 800 to 1500. Before it come Rome (from 753 BC) and the beginning of the Frankish Empire (about 500)."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie kamen Waren aus der Ferne in die Stadt, und was brachte der Handel den Menschen?**
+
+            **Berthold** ist ein erfundener Kaufmann. Wie du schon weißt, gehörten Kaufleute in der Stadt zu den reichen Familien. Berthold lädt Pelze und Wachs auf sein Schiff. Er will damit nach Westen segeln, weil er die Waren dort gut verkaufen kann. Doch allein ist die Fahrt gefährlich: Seeräuber können das Schiff überfallen.
+
+            Nach dieser Seite kannst du erklären, wie Kaufleute im Mittelalter mit weit entfernten Ländern handelten (**Fernhandel**). Du kannst auch erklären, warum sich Städte in der **Hanse** verbündeten. Woher kamen die Waren, und wohin gingen sie? Das zeigt eine **Karte**: Die Linien sind Handelswege, die Punkte Orte. Unter der Karte steht, was jede Zahl bedeutet. Du musst nichts anklicken.
+          en: |
+            **Key question: How did goods from far away reach the town, and what did trade bring to people?**
+
+            **Berthold** is an invented merchant. As you already know, merchants in the town belonged to the rich families. Berthold loads furs and wax onto his ship. He wants to sail west with them because he can sell the goods well there. But the journey is dangerous if he goes alone: pirates can attack the ship.
+
+            After this page you can explain how merchants in the Middle Ages traded with faraway lands (**long-distance trade**). You can also explain why towns allied in the **Hanseatic League**. Where did the goods come from, and where did they go? A **map** shows this: the lines are trade routes, the dots are places. Below the map you can read what each number means. You do not need to click anything.
+      - type: labelled-figure
+        image: images/handelskarte.svg
+        alt:
+          de: Schematische Karte von Europa, Nordafrika und Asien. Eine durchgezogene Linie verbindet 1 Nowgorod im Osten mit 2 Lübeck an der Ostsee und weiter mit 3 Brügge und London im Westen. Weitere Linien und Orte gehören zu den Handelswegen der nächsten Seite.
+          en: Schematic map of Europe, North Africa and Asia. A solid line joins 1 Novgorod in the east with 2 Lübeck on the Baltic Sea and on to 3 Bruges and London in the west. Further lines and places belong to the trade routes of the next page.
+        caption:
+          de: "Der Handel der Hanse auf einer vereinfachten Karte (nicht maßstabsgetreu). Durchgezogen: Weg der Hanse. Die anderen Linien lernst du auf der nächsten Seite kennen. Eigene Zeichnung."
+          en: "The trade of the Hanse on a simplified map (not to scale). Solid: route of the Hanse. You will get to know the other lines on the next page. Own drawing."
+        legend: true
+        labels:
+          - marker: "1"
+            x: 35.4
+            y: 11.4
+            text:
+              de: "Nowgorod: Pelze, Wachs, Holz und Getreide"
+              en: "Novgorod: furs, wax, timber and grain"
+          - marker: "2"
+            x: 21.2
+            y: 18.3
+            text:
+              de: "Lübeck: wichtige Hafenstadt an der Ostsee"
+              en: "Lübeck: important port town on the Baltic Sea"
+          - marker: "3"
+            x: 15
+            y: 22.2
+            text:
+              de: "Brügge und London: Tuche und Wein"
+              en: "Bruges and London: cloth and wine"
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Zusammen sicher über das Meer
+      en: Safely across the sea together
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dem Meer und auf den Landstraßen lauerten Räuber. In fremden Städten hatte ein einzelner Kaufmann außerdem wenig Einfluss. Deshalb schlossen sich Kaufleute an Nord- und Ostsee im 12. Jahrhundert zu Gemeinschaften zusammen. Sie wollten sicher über das Meer kommen und im Ausland gemeinsam für ihre Interessen eintreten. So entstand die **Hanse**.
+
+            Eine wichtige Stadt war Lübeck. Es wurde 1143 als erste deutsche Stadt an der Ostsee gegründet. Aus Nowgorod in Nordrussland kamen Getreide, Holz, Wachs, Felle und Pelze. Aus Westeuropa kamen fertige Waren wie Tuche (Stoffe aus Wolle) und Wein. Ein typisches Schiff für diesen Handel war die **Kogge**. Sie wurde zum Zeichen der Hanse.
+
+            Auch die **Städte** lebten vom Handel. Deshalb schlossen sie sich später ebenfalls zusammen, spätestens Mitte des 14. Jahrhunderts. Ihre Vertreter trafen sich zu **Hansetagen** und sprachen sich ab. Zeitweise gehörten fast 300 Städte dazu, je nachdem, wie man zählt. Trotzdem war die Hanse kein Staat: Jede Stadt blieb unter ihrem eigenen Herrn.
+          en: |
+            Robbers lay in wait at sea and on the country roads. Also, a single merchant had little influence in foreign towns. So in the 12th century merchants on the North and Baltic Seas joined into communities. They wanted to cross the sea safely and to stand up for their interests abroad together. This is how the **Hanseatic League**, or **Hanse**, began.
+
+            Lübeck was an important town. It was founded in 1143 as the first German town on the Baltic Sea. From Novgorod in northern Russia came grain, timber, wax, hides and furs. From western Europe came finished goods such as cloth (woollen fabric) and wine. A typical ship for this trade was the **cog**. It became the sign of the Hanse.
+
+            The **towns** lived from trade too. So later they also joined together, at the latest in the middle of the 14th century. Their representatives met at **Hanseatic diets** (meetings of the towns) and agreed on what to do. At times nearly 300 towns belonged to it, depending on how you count. Still, the Hanse was not a state: each town stayed under its own lord.
+      - type: definition
+        term:
+          de: Hanse
+          en: Hanseatic League
+        explanation:
+          de: Ein Bund von Kaufleuten und später von Städten im Norden Europas. Er sollte den Handel und die Fahrt über das Meer sicherer machen.
+          en: A union of merchants and later of towns in northern Europe. It was meant to make trade and travel by sea safer.
+      - type: text
+        text:
+          de: Wie ließ sich ein reicher Kaufmann der Hanse darstellen? Das zeigt das folgende Gemälde.
+          en: How did a rich merchant of the Hanse have himself shown? The following painting shows you.
+      - type: figure
+        image: images/hansekaufmann-derick-berck-holbein-1536.jpg
+        alt:
+          de: Porträt eines bärtigen Mannes mit schwarzer Mütze und schwarzem Gewand, der an einem roten Tisch sitzt und einen Brief hält. Links hängt ein grüner Vorhang.
+          en: Portrait of a bearded man with a black cap and black robe who sits at a red table holding a letter. A green curtain hangs on the left.
+        caption:
+          de: "Bildquelle: Der Hansekaufmann Derick Berck aus Köln, Gemälde von Hans Holbein dem Jüngeren, 1536. Berck lebte im Stalhof, der Niederlassung der Hanse in London. Das Bild entstand erst, als die große Zeit der Hanse schon vorbei war."
+          en: "Picture source: the Hanseatic merchant Derick Berck of Cologne, painting by Hans Holbein the Younger, 1536. Berck lived in the Steelyard, the base of the Hanse in London. The picture was painted only after the great age of the Hanse was over."
+        source: https://www.metmuseum.org/art/collection/search/436659
+        author: Hans Holbein der Jüngere
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: "Wer hat das Bild wann und wozu gemalt? Quellenkärtchen zum Bildnis von Derick Berck"
+          en: "Who painted the picture, when and why? Source card for the portrait of Derick Berck"
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein gemaltes Bildnis eines Kaufmanns mit Brief
+              en: A painted portrait of a merchant with a letter
+          - - de: Wer?
+              en: Who?
+            - de: Hans Holbein der Jüngere, Maler
+              en: Hans Holbein the Younger, painter
+          - - de: Wann?
+              en: When?
+            - de: "1536"
+              en: "1536"
+          - - de: Für wen?
+              en: For whom?
+            - de: Das wissen wir nicht sicher.
+              en: We do not know this for sure.
+          - - de: Warum?
+              en: Why?
+            - de: Vermutlich sollte es Berck als Kaufmann zeigen, der Briefe bekommt und Geschäfte macht. Das ist eine Deutung.
+              en: It was probably meant to show Berck as a merchant who gets letters and does business. That is an interpretation.
+          - - de: Überrest oder Tradition?
+              en: Trace or message?
+            - de: "Tradition: absichtlich gemalt, damit andere Berck so sehen"
+              en: "Message: painted on purpose, so that others see Berck this way"
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: hanse-waren
+        text:
+          de: Berthold sortiert seine Ladung und schaut sich sein Schiff an. Was gehört zusammen? Ordne zu.
+          en: Berthold sorts his cargo and looks at his ship. What belongs together? Match.
+        pairs:
+          - left:
+              de: Wachs und Pelze
+              en: Wax and furs
+            right:
+              de: Waren aus Nordrussland
+              en: Goods from northern Russia
+          - left:
+              de: Tuche und Wein
+              en: Cloth and wine
+            right:
+              de: Waren aus Westeuropa
+              en: Goods from western Europe
+          - left:
+              de: Kogge
+              en: Cog
+            right:
+              de: Schiff, das zum Zeichen der Hanse wurde
+              en: Ship that became the sign of the Hanse
+        explanation:
+          de: Aus dem Osten kamen vor allem Rohstoffe (noch nicht verarbeitete Waren), aus dem Westen fertige Waren. Koggen brachten sie über das Meer.
+          en: From the east came mainly raw materials (goods not yet processed), from the west finished goods. Cogs carried them across the sea.
+      - type: single-choice
+        id: hanse-was
+        text:
+          de: Was war die Hanse?
+          en: What was the Hanseatic League?
+        options:
+          - text:
+              de: "Ein Bund von Rittern und Fürsten, der Kriege führte"
+              en: A union of knights and princes that waged wars
+            correct: false
+            info:
+              de: Ritter und Fürsten waren nicht die Mitglieder der Hanse. Sie war vor allem ein Bund für den Handel.
+              en: Knights and princes were not the members of the Hanse. It was above all a league for trade.
+          - text:
+              de: Ein Bund von Bischöfen und Klöstern für die Mission im Norden
+              en: A union of bishops and monasteries for mission in the north
+            correct: false
+            info:
+              de: Die Hanse wollte Waren sicher handeln, nicht den Glauben verbreiten. Bischöfe und Klöster hatten sie nicht gegründet.
+              en: The Hanse wanted to trade goods safely, not to spread the faith. Bishops and monasteries had not founded it.
+          - text:
+              de: Ein Bund von Kaufleuten und Städten für den Handel
+              en: A union of merchants and towns for trade
+            correct: true
+            info:
+              de: Kaufleute und Städte an Nord- und Ostsee schlossen sich zusammen, weil sie sicher handeln wollten.
+              en: Merchants and towns on the North and Baltic Seas joined together because they wanted to trade safely.
+        explanation:
+          de: Die Hanse verband Kaufleute und Städte, war aber kein Staat.
+          en: The Hanse joined merchants and towns, but it was not a state.
+      - type: ordering
+        id: hanse-entwicklung
+        text:
+          de: Wie entwickelte sich die Hanse? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did the Hanse develop? Put the steps in the right order.
+        items:
+          - de: Kaufleute fahren allein und sind in großer Gefahr
+            en: Merchants travel alone and are in great danger
+          - de: Kaufleute schließen sich zu Gemeinschaften zusammen
+            en: Merchants join together in communities
+          - de: Die Städte treffen sich zu gemeinsamen Hansetagen
+            en: The towns meet at joint Hanseatic diets
+        explanation:
+          de: Weil es allein gefährlich war, schlossen sich Kaufleute im 12. Jahrhundert zusammen. Erst später, spätestens Mitte des 14. Jahrhunderts, trafen sich auch die Städte zu Hansetagen.
+          en: Because it was dangerous to travel alone, merchants joined together in the 12th century. Only later, at the latest in the middle of the 14th century, did the towns also meet at Hanseatic diets.
+      - type: multiple-choice
+        id: hanse-ladung
+        text:
+          de: Was gehörte zum Handel der Hanse? Wähle alle.
+          en: What was part of the trade of the Hanse? Choose all.
+        options:
+          - text:
+              de: Tuche und Wein aus dem Westen nach Osten
+              en: Cloth and wine from the west to the east
+            correct: true
+            info:
+              de: Tuche und Wein waren fertige Waren aus Westeuropa.
+              en: Cloth and wine were finished goods from western Europe.
+          - text:
+              de: Tuche und Wein aus Nordrussland nach Westen
+              en: Cloth and wine from northern Russia to the west
+            correct: false
+            info:
+              de: Tuche und Wein kamen aus Westeuropa. Aus Nordrussland kamen zum Beispiel Holz und Getreide.
+              en: Cloth and wine came from western Europe. From northern Russia came timber and grain, for example.
+          - text:
+              de: Pelze und Wachs aus dem Osten nach Westen
+              en: Furs and wax from the east to the west
+            correct: true
+            info:
+              de: Pelze und Wachs waren Rohstoffe aus Nordrussland.
+              en: Furs and wax were raw materials from northern Russia.
+          - text:
+              de: Pelze und Wachs aus Westeuropa nach Osten
+              en: Furs and wax from western Europe to the east
+            correct: false
+            info:
+              de: Pelze und Wachs kamen aus Nordrussland. Aus Westeuropa kamen fertige Waren.
+              en: Furs and wax came from northern Russia. From western Europe came finished goods.
+        explanation:
+          de: Der Handel der Hanse verband Nordrussland, Ostsee und Westeuropa.
+          en: The trade of the Hanse joined northern Russia, the Baltic Sea and western Europe.
+      - type: true-false
+        id: hanse-staat
+        text:
+          de: Auf Hansetagen trafen sich Vertreter der Städte, um sich abzusprechen.
+          en: At Hanseatic diets representatives of the towns met to agree on things.
+        answer: true
+        explanation:
+          de: Richtig. Weil die Hanse kein Staat war, mussten sich die Städte absprechen. Jede blieb dabei unter ihrem eigenen Herrn.
+          en: Right. Because the Hanse was not a state, the towns had to agree among themselves. Each one stayed under its own lord.

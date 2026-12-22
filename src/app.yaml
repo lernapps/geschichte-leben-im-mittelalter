@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/mittelalter
+title:
+  de: "Leben im Mittelalter: Land, Burg, Kloster und Stadt"
+  en: "Life in the Middle Ages: countryside, castle, monastery and town"
+intro:
+  de: |
+    Im Mittelalter hatte jeder Mensch seinen Platz in einer Ordnung. Auf dem Land, in der Burg und im Kloster war diese Ordnung streng. In den Städten wuchs eine freiere Gesellschaft. Du begleitest **Jost**, einen erfundenen Bauernsohn. Sein Wimmelbild wächst mit jedem Kapitel. Im vierten Kapitel öffnet es sich zu einer Karte. Jost fragt jede Person: Wem gehorchst du? Wofür arbeitest du? Was darfst du?
+  en: |
+    In the Middle Ages every person had a place in an order. In the countryside, in the castle and in the monastery this order was strict. In the towns a freer society grew. You follow **Jost**, an invented peasant's son. His busy scene grows with every chapter. In the fourth chapter it opens into a map. Jost asks every person: Who do you obey? What do you work for? What are you allowed to do?
+languages: [de, en]
+chapters: [staende, land-kloster, stadt, handel, juden-pest]
+scope:
+  text:
+    de: |
+      Die Lern-App handelt vom Leben im Mittelalter, etwa 800 bis 1500, vor allem im Heiligen Römischen Reich und in Europa. Sie fragt, wem die Menschen gehorchten, wofür sie arbeiteten und was sie durften: Ständegesellschaft, Lehnswesen und Ritter; Grundherrschaft und Kloster; Gründung, Freiheit, Gesellschaft und Verwaltung der Städte; Hanse und Handel mit Asien und Afrika; das Leben und die Verfolgung der Juden und die Pest. Das Gewicht liegt auf der Ordnung mit ihren Abhängigkeiten, auf der freieren Gesellschaft der Städte und darauf, Quellen und Urteile zu prüfen.
+    en: |
+      The learning app is about life in the Middle Ages, from about 800 to 1500, mainly in the Holy Roman Empire and in Europe. It asks whom people obeyed, what they worked for and what they were allowed to do: the society of estates, feudalism and knights; manorialism and monastery; the founding, freedom, society and government of towns; the Hanse and trade with Asia and Africa; the life and persecution of the Jews and the plague. The weight lies on the order with its dependencies, on the freer society of the towns and on checking sources and judgements.
+  out:
+    - de: Die Regierung Karls des Großen über die kurze Wiederholung hinaus
+      en: The rule of Charlemagne beyond the short recap
+    - de: Die Lehren von Judentum, Christentum und Islam über die kurze Wiederholung hinaus
+      en: The teachings of Judaism, Christianity and Islam beyond the short recap
+    - de: Kreuzzüge als eigenes Thema
+      en: The crusades as a topic of their own
+    - de: Kriege, einzelne Schlachten und die Reihe der Könige und Kaiser
+      en: Wars, single battles and the succession of kings and emperors
+    - de: Der Streit zwischen Kaiser und Papst
+      en: The conflict between emperor and pope
+    - de: Frühe Neuzeit mit Entdeckungsfahrten und Reformation
+      en: The early modern period with voyages of discovery and the Reformation

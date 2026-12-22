@@ -1,0 +1,340 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ritter und Burg
+  en: Knights and castles
+description:
+  de: Das Leben von Rittern auf der Burg beschreiben und erklären, was höfische Kultur war.
+  en: Describe the life of knights in a castle and explain what courtly culture was.
+competencies:
+  - ritter-und-burg
+scope:
+  de: |
+    Ritter und Burg: Eine Burg war Wohnsitz und Festung zugleich, weil Streit oft mit Waffen ausgetragen wurde und ein Herr sich und seine Familie schützen wollte. Viele Burgen hatten Mauer, Graben mit Zugbrücke und Bergfried (hoher Turm); auch Knechte und Mägde lebten dort. Ein Ritter war ein schwer gerüsteter Krieger zu Pferd. Ausbildung: bis etwa sieben bei der Mutter mit Erziehung im Glauben, dann Edelknabe an einem Hof (Reiten, Kämpfen, feine Sitten), mit etwa vierzehn Knappe bei einem Ritter, mit etwa einundzwanzig Ritterschlag. Höfische Kultur: feine Sitten, Turniere und Minnesang als Vorbild, nach dem nicht jeder lebte. Ein Foto zeigt Burg Eltz. Abschluss des Kapitels, wem die Menschen gehorchten und wofür sie arbeiteten: Der Stand hing vor allem von der Geburt ab, Fleiß änderte ihn nicht. Bauern ernährten alle drei Stände; weil sie Schutz brauchten, gaben sie ihrem Herrn Teile der Ernte, und viele durften nicht wegziehen. Ritter dienten als Vasallen mit Treue und Kriegsdienst, weil sie Land zum Leben bekamen. Die Stände brauchten einander, doch die Bauern hatten weniger Rechte und schuldeten Abgaben. Adalberos Aussage, die Ordnung sei von Gott gewollt, ist die Sicht eines Bischofs, der selbst zu einem Stand gehörte. Man prüft, wer etwas sagt, für wen und warum.
+  en: |
+    Knights and castles: a castle was a home and a fortress at once, because quarrels were often fought out with weapons and a lord wanted to protect himself and his family. Many castles had a wall, a ditch with a drawbridge and a keep (tall tower); servants and maids lived there too. A knight was a heavily armed warrior on horseback. Training: until about seven with the mother, who brought the boy up in the faith, then page at a court (riding, fighting, fine manners), at about fourteen squire to a knight, at about twenty-one dubbed a knight. Courtly culture: fine manners, tournaments and minnesang as a model that not everyone lived up to. A photograph shows Eltz Castle. End of the chapter, whom people obeyed and what they worked for: one's estate depended mostly on birth, hard work did not change it. Peasants fed all three estates; because they needed protection, they gave their lord part of the harvest, and many were not allowed to move away. Knights served as vassals with loyalty and military service because they got land to live from. The estates needed each other, but the peasants had fewer rights and owed dues. Adalbero's claim that God wanted the order is the view of a bishop who belonged to an estate himself. One checks who says something, for whom and why.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Gerhard zeigt Jost seine Burg
+      en: Gerhard shows Jost his castle
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ritter **Gerhard von Eschenbach** ist ein Vasall: Er schuldet seinem Lehnsherrn Treue und Kriegsdienst. Jetzt nimmt er Jost mit auf die Burg. Jost staunt: Wie wird man Ritter? Wie lebt man hinter diesen Mauern?
+
+            Nach dieser Seite kannst du das Leben von Rittern auf der Burg beschreiben. Du kannst auch sagen, was **höfische Kultur** war, die feine Lebensart an den Höfen der Adligen.
+          en: |
+            Knight **Gerhard von Eschenbach** is a vassal: he owes his lord loyalty and military service. Now he takes Jost to the castle. Jost is amazed: How do you become a knight? How do you live behind these walls?
+
+            After this page you can describe the life of knights in a castle. You can also say what **courtly culture** was, the fine way of life at the courts of the nobles.
+      - type: figure
+        image: images/burg-eltz-postkarte-um-1900.jpg
+        alt:
+          de: Braune Fotografie einer Burg mit vielen Türmen und Spitzdächern auf einem bewaldeten Hang.
+          en: Brown photograph of a castle with many towers and pointed roofs on a wooded slope.
+        caption:
+          de: Burg Eltz im Moseltal, Postkarte aus der Zeit um 1900. Die Burg steht noch heute. Ihre Gebäude stammen aus dem Mittelalter; ab dem 12. Jahrhundert wurde die Burg ausgebaut. Die Postkarte ist also keine Quelle aus dem Mittelalter, zeigt aber eine erhaltene Burg.
+          en: Eltz Castle in the Moselle valley, postcard from about 1900. The castle still stands today. Its buildings come from the Middle Ages; the castle was extended from the 12th century. So the postcard is no source from the Middle Ages, but it shows a castle that has survived.
+        source: https://www.loc.gov/pictures/item/2025709681/
+        author:
+          de: unbekannt
+          en: unknown
+        licence: Public Domain (Library of Congress)
+  - type: section
+    id: erklaerung
+    title:
+      de: Wohnen, Schützen, Lernen
+      en: Living, protecting, learning
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Wozu eine Burg?** Eine Burg war Wohnsitz und Festung zugleich. Streit wurde oft mit Waffen ausgetragen, und ein Herr wollte sich und seine Familie schützen. Deshalb hatten viele Burgen eine Mauer, einen Graben mit Zugbrücke und einen hohen Turm, den **Bergfried**. Auch Knechte und Mägde lebten dort.
+
+            **Wie wurde man Ritter?** Ein **Ritter** war ein schwer gerüsteter Krieger zu Pferd. Das muss man lange üben, deshalb begann die Ausbildung früh. Bis etwa sieben blieb ein Junge bei seiner Mutter, die ihn im Glauben erzog. Dann lernte er als Edelknabe an einem Hof Reiten, Kämpfen und feine Sitten. Mit etwa vierzehn wurde er Knappe und begleitete einen Ritter. Mit etwa einundzwanzig wurde er selbst zum Ritter geschlagen, also feierlich zum Ritter gemacht.
+
+            **Wie sollte ein Ritter sein?** Ein Ritter sollte mehr können als kämpfen. Zur **höfischen Kultur** gehörten deshalb feine Sitten, Turniere (Wettkämpfe der Ritter) und der Minnesang: Lieder, in denen Ritter eine verehrte Dame preisen. Dichter beschrieben den vorbildlichen Ritter. Nicht jeder lebte so.
+          en: |
+            **Why a castle?** A castle was a home and a fortress at the same time. Quarrels were often fought out with weapons, and a lord wanted to protect himself and his family. That is why many castles had a wall, a ditch with a drawbridge and a tall tower, the **keep**. Servants and maids lived there too.
+
+            **How did you become a knight?** A **knight** was a heavily armed warrior on horseback. That takes long practice, so training began early. Until about seven a boy stayed with his mother, who brought him up in the faith. Then, as a page at a court, he learned riding, fighting and fine manners. At about fourteen he became a squire and accompanied a knight. At about twenty-one he was dubbed a knight himself, that is, made a knight in a ceremony.
+
+            **What should a knight be like?** A knight was expected to do more than fight. So **courtly culture** included fine manners, tournaments (contests between knights) and minnesang: songs in which knights praise a lady they admire. Poets described the model knight. Not every knight lived like that.
+      - type: definition
+        term:
+          de: Burg
+          en: Castle
+        explanation:
+          de: Ein befestigter Wohnsitz, in dem Menschen lebten und sich schützen konnten.
+          en: A fortified home in which people lived and could protect themselves.
+      - type: definition
+        term:
+          de: Höfische Kultur
+          en: Courtly culture
+        explanation:
+          de: Die feinen Sitten, Feste und Lieder am Hof von Adligen, zum Beispiel Turniere und Minnesang.
+          en: The fine manners, feasts and songs at the court of nobles, for example tournaments and minnesang.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: ritter-ausbildung
+        text:
+          de: Wie wurde der Sohn eines Adligen zum Ritter? Bringe die Stufen in die richtige Reihenfolge.
+          en: How did a nobleman's son become a knight? Put the stages in the right order.
+        items:
+          - de: Er wächst bei seiner Mutter auf und lernt den Glauben
+            en: He grows up with his mother and learns the faith
+          - de: Er dient als Edelknabe an einem Hof
+            en: He serves as a page at a court
+          - de: Er begleitet einen Ritter als Knappe
+            en: He accompanies a knight as a squire
+          - de: Er wird zum Ritter geschlagen
+            en: He is dubbed a knight
+        explanation:
+          de: Erst Mutter, dann Edelknabe, mit etwa vierzehn Knappe, mit etwa einundzwanzig Ritter.
+          en: First mother, then page, at about fourteen squire, at about twenty-one knight.
+      - type: single-choice
+        id: ritter-hoefisch
+        text:
+          de: Gerhard erzählt von der höfischen Kultur. Was gehörte dazu?
+          en: Gerhard tells about courtly culture. What was part of it?
+        options:
+          - text:
+              de: Beten, Fasten und Bücher abschreiben
+              en: Praying, fasting and copying books
+            correct: false
+            info:
+              de: Das passt eher ins Kloster. Ritter waren Krieger.
+              en: That fits life in a monastery better. A knight, however, was a warrior.
+          - text:
+              de: Feine Sitten, Turniere und Minnesang
+              en: Fine manners, tournaments and minnesang
+            correct: true
+            info:
+              de: Das sind ihre Kennzeichen.
+              en: These are its marks.
+          - text:
+              de: Kampfübungen, Jagd und Aufsicht im Dorf
+              en: Combat practice, hunting and watching over the village
+            correct: false
+            info:
+              de: Das gehörte zum Alltag, ist aber nicht die feine Lebensart am Hof.
+              en: That was everyday life, not the fine way of life at court.
+        explanation:
+          de: "Höfische Kultur heißt: So sollte man sich am Hof verhalten."
+          en: "Courtly culture means: this is how to behave at court."
+      - type: matching
+        id: ritter-begriffe
+        text:
+          de: Was bedeuten Gerhards Wörter? Ordne zu.
+          en: What do Gerhard's words mean? Match them.
+        pairs:
+          - left:
+              de: Bergfried
+              en: Keep
+            right:
+              de: Hoher Turm der Burg
+              en: Tall tower of the castle
+          - left:
+              de: Edelknabe
+              en: Page
+            right:
+              de: Junge an einem Hof, der Reiten und feine Sitten lernt
+              en: Boy at a court who learns riding and fine manners
+          - left:
+              de: Knappe
+              en: Squire
+            right:
+              de: Junger Mann, der einen Ritter begleitet
+              en: Young man who accompanies a knight
+          - left:
+              de: Minnesang
+              en: Minnesang
+            right:
+              de: Lieder, die eine verehrte Dame preisen
+              en: Songs that praise a lady they admire
+        explanation:
+          de: Die Wörter gehören zu Burg, Ausbildung und höfischer Kultur.
+          en: The words belong to castle, training and courtly culture.
+      - type: matching
+        id: ritter-gruende
+        text:
+          de: Jost fragt nach dem Warum. Ordne jeder Beobachtung ihren Grund zu.
+          en: Jost asks why. Match each observation to its reason.
+        pairs:
+          - left:
+              de: "Die Ausbildung zum Ritter begann früh."
+              en: "Training to be a knight began early."
+            right:
+              de: "Kämpfen zu Pferd muss man lange üben."
+              en: "Fighting on horseback takes long practice."
+          - left:
+              de: "Viele Burgen hatten Mauer und Graben."
+              en: "Many castles had a wall and a ditch."
+            right:
+              de: "Streit wurde oft mit Waffen ausgetragen."
+              en: "Quarrels were often fought out with weapons."
+          - left:
+              de: "Ein Ritter brauchte Einkommen."
+              en: "A knight needed an income."
+            right:
+              de: "Pferd und Rüstung waren teuer."
+              en: "Horse and armour were expensive."
+          - left:
+              de: "Am Hof lernte ein Junge feine Sitten."
+              en: "At court a boy learned fine manners."
+            right:
+              de: "Ein Ritter sollte mehr können als kämpfen."
+              en: "A knight was expected to do more than fight."
+        explanation:
+          de: "Burg und Ausbildung passten zum Leben eines Kriegers am Hof."
+          en: "Castle and training suited the life of a warrior at court."
+      - type: multiple-choice
+        id: ritter-burgteile
+        text:
+          de: Gerhard führt Jost über die Burg. Was gehörte zu einer Burg? Wähle alle.
+          en: Gerhard leads Jost around the castle. What belonged to a castle? Choose all.
+        options:
+          - text:
+              de: Ein Marktplatz mit Rathaus
+              en: A market square with a town hall
+            correct: false
+            info:
+              de: Das gehört zu einer Stadt, nicht zu einer Burg.
+              en: That belongs to a town, not to a castle.
+          - text:
+              de: Ein Feld mit Getreide mitten im Turm
+              en: A field of grain in the middle of the tower
+            correct: false
+            info:
+              de: Die Felder lagen draußen bei den Dörfern.
+              en: The fields lay outside, near the villages.
+          - text:
+              de: Der Bergfried, ein hoher Turm
+              en: The keep, a tall tower
+            correct: true
+            info:
+              de: Er diente der Verteidigung und zeigte Macht.
+              en: It served for defence and showed power.
+          - text:
+              de: Ein Graben mit Zugbrücke
+              en: A ditch with a drawbridge
+            correct: true
+            info:
+              de: Die Brücke konnte man hochziehen.
+              en: The bridge could be pulled up.
+        explanation:
+          de: Mauer, Graben und Turm machten die Burg zur Festung.
+          en: Wall, ditch and tower made the castle a fortress.
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie?** Jost hat Bauern, einen Priester, einen Grafen und einen Ritter kennengelernt. Was antwortest du auf die Frage, und wie begründest du deine Antwort?
+          en: |
+            **Key question: Who did people obey in the Middle Ages, and what did they work for?** Jost has met peasants, a priest, a count and a knight. How do you answer the question, and what are your reasons?
+      - type: multiple-choice
+        id: urteil-staende-belege
+        text:
+          de: Wem gehorchten die Menschen im Mittelalter, und wofür arbeiteten sie? Wähle alle Belege, die stimmen und zur Frage passen.
+          en: Who did people obey in the Middle Ages, and what did they work for? Choose all the evidence that is right and fits the question.
+        options:
+          - text:
+              de: Die Bauern ernährten alle drei Stände.
+              en: The peasants fed all three estates.
+            correct: true
+            info:
+              de: Deshalb konnten andere beten und kämpfen.
+              en: So others could pray and fight.
+          - text:
+              de: Ein Vasall schuldete seinem Lehnsherrn Treue und Kriegsdienst.
+              en: A vassal owed his lord loyalty and military service.
+            correct: true
+            info:
+              de: Dafür bekam er ein Lehen.
+              en: For this he received a fief.
+          - text:
+              de: Wer viel Land besaß, gehörte deshalb zum Adel.
+              en: Whoever owned much land therefore belonged to the nobility.
+            correct: false
+            info:
+              de: Besitz allein änderte den Stand nicht.
+              en: Property alone did not change your estate.
+          - text:
+              de: Den Stand bekam man in der Regel durch Geburt.
+              en: As a rule you got your estate by birth.
+            correct: true
+            info:
+              de: Deshalb konnte ein Bauernsohn nicht einfach Ritter werden.
+              en: That is why a peasant's son could not simply become a knight.
+        explanation:
+          de: Geburt, Treue und Arbeit hielten die Ordnung zusammen.
+          en: Birth, loyalty and work held the order together.
+      - type: single-choice
+        id: urteil-staende-art
+        text:
+          de: "Jost sagt: Die Ordnung war gerecht, denn jeder hatte seine Aufgabe. Bischof Adalbero schrieb das ja auch. Wie beurteilst du das?"
+          en: "Jost says: The order was fair, because everyone had a task. Bishop Adalbero wrote it, too. How do you judge that?"
+        options:
+          - text:
+              de: "Jeder Stand tat etwas für die anderen. Deshalb hatten auch alle dieselben Rechte."
+              en: "Each estate did something for the others. So they all had the same rights."
+            correct: false
+            info:
+              de: "Die Stände brauchten einander, ihre Rechte waren aber verschieden."
+              en: "The estates needed each other, but their rights differed."
+          - text:
+              de: "Die Stände brauchten einander. Doch hier urteilt ein Bischof, und die Bauern hatten weniger Rechte."
+              en: "The estates needed each other. But this is a bishop judging, and the peasants had fewer rights."
+            correct: true
+            info:
+              de: "Es ist seine Sicht. Frag auch, wem die Ordnung nützte."
+              en: "It is his view. Also ask who gained from the order."
+          - text:
+              de: "Die Stände brauchten einander. Als Geistlicher stand Adalbero darüber und urteilte unparteiisch."
+              en: "The estates needed each other. As a churchman Adalbero stood above them and judged impartially."
+            correct: false
+            info:
+              de: "Er gehörte selbst zu einem Stand, und zwar zu dem, den er zuerst nennt."
+              en: "He belonged to an estate himself, the one he names first."
+        explanation:
+          de: Prüfe, wer etwas sagt, für wen und warum.
+          en: Check who says something, for whom and why.
+      - type: open-task
+        id: urteil-staende-lage
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage der Menschen in der Ständegesellschaft war und was sie dazu brachte, einem Herrn zu dienen.
+          en: Describe in your own words what the situation of people in the society of estates was like and what made them serve a lord.
+        points:
+          - text:
+              de: Der Stand hing vor allem von der Geburt ab.
+              en: Your estate depended mostly on birth.
+            source: /staende/staendegesellschaft/#erklaerung
+          - text:
+              de: Bauern brauchten Schutz und gaben dafür Teile der Ernte ab.
+              en: Peasants needed protection and gave parts of the harvest in return.
+            source: /staende/staendegesellschaft/#erklaerung
+          - text:
+              de: Vasallen dienten, weil sie Land bekamen.
+              en: Vassals served because they got land.
+            source: /staende/lehnswesen/#erklaerung
+          - text:
+              de: Ich begründe mit „weil“ oder „deshalb“.
+              en: I give reasons with “because” or “so”.
+            kind: form
+        solution:
+          de: |
+            In seinen Stand wurde man meist hineingeboren. Bauern brauchten Schutz. Deshalb gaben sie ihrem Herrn Teile der Ernte, und viele durften nicht wegziehen. Ritter dienten als Vasallen, weil sie dafür Land zum Leben bekamen. Bischof Adalbero erklärte die Ordnung für gottgewollt.
+          en: |
+            You were usually born into your estate. Peasants needed protection. So they gave their lord parts of the harvest, and many were not allowed to move away. Knights served as vassals because they got land to live from. Bishop Adalbero said that God wanted this order.

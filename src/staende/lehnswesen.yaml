@@ -1,0 +1,223 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Lehnswesen
+  en: Feudalism
+description:
+  de: Erklären, wer wem Land gab und wer dafür Treue und Dienste schuldete.
+  en: Explain who gave land to whom and who owed loyalty and services for it.
+competencies:
+  - lehnswesen
+scope:
+  de: |
+    Lehnswesen: Ein Lehen ist geliehenes Land oder Recht. Der Lehnsherr überlässt es einem Vasallen, ohne es zu verschenken oder zu verkaufen; der Vasall darf davon leben und schwört dafür Treue und Kriegsdienst, und beide schwören, einander nicht zu schaden. Die Pflichten bleiben, solange das Land geliehen ist. Gründe: Ein König konnte sein großes Reich nicht allein verwalten und brauchte Krieger, Reichtum bestand vor allem aus Land, und ein Ritter brauchte Einkommen für Pferd und Rüstung. Der König gab Land an Herzöge, Grafen und Bischöfe, diese gaben Teile an Ritter weiter. Die Lehnspyramide (vereinfacht): König, Herzöge, Grafen und Bischöfe, Ritter, unten die Bauern. Die Bauern bearbeiteten das Land, bekamen aber kein Lehen; für sie galt die Grundherrschaft, und sie schuldeten einen Teil der Ernte.
+  en: |
+    Feudalism: a fief is land or a right that is lent. The lord lets a vassal have it without giving it away or selling it; the vassal may live from it and in return swears loyalty and military service, and both swear not to harm each other. The duties last as long as the land is lent. Reasons: a king could not manage his big empire alone and needed warriors, wealth was mainly land, and a knight needed an income for horse and armour. The king gave land to dukes, counts and bishops, who passed parts of it on to knights. The feudal pyramid (simplified): king; dukes, counts and bishops; knights; at the bottom the peasants. The peasants worked the land but got no fief; manorialism applied to them, and they owed part of the harvest.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Gerhard kniet vor einem Grafen
+      en: Gerhard kneels before a count
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jost sieht, wie **Gerhard von Eschenbach**, ein erfundener Ritter, vor einem Grafen kniet. Gerhard schwört dem Grafen Treue und bekommt dafür Land. Jost wundert sich: Warum gibt der Graf Land her? Und was muss Gerhard dafür tun?
+
+            Nach dieser Seite kannst du das **Lehnswesen** erklären, die Ordnung, in der ein Herr Land verleiht und dafür Treue und Dienste bekommt. Hier geht es vor allem um die Adligen, die du von der letzten Seite kennst.
+          en: |
+            Jost sees **Gerhard von Eschenbach**, an invented knight, kneeling before a count. Gerhard swears loyalty to the count and gets land in return. Jost wonders: why does the count give land away? And what must Gerhard do for it?
+
+            After this page you can explain **feudalism**, the order in which a lord lends land and gets loyalty and services in return. It is mainly about the nobles, whom you know from the last page.
+  - type: section
+    id: erklaerung
+    title:
+      de: Land gegen Treue
+      en: Land for loyalty
+    blocks:
+      - type: text
+        text:
+          de: |
+            Das Wort **Lehen** kommt von „leihen“: Ein Lehen ist **geliehenes Land**. Ein **Lehnsherr** überlässt es einem anderen, dem **Vasallen**, ohne es ihm zu schenken oder zu verkaufen. Der Vasall darf von dem Land leben. Dafür verspricht er seinem Herrn **Treue** und **Kriegsdienst**. Beide schwören, einander nicht zu schaden.
+
+            **Warum taten sie das?** Ein König konnte sein großes Reich nicht allein verwalten, und er brauchte Krieger. Reichtum bestand damals vor allem aus Land. Deshalb belohnte er seine Helfer mit Land. Ein Ritter wiederum brauchte Einkommen, denn Pferd und Rüstung waren teuer.
+
+            Der König gab Land an Herzöge, Grafen und Bischöfe. Diese gaben Teile davon an Ritter weiter. Auf dem Land arbeiteten Bauern. Sie bekamen kein Lehen, sondern gaben ihrem Herrn einen Teil der Ernte.
+
+            Wer stand also oben und wer unten? Das zeigt eine **Pyramide**: Jede Stufe ist eine Gruppe. Je höher die Stufe, desto mehr Macht. Je breiter die Stufe, desto mehr Menschen. Unter dem Bild steht, was jedes Zeichen bedeutet. Du musst nichts anklicken.
+          en: |
+            A **fief** is land that is lent. A **lord** lets another person, the **vassal**, have it without giving or selling it to him. The vassal may live from the land. In return he promises his lord **loyalty** and **military service**. Both swear not to harm each other.
+
+            **Why did they do this?** A king could not manage his big empire alone, and he needed warriors. In those days wealth was mainly land. So he rewarded his helpers with land. A knight, in turn, needed an income, because horse and armour were expensive.
+
+            The king gave land to dukes, counts and bishops. They passed parts of it on to knights. Peasants worked on the land. They got no fief but gave their lord a part of the harvest.
+
+            So who was at the top and who at the bottom? A **pyramid** shows this: each layer is a group. The higher the layer, the more power. The wider the layer, the more people. Below the picture you can read what each sign means. You do not need to click anything.
+      - type: labelled-figure
+        image: images/lehnspyramide.svg
+        alt:
+          de: Eine Pyramide aus vier Stufen. Oben steht 1 der König, darunter 2 Herzöge, Grafen und Bischöfe, dann 3 die Ritter. Ganz unten steht 4 die breiteste Stufe mit den Bauern. Über der Spitze steht die Randmarke für wenige Menschen, unter der Basis die Randmarke für die meisten Menschen.
+          en: A pyramid of four layers. At the top is 1 the king, below him 2 dukes, counts and bishops, then 3 the knights. At the very bottom is 4 the widest layer with the peasants. Above the tip is the margin mark for a few people, below the base the margin mark for most people.
+        caption:
+          de: "Die Lehnspyramide, eine eigene Zeichnung. Land wandert von oben nach unten, Treue und Dienste von unten nach oben. Die Zeichnung vereinfacht, denn in Wirklichkeit war die Ordnung weniger übersichtlich. Die Bauern bekamen kein Lehen. Für sie und ihren Herrn galt eine eigene Ordnung, die du im nächsten Kapitel kennenlernst. Sie stehen unten, weil sie das Land bearbeiteten."
+          en: "The feudal pyramid, an own drawing. Land moves from top to bottom, loyalty and services from bottom to top. The drawing simplifies, because in reality the order was less clear. The peasants got no fief. For them and their lord there was a separate order, which you will meet in the next chapter. They stand at the bottom because they worked the land."
+        legend: true
+        labels:
+          - marker: ▲
+            x: 50
+            y: 4
+            text:
+              de: Wenige Menschen
+              en: A few people
+          - marker: "1"
+            x: 50
+            y: 19.2
+            text:
+              de: König
+              en: King
+          - marker: "2"
+            x: 50
+            y: 40.4
+            text:
+              de: Herzöge, Grafen und Bischöfe
+              en: Dukes, counts and bishops
+          - marker: "3"
+            x: 50
+            y: 61.7
+            text:
+              de: Ritter
+              en: Knights
+          - marker: "4"
+            x: 50
+            y: 82.9
+            text:
+              de: Bauern
+              en: Peasants
+          - marker: ▼
+            x: 50
+            y: 97
+            text:
+              de: Die meisten Menschen
+              en: Most people
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+      - type: definition
+        term:
+          de: Lehen
+          en: Fief
+        explanation:
+          de: Land oder ein Recht, das ein Herr einem anderen leiht. Das Lehen bleibt geliehen, auch wenn der Vasall es nutzt.
+          en: Land or a right that a lord lends to someone else. The fief stays lent, even if the vassal uses it.
+      - type: definition
+        term:
+          de: Vasall
+          en: Vassal
+        explanation:
+          de: Ein Mann, der von einem Lehnsherrn ein Lehen erhält und ihm dafür Treue und Kriegsdienst schwört.
+          en: A man who receives a fief from a lord and swears loyalty and military service in return.
+      - type: definition
+        term:
+          de: Lehnswesen
+          en: Feudalism
+        explanation:
+          de: Die Ordnung, in der Land gegen Treue und Dienste geliehen wird, vom König bis zum Ritter.
+          en: The order in which land is lent in return for loyalty and services, from the king to the knight.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: lehnswesen-personen
+        text:
+          de: Wer ist was in dieser Ordnung? Ordne jeder Person ihre Rolle zu.
+          en: Who is what in this order? Match each person to their role.
+        pairs:
+          - left:
+              de: "Gerhard, der vor dem Grafen schwört"
+              en: "Gerhard, who swears before the count"
+            right:
+              de: "Vasall eines Grafen"
+              en: "Vassal of a count"
+          - left:
+              de: "Der Graf, der Gerhard Land leiht"
+              en: "The count who lends Gerhard land"
+            right:
+              de: "Lehnsherr eines Ritters"
+              en: "Lord of a knight"
+          - left:
+              de: "Ein Herzog, der vom König Land bekommt"
+              en: "A duke who gets land from the king"
+            right:
+              de: "Vasall des Königs"
+              en: "Vassal of the king"
+          - left:
+              de: "Ein Bauer, der auf Gerhards Lehen pflügt"
+              en: "A peasant who ploughs on Gerhard's fief"
+            right:
+              de: "Arbeitet auf dem Land, bekommt aber kein Lehen"
+              en: "Works the land but gets no fief"
+        distractors:
+          - de: Lehnsherr des Königs
+            en: Lord of the king
+        explanation:
+          de: "Wer Land verleiht, ist Lehnsherr. Wer es als Lehen bekommt, ist Vasall. Bauern arbeiten auf dem Land, ohne Vasallen zu sein."
+          en: "Whoever lends land is a lord. Whoever gets it as a fief is a vassal. Peasants work the land without being vassals."
+      - type: single-choice
+        id: lehnswesen-gegenleistung
+        text:
+          de: Gerhard bekommt vom Grafen ein Lehen. Was muss er dem Grafen dafür versprechen?
+          en: Gerhard gets a fief from the count. What must he promise the count for it?
+        options:
+          - text:
+              de: Treue und Kriegsdienst
+              en: Loyalty and military service
+            correct: true
+            info:
+              de: Genau das schwört ein Vasall seinem Lehnsherrn, weil er von ihm Land bekommt.
+              en: That is exactly what a vassal swears to his lord, because he gets land from him.
+          - text:
+              de: Einen Kaufpreis in Silber für das Land
+              en: A purchase price in silver for the land
+            correct: false
+            info:
+              de: Ein Lehen wird nicht gekauft, sondern geliehen. Der Vasall gibt dafür Treue und Dienste.
+              en: A fief is not bought but lent. The vassal gives loyalty and services for it.
+          - text:
+              de: Jedes Jahr einen Teil der Ernte, wie die Bauern
+              en: Every year a part of the harvest, like the peasants
+            correct: false
+            info:
+              de: Einen Teil der Ernte schuldeten die Bauern. Ein Ritter dient dagegen als Krieger.
+              en: It was the peasants who owed a part of the harvest. A knight, however, serves as a warrior.
+        explanation:
+          de: Der Graf gibt Land, und Gerhard gibt dafür Treue und Dienste. Das Land bleibt dabei nur geliehen.
+          en: The count gives land, and Gerhard gives loyalty and services for it. The land is only lent.
+      - type: true-false
+        id: lehnswesen-eigentum
+        text:
+          de: Auch nachdem ein Vasall sein Lehen bekommen hatte, schuldete er seinem Lehnsherrn weiter Treue und Kriegsdienst.
+          en: Even after a vassal had received his fief, he still owed his lord loyalty and military service.
+        answer: true
+        explanation:
+          de: Richtig. Das Lehen blieb nur geliehen. Deshalb blieben auch Treue und Dienste eine Pflicht.
+          en: Right. The fief was still only lent. That is why loyalty and services stayed a duty.
+      - type: ordering
+        id: lehnswesen-kette
+        text:
+          de: Wie wanderte das Land durch die Ordnung? Bringe die Schritte in die richtige Reihenfolge, vom König bis zu den Bauern.
+          en: How did land pass through the order? Put the steps in the right order, from the king down to the peasants.
+        items:
+          - de: Der König leiht einem Herzog Land
+            en: The king lends land to a duke
+          - de: Der Herzog leiht einem Ritter einen Teil davon
+            en: The duke lends a part of it to a knight
+          - de: Der Ritter lässt Bauern das Land bearbeiten
+            en: The knight has peasants work the land
+        explanation:
+          de: Jeder Herr gibt Land nach unten weiter. Am Ende bearbeiten die Bauern das Land.
+          en: Each lord passes land further down. In the end the peasants work the land.

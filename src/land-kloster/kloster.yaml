@@ -1,0 +1,418 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Klosterleben im Mittelalter
+  en: Medieval monastic life
+description:
+  de: Das Leben im Kloster beschreiben und erklären, warum Klöster für Glauben, Bildung und Wirtschaft wichtig waren.
+  en: Describe life in a monastery and explain why monasteries mattered for faith, education and the economy.
+competencies:
+  - kloster
+scope:
+  de: "Leben im Kloster: Mönche oder Nonnen leben nach einer Regel, im Westen vor allem der Benediktsregel (um 540). Nach der Probezeit als Novize versprechen sie Beständigkeit, klösterliches Leben und Gehorsam. Alltag: Gebet, Stille, Arbeit, Lernen, Gäste. Bedeutung für Glauben, Bildung (Bücher abschreiben und aufbewahren) und Wirtschaft (Landbesitz, oft Grundherr). Quelle: St. Galler Klosterplan (auf der Reichenau um 825/26 gezeichnet, heute in St. Gallen; Zweck umstritten; Überrest). Abschluss des Kapitels: Lage der Bauern in der Grundherrschaft (Land gehört dem Grundherrn, Abhängigkeit, Abgaben, Frondienste) und die Gründe: Bauern brauchen Land und Schutz, viele sind als Abhängige geboren; Grundherren leben von Abgaben und Arbeit und schulden dafür Schutz und Hilfe."
+  en: "Life in a monastery: monks or nuns live by a rule, in the West mainly the Rule of Benedict (about 540). After a trial period as novices they promise stability, monastic life and obedience. Daily life: prayer, silence, work, study, guests. Importance for faith, education (copying and keeping books) and the economy (owning land, often lords of the manor). Source: the Plan of St Gall (drawn in Reichenau about 825/26, kept in St Gall today; purpose disputed; a trace). End of the chapter: the situation of peasants under manorialism (land belongs to the lord, dependence, dues, forced labour) and the reasons: peasants need land and protection, many are born dependent; lords live on dues and labour and owe protection and help in return."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Schwester Adelheid führt Jost durch das Kloster
+      en: Sister Adelheid shows Jost around the monastery
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jost steht vor dem **Kloster**. **Schwester Adelheid**, eine erfundene Nonne, führt ihn hinein. Nonnen und Mönche gehören zum Stand der Geistlichen.
+
+            Jost fragt: Wem gehorchst du? Adelheid antwortet: der Äbtissin, so heißt die Leiterin unseres Klosters, und unserer Regel. Jost fragt: Und wofür arbeitest du? Adelheid sagt: Wir beten und arbeiten, weil wir Gott dienen wollen.
+
+            Danach kannst du das Leben im Kloster beschreiben und erklären, warum Klöster für Glauben, Bildung und Wirtschaft wichtig waren.
+          en: |
+            Jost stands in front of the **monastery**. **Sister Adelheid**, an invented nun, takes him inside. Nuns and monks belong to the estate of the clergy.
+
+            Jost asks: Who do you obey? Adelheid answers: the abbess, that is the head of our monastery, and our rule. Jost asks: And what do you work for? Adelheid says: We pray and work because we want to serve God.
+
+            Then you can describe life in a monastery and explain why monasteries mattered for faith, education and the economy.
+      - type: figure
+        image: images/moenche-choralbuch-initiale-1476.jpg
+        alt:
+          de: Reich verzierte goldene Initiale, ein großer Anfangsbuchstabe. Darin singen mehrere Mönche in schwarzen und weißen Kutten vor einem aufgeschlagenen Buch auf einem Pult.
+          en: Richly decorated golden initial, a large first letter. In it several monks in black and white habits sing in front of an open book on a lectern.
+        caption:
+          de: Wie beteten Mönche? Oft sangen sie gemeinsam. Das Bild aus einem Gesangbuch, 1476 in Norditalien gemalt, ist viel jünger als die frühen Klöster.
+          en: How did monks pray? Often they sang together. This picture from a song book, painted in northern Italy in 1476, is much younger than the early monasteries.
+        source: https://www.metmuseum.org/art/collection/search/929276
+        author: Bartolomeo Gossi da Gallarate (oder Kreis)
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Beten, arbeiten, lernen
+      en: Praying, working, learning
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im **Kloster** leben Mönche oder Nonnen zusammen und folgen einer Regel. Im Westen Europas galt vor allem die **Benediktsregel**, die Benedikt um 540 schrieb.
+
+            Wer eintreten wollte, lebte erst als **Novize** oder Novizin auf Probe. Danach versprach man drei Dinge: Beständigkeit (im selben Kloster bleiben), ein Leben als Mönch oder Nonne und Gehorsam.
+
+            Viele traten ein, weil sie ihr Leben Gott widmen wollten. Manche wurden aber schon als Kinder von ihren Eltern ins Kloster gegeben.
+
+            Im Alltag wechselten gemeinsames Gebet, Stille, körperliche Arbeit und Lernen. Außerdem nahmen Klöster Gäste auf.
+
+            Wo fand all das statt?
+          en: |
+            In a **monastery** monks or nuns live together and follow a rule. In the west of Europe the **Rule of Benedict**, which Benedict wrote around 540, applied above all.
+
+            Whoever wanted to join first lived as a **novice** on trial. After that they promised three things: stability (to stay in the same monastery), a life as a monk or nun, and obedience.
+
+            Many joined because they wanted to give their life to God. But some were given to the monastery by their parents when they were still children.
+
+            In daily life shared prayer, silence, physical work and study took turns. Monasteries also took in guests.
+
+            Where did all this take place?
+      - type: labelled-figure
+        image: images/klosteranlage.svg
+        alt:
+          de: Plan einer Klosteranlage, von einer gestrichelten Mauer umgeben. 1 Die Kirche in Kreuzform liegt auf der einen Seite. 2 Der Kreuzgang, ein Gang um einen grünen Innenhof, liegt in der Mitte. 3 Über dem Kreuzgang liegt die Schreibstube mit Bibliothek, daneben und darunter weitere Räume. 4 Das Gästehaus liegt in der Ecke bei der Kirche, 5 die Werkstätten und Ställe liegen am Rand.
+          en: Plan of a monastery complex surrounded by a dashed wall. 1 The cross-shaped church lies on one side. 2 The cloister, a walkway around a green courtyard, lies in the middle. 3 Above the cloister lies the writing room with library, next to and below the cloister further rooms. 4 The guest house lies in the corner near the church, 5 the workshops and stables lie at the edge.
+        caption:
+          de: "Eigene, vereinfachte Zeichnung eines Klosters, nicht der St. Galler Klosterplan, den du weiter unten kennenlernst."
+          en: "Own, simplified drawing of a monastery, not the Plan of St Gall, which you will meet further down."
+        legend: true
+        labels:
+          - marker: "1"
+            x: 24
+            y: 46
+            text:
+              de: Kirche
+              en: Church
+          - marker: "2"
+            x: 50
+            y: 54
+            text:
+              de: "Kreuzgang: ein Gang um einen Innenhof"
+              en: "Cloister: a walkway around a courtyard"
+          - marker: "3"
+            x: 50
+            y: 27
+            text:
+              de: Schreibstube und Bibliothek
+              en: Writing room and library
+          - marker: "4"
+            x: 19
+            y: 75
+            text:
+              de: Gästehaus
+              en: Guest house
+          - marker: "5"
+            x: 86
+            y: 56
+            text:
+              de: Werkstätten und Ställe
+              en: Workshops and stables
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+      - type: text
+        text:
+          de: |
+            Warum waren Klöster wichtig?
+
+            Erstens für den **Glauben**: Sie waren Orte des Gebets, und Mönche brachten das Christentum zu vielen Menschen.
+
+            Zweitens für die **Bildung**: In der Schreibstube schrieben Mönche und Nonnen Bücher ab. Die Bibliothek bewahrte sie auf.
+
+            Drittens für die **Wirtschaft**: Klöster besaßen Land und waren oft selbst Grundherren, also Herren über Land und abhängige Bauern. Die Dreifelderwirtschaft ging vermutlich von Klöstern zur Zeit Karls des Großen und seiner Nachfolger aus.
+          en: |
+            Why were monasteries important?
+
+            First, for **faith**: they were places of prayer, and monks brought Christianity to many people.
+
+            Second, for **education**: in the writing room monks and nuns copied books. The library kept them safe.
+
+            Third, for the **economy**: monasteries owned land and were often lords of the manor themselves, that is, lords over land and dependent peasants. The three-field system probably started in monasteries at the time of Charlemagne and his successors.
+      - type: definition
+        term:
+          de: Kloster
+          en: Monastery
+        explanation:
+          de: Ein Ort, an dem Mönche oder Nonnen gemeinsam nach einer Regel leben, beten und arbeiten.
+          en: A place where monks or nuns live, pray and work together by a rule.
+      - type: text
+        text:
+          de: |
+            **Quelle: Der St. Galler Klosterplan.** Um 825/26 entstand im Kloster Reichenau der Plan eines Klosters. Er heißt so, weil er heute in St. Gallen aufbewahrt wird. Eine frühere Klosterzeichnung aus dem Mittelalter kennen wir nicht. **Nacherzählung** (eigener Text): Auf Pergament, einer Tierhaut zum Schreiben, sind Kirche, Wohn- und Arbeitsräume und Gärten eingezeichnet.
+          en: |
+            **Source: the Plan of St Gall.** About 825/26 the plan of a monastery was made in Reichenau monastery. It is named so because it is kept in St Gall today. We know of no earlier drawing of a monastery from the Middle Ages. **Retelling** (own text): on parchment, an animal skin for writing on, a church, living rooms, workrooms and gardens are drawn.
+      - type: table
+        caption:
+          de: Wer zeichnete den Plan, für wen und wozu? Quellenkärtchen zum St. Galler Klosterplan
+          en: Who drew the plan, for whom and what for? Source card for the Plan of St Gall
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein gezeichneter Plan eines Klosters auf Pergament
+              en: A drawn plan of a monastery on parchment
+          - - de: Wer?
+              en: Who?
+            - de: Menschen im Kloster Reichenau, Namen unbekannt
+              en: People in Reichenau monastery, names unknown
+          - - de: Wann?
+              en: When?
+            - de: um 825/26
+              en: about 825/26
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Gozbert, in der Widmung freundlich „Sohn“ genannt, wohl ein Mönch aus St. Gallen (unsicher)
+              en: For Gozbert, kindly called “son” in the dedication, probably a monk from St Gall (not certain)
+          - - de: Warum?
+              en: Why?
+            - de: Das ist umstritten. Vielleicht sollte er beim Bauen helfen, vielleicht beim Nachdenken über das Klosterleben.
+              en: That is disputed. Perhaps it was meant to help with building, perhaps with thinking about monastic life.
+          - - de: Überrest oder Tradition?
+              en: Trace or message?
+            - de: "Überrest: für Menschen damals gemacht, nicht um Späteren zu berichten"
+              en: "Trace: made for people at that time, not to report to later people"
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: kloster-raeume
+        text:
+          de: Adelheid zeigt Jost das Kloster. Warum brauchte es diese Räume? Ordne zu.
+          en: Adelheid shows Jost the monastery. Why did it need these rooms? Match them.
+        pairs:
+          - left:
+              de: Schreibstube und Bibliothek
+              en: Writing room and library
+            right:
+              de: Damit Wissen für später erhalten blieb
+              en: So that knowledge was kept for later
+          - left:
+              de: Werkstätten und Ställe
+              en: Workshops and stables
+            right:
+              de: Weil zur Regel auch Arbeit mit den Händen gehörte
+              en: Because the rule included work with the hands
+          - left:
+              de: Kirche
+              en: Church
+            right:
+              de: Weil das gemeinsame Gebet zum Alltag gehörte
+              en: Because shared prayer was part of daily life
+          - left:
+              de: Gästehaus
+              en: Guest house
+            right:
+              de: Damit das Kloster Reisende aufnehmen konnte
+              en: So that the monastery could take in travellers
+        explanation:
+          de: Die Räume zeigen, was im Kloster wichtig war. Dazu gehörten Glaube, Bildung, Arbeit und Gastfreundschaft.
+          en: The rooms show what mattered in a monastery. This included faith, education, work and hospitality.
+      - type: single-choice
+        id: kloster-versprechen
+        text:
+          de: Was versprach, wer in ein Kloster nach der Benediktsregel eintrat?
+          en: What did a person promise who joined a monastery under the Rule of Benedict?
+        options:
+          - text:
+              de: Treue zum König und Kriegsdienst
+              en: Loyalty to the king and military service
+            correct: false
+            info:
+              de: Treue und Kriegsdienst schuldete ein Vasall, also jemand, der von einem Herrn Land bekam.
+              en: Loyalty and military service were owed by a vassal, someone who got land from a lord.
+          - text:
+              de: Beständigkeit, Klosterleben und Gehorsam
+              en: Stability, monastic life and obedience
+            correct: true
+            info:
+              de: So steht es im Kapitel 58 der Benediktsregel.
+              en: That is what chapter 58 of the Rule of Benedict says.
+          - text:
+              de: Armut, Ehelosigkeit und Schweigen
+              en: Poverty, celibacy and silence
+            correct: false
+            info:
+              de: Die Benediktsregel verlangt ein anderes Versprechen.
+              en: The Rule of Benedict demands a different promise.
+        explanation:
+          de: Mit dem Versprechen band man sich an ein bestimmtes Kloster, an eine Lebensweise und an die Regel.
+          en: With the promise you bound yourself to one particular monastery, a way of life and the rule.
+      - type: ordering
+        id: kloster-weg
+        text:
+          de: Wie wurde jemand Mönch oder Nonne nach der Regel? Bringe die Schritte in die richtige Reihenfolge.
+          en: How did someone become a monk or nun under the rule? Put the steps in the right order.
+        items:
+          - de: Um Aufnahme ins Kloster bitten
+            en: Ask to be taken into the monastery
+          - de: Als Novize oder Novizin nach der Regel leben
+            en: Live by the rule as a novice
+          - de: Das Versprechen ablegen
+            en: Make the promise
+        explanation:
+          de: Zuerst bat man um Aufnahme. Dann prüfte man als Novize oder Novizin, ob man so leben konnte. Erst nach dieser Probezeit legte man das Versprechen ab.
+          en: First you asked to be taken in. Then, as a novice, you tested whether you could live this way. Only after this trial period did you make the promise.
+      - type: multiple-choice
+        id: kloster-bedeutung
+        text:
+          de: Warum waren Klöster im Mittelalter wichtig? Wähle alle richtigen Gründe.
+          en: Why were monasteries important in the Middle Ages? Choose all the right reasons.
+        options:
+          - text:
+              de: In ihren Räumen wurden Bücher abgeschrieben und aufbewahrt.
+              en: In their rooms books were copied and kept.
+            correct: true
+            info:
+              de: Das ist ihre Bedeutung für die Bildung.
+              en: That is their importance for education.
+          - text:
+              de: Sie lebten vor allem vom Fernhandel und kaum von eigenem Land.
+              en: They lived mainly on long-distance trade and hardly on land of their own.
+            correct: false
+            info:
+              de: Klöster besaßen Land und bewirtschafteten es.
+              en: Monasteries owned land and farmed it.
+          - text:
+              de: Sie bewirtschafteten Land, auch mit der Dreifelderwirtschaft.
+              en: They farmed land, also with the three-field system.
+            correct: true
+            info:
+              de: Das ist ihre Bedeutung für die Wirtschaft.
+              en: That is their importance for the economy.
+          - text:
+              de: Sie waren Orte des Gebets und brachten das Christentum zu Menschen.
+              en: They were places of prayer and brought Christianity to people.
+            correct: true
+            info:
+              de: Das ist ihre Bedeutung für den Glauben.
+              en: That is their importance for faith.
+        explanation:
+          de: "Klöster waren in drei Bereichen wichtig: für den Glauben, die Bildung und die Wirtschaft."
+          en: "Monasteries were important in three areas: faith, education and the economy."
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie bestimmte die Grundherrschaft das Leben der Bauern, und wie lebten Mönche und Nonnen?**
+
+            Jost hat den Fronhof und das Kloster gesehen. Wie lautet deine Antwort, und womit begründest du sie?
+          en: |
+            **Key question: How did manorialism shape the lives of peasants, and how did monks and nuns live?**
+
+            Jost has seen the manor farm and the monastery. What is your answer, and how do you support it?
+      - type: multiple-choice
+        id: urteil-land-belege
+        text:
+          de: Was zeigt das Kapitel über das Leben auf dem Land und im Kloster? Wähle alle Belege, die stimmen.
+          en: What does the chapter show about life in the countryside and in the monastery? Choose all the evidence that is correct.
+        options:
+          - text:
+              de: Bauern schuldeten dem Grundherrn Abgaben und Frondienst, also Arbeit ohne Lohn.
+              en: Peasants owed the lord of the manor dues and forced labour, which was unpaid work.
+            correct: true
+            info:
+              de: Im Gegenzug sollte er sie schützen.
+              en: In return he was meant to protect them.
+          - text:
+              de: Auch ein Kloster konnte Grundherr über Bauern sein.
+              en: A monastery too could be the lord of the manor over peasants.
+            correct: true
+            info:
+              de: Klöster besaßen Land, auf dem abhängige Bauern arbeiteten.
+              en: Monasteries owned land on which dependent peasants worked.
+          - text:
+              de: Mönche und Nonnen widmeten sich dem Gebet, nicht der Handarbeit.
+              en: Monks and nuns devoted themselves to prayer, not to manual work.
+            correct: false
+            info:
+              de: Auch wenn Bauern für Klöster arbeiteten, gehörte körperliche Arbeit zum Klosterleben.
+              en: Even though peasants worked for monasteries, physical work was part of monastic life.
+          - text:
+              de: Mönche und Nonnen lebten nach einer Regel mit Gebet und Arbeit.
+              en: Monks and nuns lived by a rule with prayer and work.
+            correct: true
+            info:
+              de: Die Benediktsregel ordnete ihren Alltag.
+              en: The Rule of Benedict ordered their daily life.
+        explanation:
+          de: "Auf dem Land und im Kloster bestimmte eine Ordnung das Leben: Für die Bauern war es die Grundherrschaft, für Mönche und Nonnen die Regel."
+          en: "In the countryside and in the monastery an order shaped life: for the peasants it was manorialism, for monks and nuns the rule."
+      - type: single-choice
+        id: urteil-land-art
+        text:
+          de: "Jost fragt: Wer hatte es besser, die Bauern auf dem Fronhof oder die Nonne im Kloster? Welches Urteil ist begründet?"
+          en: "Jost asks: Who was better off, the peasants on the manor farm or the nun in the monastery? Which judgement is well founded?"
+        options:
+          - text:
+              de: Die Nonne hatte es besser, denn im Kloster wurde eher gebetet als gearbeitet.
+              en: The nun was better off, because a monastery was more about prayer than work.
+            correct: false
+            info:
+              de: Auch im Kloster wurde gearbeitet. Arbeit gehörte zur Regel.
+              en: People worked in the monastery too. Work was part of the rule.
+          - text:
+              de: Die Bauern hatten es besser, denn sie konnten leicht den Grundherrn wechseln.
+              en: The peasants were better off, because they could easily change their lord.
+            correct: false
+            info:
+              de: Viele Bauern waren an ihren Grundherrn und sein Land gebunden.
+              en: Many peasants were tied to their lord of the manor and his land.
+          - text:
+              de: Beide mussten gehorchen. Wer es besser hatte, hängt davon ab, was man vergleicht.
+              en: Both had to obey. Who was better off depends on what you compare.
+            correct: true
+            info:
+              de: Gut so. Ein Urteil sagt, worauf man schaut, zum Beispiel auf Freiheit, Schutz oder Arbeit.
+              en: Good. A judgement says what you look at, for example freedom, protection or work.
+        explanation:
+          de: Ein gutes Urteil nennt Kriterien, also Gesichtspunkte für den Vergleich, statt nur zu sagen, wer es besser hatte.
+          en: A good judgement names criteria, the points you compare, instead of just saying who was better off.
+      - type: open-task
+        id: kloster-lage
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage der Bauern in der Grundherrschaft war und was Bauern und Grundherren dazu brachte, Dienste gegen Schutz zu tauschen.
+          en: Describe in your own words what the situation of peasants under manorialism was like and what led peasants and lords of the manor to exchange services for protection.
+        points:
+          - text:
+              de: Das Land gehörte dem Grundherrn. Die Bauern waren abhängig und schuldeten Abgaben und Frondienste.
+              en: The land belonged to the lord of the manor. The peasants were dependent and owed dues and forced labour.
+            source: /land-kloster/grundherrschaft/#erklaerung
+          - text:
+              de: Die Bauern brauchten Land zum Leben und Schutz. Viele wurden auch schon als Abhängige geboren.
+              en: The peasants needed land to live on and protection. Many were also born dependent.
+            source: /land-kloster/grundherrschaft/#erklaerung
+          - text:
+              de: Der Grundherr lebte von den Abgaben und der Arbeit der Bauern. Dafür sollte er sie schützen.
+              en: The lord of the manor lived on the dues and the work of the peasants. In return he was meant to protect them.
+            source: /land-kloster/grundherrschaft/#erklaerung
+          - text:
+              de: Ich begründe mit Wörtern wie weil oder deshalb.
+              en: I give reasons with words like because or so.
+            kind: form
+        solution:
+          de: |
+            Das Land gehörte einem Grundherrn, zum Beispiel einem Adligen oder einem Kloster. Die Bauern waren von ihm abhängig. Sie schuldeten ihm Abgaben und Frondienste.
+
+            Sie ließen sich darauf ein, weil sie Land brauchten, um satt zu werden, und in unsicheren Zeiten Schutz. Viele hatten keine Wahl, denn sie wurden schon als Abhängige geboren. Der Grundherr wiederum lebte von den Abgaben und der Arbeit der Bauern. Deshalb sollte er sie schützen und ihnen in der Not helfen.
+          en: |
+            The land belonged to a lord of the manor, for example a noble or a monastery. The peasants depended on him. They owed him dues and forced labour.
+
+            They accepted this because they needed land in order to have enough to eat, and protection in unsafe times. Many had no choice, because they were born dependent. The lord of the manor in turn lived on the dues and the work of the peasants. That is why he was meant to protect them and help them in need.

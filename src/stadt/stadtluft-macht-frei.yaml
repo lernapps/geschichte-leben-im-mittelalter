@@ -1,0 +1,238 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stadtluft macht frei
+  en: Town air makes you free
+description:
+  de: Erklären, warum das Leben in der Stadt für viele Menschen anziehend war.
+  en: Explain why life in the town was attractive for many people.
+competencies:
+  - stadtluft-macht-frei
+scope:
+  de: |
+    Stadtluft macht frei: Viele Menschen waren unfrei, also rechtlich an einen Herrn gebunden, und durften nicht einfach wegziehen; in der Grundherrschaft schuldeten sie Abgaben und Frondienst. In den Städten galt oft: Wer geflohen war und ein Jahr und einen Tag dort gelebt hatte, den konnte sein Herr nicht mehr zurückfordern. Vor Ablauf der Frist konnte der Herr mit sieben Zeugen beweisen, dass der Geflohene zu ihm gehörte; er brauchte dessen Arbeit und Abgaben. Die Stadt lockte, weil man die Grundherrschaft hinter sich lassen konnte und es Arbeit in Handwerk und Handel gab; die wachsenden Städte brauchten Menschen. Auch dort gab es Zünfte und Regeln. Weil die Fürsten ihre Leute nicht verlieren wollten, verboten König und Kaiser 1231/32 den königlichen Städten, Unfreie der Fürsten und der Kirche aufzunehmen. Ein Bürger hat das Bürgerrecht und ist an keinen Grundherrn gebunden.
+  en: |
+    Town air makes you free: many people were unfree, that is, legally tied to a lord, and were not allowed simply to move away; under manorialism they owed dues and forced labour. In the towns it was often the rule that a lord could no longer claim back someone who had run away and lived there for a year and a day. Before the time limit had passed, the lord could prove with seven witnesses that the runaway belonged to him; he needed their work and dues. The town was tempting because one could leave manorialism behind and there was work in crafts and trade; the growing towns needed people. There were guilds and rules there too. Because the princes did not want to lose their people, the king and the emperor forbade the royal towns in 1231/32 to take in unfree people of the princes and the church. A burgher has the right of citizenship and is tied to no lord of the manor.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Jost flieht in die Stadt
+      en: Jost runs away to the town
+    blocks:
+      - type: text
+        text:
+          de: |
+            Jost hält es auf dem Land nicht mehr aus. Seine Familie gehört zur Grundherrschaft: Sie muss dem Herrn Abgaben geben und Frondienst leisten, also ohne Lohn für ihn arbeiten. Das drückt sie schwer. Deshalb läuft Jost nachts in die Stadt und sucht dort Arbeit.
+
+            Aber darf er dort bleiben? Oder kann sein Herr ihn zurückholen? Nach dieser Seite kannst du erklären, warum die Stadt für viele Menschen anziehend war. Du weißt schon, was eine Stadt ausmachte: Markt, Mauer und Stadtrecht.
+          en: |
+            Jost cannot bear life in the countryside any longer. His family lives under manorialism: they have to give the lord dues and do forced labour, that is, work for him without pay. This weighs heavily on them. So at night Jost runs away to the town to look for work there.
+
+            But may he stay there? Or can his lord bring him back? After this page you can explain why the town was attractive for many people. You already know what made a town: market, wall and town charter.
+  - type: section
+    id: erklaerung
+    title:
+      de: Nach Jahr und Tag frei
+      en: Free after a year and a day
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Unfrei auf dem Land.** Viele Menschen waren unfrei: Sie waren rechtlich an einen Herrn gebunden und durften nicht einfach wegziehen.
+
+            **Frei nach Jahr und Tag.** In den Städten galt oft ein Rechtsgrundsatz: **„Stadtluft macht frei nach Jahr und Tag.“** Wer vor seinem Herrn geflohen war und **ein Jahr und einen Tag** in der Stadt gelebt hatte, den konnte der Herr nicht mehr zurückfordern.
+
+            **Der Herr wehrt sich.** Die Herren wollten geflohene Leute zurückhaben, denn sie brauchten deren Arbeit und Abgaben. Vor Ablauf der Frist konnte ein Herr das erreichen. Dafür musste er mit sieben Zeugen beweisen, dass der Geflohene zu ihm gehörte. Dann musste dieser ihm wieder dienen.
+
+            **Warum die Stadt lockte.** In der Stadt konnte man die Grundherrschaft hinter sich lassen. Außerdem gab es Arbeit im Handwerk und im Handel, und die wachsenden Städte brauchten Menschen. Regeln gab es aber auch hier: Das Handwerk regelten die Zünfte, Vereinigungen von Handwerkern, und eine Werkstatt führte nur ein Meister.
+
+            **Die Fürsten bremsen.** Die Fürsten wollten ihre Leute nicht an die Städte verlieren. Deshalb verboten König und Kaiser 1231/32 den königlichen Städten, Unfreie der Fürsten und der Kirche aufzunehmen.
+
+            Was änderte sich also für Jost, wenn er in der Stadt blieb? Das zeigt die Tabelle.
+          en: |
+            **Unfree in the countryside.** Many people were unfree: they were legally tied to a lord and were not allowed simply to move away.
+
+            **Free after a year and a day.** In the towns a legal principle often applied: **“Town air makes you free after a year and a day.”** If someone had run away from their lord and had lived in the town for **a year and a day**, the lord could no longer claim them back.
+
+            **The lord fights back.** Lords wanted runaways back because they needed their work and dues. Before the time limit had passed, a lord could achieve this. To do so he had to prove with seven witnesses that the runaway belonged to him. Then the runaway had to serve him again.
+
+            **Why the town was tempting.** In the town you could leave manorialism behind. There was also work in crafts and trade, and the growing towns needed people. But there were rules here too: crafts were regulated by guilds, unions of craftspeople, and only a master ran a workshop.
+
+            **The princes put on the brakes.** The princes did not want to lose their people to the towns. So in 1231/32 the king and the emperor forbade the royal towns to take in unfree people of the princes and the church.
+
+            So what changed for Jost if he stayed in the town? The table shows this.
+      - type: table
+        caption:
+          de: Was gilt für Jost im Dorf, und was gilt für ihn in der Stadt?
+          en: What applies to Jost in the village, and what applies to him in the town?
+        header:
+          - de: Wo?
+            en: Where?
+          - de: Was gilt für Jost?
+            en: What applies to Jost?
+        rowHeaders: true
+        rows:
+          - - de: Im Dorf
+              en: In the village
+            - de: Er ist an seinen Grundherrn gebunden und schuldet ihm Abgaben und Frondienst.
+              en: He is tied to the lord of the manor and owes dues and forced labour.
+          - - de: In der Stadt
+              en: In the town
+            - de: Nach einem Jahr und einem Tag kann der Herr ihn nicht mehr zurückfordern.
+              en: After a year and a day his lord can no longer claim him back.
+      - type: definition
+        term:
+          de: Bürger
+          en: Burgher
+        explanation:
+          de: Ein Mensch, der in einer Stadt das Bürgerrecht hat, also als vollwertiges Mitglied dazugehört. Er ist an keinen Grundherrn gebunden.
+          en: A person who has the right of citizenship in a town, that is, belongs to it as a full member. He is not tied to any lord of the manor.
+      - type: definition
+        term:
+          de: Unfreier
+          en: Unfree person
+        explanation:
+          de: Ein Mensch, der rechtlich an seinen Herrn gebunden war und nicht frei wegziehen durfte.
+          en: A person who was legally tied to his lord and was not allowed to move away freely.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: ordering
+        id: stadtluft-weg
+        text:
+          de: "Josts Weg zur Freiheit: Bringe die Schritte in die richtige Reihenfolge."
+          en: "Jost's way to freedom: put the steps in the right order."
+        items:
+          - de: Jost flieht aus dem Dorf in die Stadt
+            en: Jost runs away from the village to the town
+          - de: Er lebt in der Stadt, bis ein Jahr und ein Tag vorbei sind
+            en: He lives in the town until a year and a day have passed
+          - de: Sein Herr kann ihn nicht mehr zurückfordern
+            en: His lord can no longer claim him back
+        explanation:
+          de: Frei war der Geflohene erst nach einem Jahr und einem Tag. Vorher konnte der Herr ihn mit Zeugen zurückholen.
+          en: The runaway was free only after a year and a day. Before that the lord could bring him back with witnesses.
+      - type: single-choice
+        id: stadtluft-fall
+        text:
+          de: Jost lebt schon länger als ein Jahr und einen Tag in der Stadt. Erst jetzt findet ihn sein Herr. Darf er Jost zurückholen?
+          en: Jost has already lived in the town for more than a year and a day. Only now does his lord find him. May he bring Jost back?
+        options:
+          - text:
+              de: Nein, denn die Frist ist vorbei, und Jost ist nun frei.
+              en: No, because the time limit is over, and Jost is now free.
+            correct: true
+            info:
+              de: Genau das besagt der Grundsatz „Stadtluft macht frei“.
+              en: That is exactly what the principle “town air makes you free” says.
+          - text:
+              de: Ja, aber nur, wenn die Stadt es ihm erlaubt.
+              en: Yes, but only if the town allows him to.
+            correct: false
+            info:
+              de: Nach Ablauf der Frist konnte der Herr Jost nicht mehr zurückfordern. Eine Erlaubnis änderte daran nichts.
+              en: Once the time limit had passed, the lord could no longer claim Jost back. No permission changed that.
+          - text:
+              de: Ja, denn wer unfrei geboren war, blieb an seinen Herrn gebunden.
+              en: Yes, because someone born unfree stayed tied to their lord.
+            correct: false
+            info:
+              de: Wer in die Stadt floh, konnte dort nach einem Jahr und einem Tag frei werden.
+              en: Someone who fled to a town could become free there after a year and a day.
+        explanation:
+          de: Nach einem Jahr und einem Tag war der Geflohene von seinem Herrn befreit.
+          en: After a year and a day the runaway was free from his lord.
+      - type: multiple-choice
+        id: stadtluft-gruende
+        text:
+          de: Warum zogen viele Menschen in die Stadt? Wähle alle Gründe.
+          en: Why did many people move to the town? Choose all the reasons.
+        options:
+          - text:
+              de: Nach einem Jahr und einem Tag konnte ihr Herr sie nicht zurückholen.
+              en: After a year and a day their lord could not bring them back.
+            correct: true
+            info:
+              de: Deshalb war die Stadt für Unfreie anziehend.
+              en: That is why the town was attractive for the unfree.
+          - text:
+              de: Dort galten für sie weiter die Regeln ihres Grundherrn.
+              en: The rules of their lord of the manor still applied there.
+            correct: false
+            info:
+              de: In der Stadt galt das Stadtrecht. Von der Grundherrschaft wollten die Menschen gerade weg.
+              en: In the town the town charter applied. People wanted to get away from manorialism.
+          - text:
+              de: Es gab dort Arbeit im Handwerk und im Handel.
+              en: There was work in crafts and trade there.
+            correct: true
+            info:
+              de: In den Städten wuchsen Handwerk und Handel, deshalb wurden Menschen gebraucht.
+              en: Crafts and trade grew in the towns, so people were needed.
+          - text:
+              de: Dort durfte jeder Neue sofort eine eigene Werkstatt eröffnen.
+              en: Every newcomer could open a workshop of their own at once there.
+            correct: false
+            info:
+              de: Das Handwerk regelten die Zünfte, also Vereinigungen von Handwerkern. Eine Werkstatt führte ein Meister.
+              en: Crafts were regulated by guilds, that is, unions of craftspeople. A workshop was run by a master.
+        explanation:
+          de: Die Stadt zog Menschen an, weil sie dort vom Grundherrn frei werden und Arbeit finden konnten.
+          en: The town attracted people because there they could become free from their lord and find work.
+      - type: matching
+        id: stadtluft-begriffe
+        text:
+          de: Jost hört neue Wörter. Ordne jedem Wort seine Bedeutung zu.
+          en: Jost hears new words. Match each word to its meaning.
+        pairs:
+          - left:
+              de: Unfreier
+              en: Unfree person
+            right:
+              de: Rechtlich an einen Herrn gebunden
+              en: Legally tied to a lord
+          - left:
+              de: Bürger
+              en: Burgher
+            right:
+              de: Stadtbewohner mit Bürgerrecht, an keinen Grundherrn gebunden
+              en: Town resident with citizenship, tied to no lord of the manor
+          - left:
+              de: Jahr und Tag
+              en: Year and a day
+            right:
+              de: Die Frist, nach der ein Herr den Geflohenen nicht mehr zurückfordern konnte
+              en: The time limit after which a lord could no longer claim a runaway back
+        explanation:
+          de: "Die drei Wörter erzählen einen Weg: Ein Unfreier flieht, wartet Jahr und Tag ab und kann dann in der Stadt Bürger werden."
+          en: "The three terms tell of a way: an unfree person runs away, waits a year and a day and can then become a burgher in the town."
+      - type: number
+        id: stadtluft-zeugen
+        text:
+          de: Jost ist erst seit wenigen Wochen in der Stadt. Sein Herr will beweisen, dass Jost an ihn gebunden ist. Wie viele Zeugen braucht er dafür?
+          en: Jost has been in the town for only a few weeks. His lord wants to prove that Jost is tied to him. How many witnesses does he need for this?
+        answer: 7
+        tolerance: 0
+        unit:
+          de: Zeugen
+          en: witnesses
+        mistakes:
+          - answer: 1
+            message:
+              de: Ein einziger Zeuge reichte nicht. Für den Beweis waren mehrere Zeugen nötig.
+              en: A single witness was not enough. Several witnesses were needed for the proof.
+        explanation:
+          de: Der Herr musste mit sieben Zeugen beweisen, dass der Mann zu ihm gehörte. Dann musste dieser ihm wieder dienen.
+          en: The lord had to prove with seven witnesses that the man belonged to him. Then the man had to serve him again.
+      - type: true-false
+        id: stadtluft-immer
+        text:
+          de: Auch nach 1231/32 durften die königlichen Städte jeden Unfreien eines Fürsten aufnehmen.
+          en: Even after 1231/32 the royal towns were allowed to take in any unfree person of a prince.
+        answer: false
+        explanation:
+          de: Das ist falsch. Die Fürsten wollten ihre Leute nicht verlieren. Deshalb wurde den königlichen Städten 1231/32 verboten, sie aufzunehmen.
+          en: That is false. The princes did not want to lose their people. So in 1231/32 the royal towns were forbidden to take them in.
